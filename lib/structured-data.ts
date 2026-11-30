@@ -62,6 +62,33 @@ export function calculatorApp(lang: Locale, slug: string, name: string, descript
   };
 }
 
+/** Offices on a page as an ordered list of GovernmentOffice entries (address, phone, email, hours). */
+export function officeList(
+  lang: Locale,
+  path: string,
+  offices: { id: string; name: string; address: string; phones: string[]; emails: { email: string }[]; hours?: string[] }[],
+  region: string,
+) {
+  return {
+    '@type': 'ItemList',
+    url: `${SITE_URL}/${lang}${path}`,
+    numberOfItems: offices.length,
+    itemListElement: offices.map((o, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      item: {
+        '@type': 'GovernmentOffice',
+        '@id': `${SITE_URL}/${lang}${path}#${o.id}`,
+        name: o.name,
+        address: { '@type': 'PostalAddress', streetAddress: o.address, addressRegion: region, addressCountry: 'PH' },
+        ...(o.phones[0] ? { telephone: o.phones[0] } : {}),
+        ...(o.emails[0] ? { email: o.emails[0].email } : {}),
+        ...(o.hours?.length ? { openingHours: o.hours.join('; ') } : {}),
+      },
+    })),
+  };
+}
+
 /** Wraps several schema.org nodes in one JSON-LD document. */
 export function graph(...nodes: object[]) {
   return { '@context': 'https://schema.org', '@graph': nodes };

@@ -1,0 +1,135 @@
+import data from './offices.json';
+import type { Locale } from '../i18n';
+export { dialable } from './format.ts';
+
+// Government office finder. The data comes only from each agency's official office list
+// (built by scripts/offices/build.mjs); see AGENCIES[].source for the exact pages.
+
+export const OFFICES_CHECKED_ON = '2026-11-30';
+
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa';
+export type Office = {
+  id: string;
+  agency: AgencySlug;
+  name: string;
+  type: string;
+  address: string;
+  phones: string[];
+  emails: { email: string; label?: string }[];
+  hours?: string[];
+  map?: string;
+  place: string;
+};
+export type Place = { slug: string; name: string; group: 'Metro Manila' | 'Luzon' | 'Visayas' | 'Mindanao' };
+
+export const OFFICES = data.offices as Office[];
+export const PLACES = data.places as Place[];
+
+type AgencyText = { short: string; plural: string; services: string; note?: string };
+export type Agency = {
+  slug: AgencySlug;
+  name: string;
+  source: { name: string; url: string };
+  hotline?: string;
+  guides: string[]; // guide slugs worth linking from this agency's pages
+  calculators: string[];
+  en: AgencyText;
+  fil: AgencyText;
+};
+
+export const AGENCIES: Agency[] = [
+  {
+    slug: 'sss',
+    name: 'SSS',
+    source: {
+      name: 'SSS 2026 Citizen’s Charter, Branch Directory',
+      url: 'https://www.sss.gov.ph/wp-content/uploads/2026/07/2026-SSS-Citizens-Charter-1st-Edition-External-Services.pdf',
+    },
+    hotline: '1455',
+    guides: ['sss-salary-loan', 'sss-maternity-benefit', 'sss-sickness-benefit', 'sss-retirement-benefit', 'sss-unemployment-benefit', 'sss-calamity-loan'],
+    calculators: ['contributions', 'sss-maternity', 'sss-pension'],
+    en: {
+      short: 'SSS branches',
+      plural: 'SSS branches',
+      services: 'Membership, contributions, loans and benefit claims. Many services are also available online through My.SSS.',
+    },
+    fil: {
+      short: 'Mga sangay ng SSS',
+      plural: 'mga sangay ng SSS',
+      services: 'Membership, kontribusyon, loan at claim ng benepisyo. Marami ring serbisyo ang magagawa online sa My.SSS.',
+    },
+  },
+  {
+    slug: 'philhealth',
+    name: 'PhilHealth',
+    source: { name: 'PhilHealth Directory of Offices', url: 'https://www.philhealth.gov.ph/about_us/directory/' },
+    guides: ['philhealth-senior-citizens'],
+    calculators: ['contributions'],
+    en: {
+      short: 'PhilHealth offices',
+      plural: 'PhilHealth offices',
+      services: 'Membership registration, records updates and premium concerns at Local Health Insurance Offices (LHIOs), satellite offices, PhilHealth Express and service desks.',
+      note: 'Some service desks open only on certain days; the schedule is shown when PhilHealth lists one.',
+    },
+    fil: {
+      short: 'Mga opisina ng PhilHealth',
+      plural: 'mga opisina ng PhilHealth',
+      services: 'Pagpaparehistro, pag-update ng rekord at mga usapin sa premium sa mga Local Health Insurance Office (LHIO), satellite office, PhilHealth Express at service desk.',
+      note: 'May mga service desk na bukas lang sa ilang araw; ipinapakita ang iskedyul kapag inilista ito ng PhilHealth.',
+    },
+  },
+  {
+    slug: 'dfa',
+    name: 'DFA',
+    source: { name: 'DFA Office of Consular Affairs, Directory of Consular Offices', url: 'https://consular.dfa.gov.ph/directory-co/' },
+    guides: [],
+    calculators: [],
+    en: {
+      short: 'DFA passport offices',
+      plural: 'DFA consular (passport) offices',
+      services: 'Passport applications and releasing, and authentication of documents. Many offices list separate emails for passport and authentication concerns.',
+    },
+    fil: {
+      short: 'Mga DFA passport office',
+      plural: 'mga DFA consular (passport) office',
+      services: 'Pag-apply at pag-release ng passport, at authentication ng mga dokumento. Maraming opisina ang may hiwalay na email para sa passport at authentication.',
+    },
+  },
+];
+
+export const getAgency = (slug: string) => AGENCIES.find((a) => a.slug === slug);
+export const getPlace = (slug: string) => PLACES.find((p) => p.slug === slug);
+export const officesFor = (agency?: AgencySlug, place?: string) =>
+  OFFICES.filter((o) => (!agency || o.agency === agency) && (!place || o.place === place));
+
+/** Places where an agency has offices, with counts, in alphabetical order (Metro Manila first). */
+export function placesWithCounts(agency?: AgencySlug) {
+  const groupOrder = { 'Metro Manila': 0, Luzon: 1, Visayas: 2, Mindanao: 3 };
+  return PLACES.map((p) => ({ ...p, count: officesFor(agency, p.slug).length }))
+    .filter((p) => p.count > 0)
+    .sort((a, b) => groupOrder[a.group] - groupOrder[b.group] || a.name.localeCompare(b.name));
+}
+
+export const GROUP_NAMES: Record<Place['group'], Record<Locale, string>> = {
+  'Metro Manila': { en: 'Metro Manila', fil: 'Metro Manila' },
+  Luzon: { en: 'Luzon', fil: 'Luzon' },
+  Visayas: { en: 'Visayas', fil: 'Visayas' },
+  Mindanao: { en: 'Mindanao', fil: 'Mindanao' },
+};
+
+export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
+  branch: { en: 'Branch', fil: 'Sangay' },
+  'regional-office': { en: 'Regional office', fil: 'Regional office' },
+  lhio: { en: 'Local Health Insurance Office', fil: 'Local Health Insurance Office' },
+  'satellite-office': { en: 'Satellite office', fil: 'Satellite office' },
+  'philhealth-express': { en: 'PhilHealth Express', fil: 'PhilHealth Express' },
+  'service-desk': { en: 'Service desk', fil: 'Service desk' },
+  'business-center': { en: 'Business center', fil: 'Business center' },
+  'one-stop-center': { en: 'One-stop processing center', fil: 'One-stop processing center' },
+  'branch-office': { en: 'Branch office', fil: 'Branch office' },
+  'consular-office': { en: 'Consular office (passport)', fil: 'Consular office (passport)' },
+  office: { en: 'Office', fil: 'Opisina' },
+};
+
+/** A Google Maps search for the office (the DFA gives its own map link, which is used instead). */
+export const directionsUrl = (o: Office) => o.map ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${o.name}, ${o.address}`)}`;

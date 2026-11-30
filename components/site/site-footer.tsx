@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { getDictionary, type Locale } from '@/lib/i18n';
+import { OFFICE_COPY } from '@/lib/offices/copy';
 
 export function SiteFooter({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -21,6 +22,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
           <li>
             <Link href={`/${locale}/calculators`} className="inline-flex min-h-11 items-center hover:underline">
               {t.calculators}
+            </Link>
+          </li>
+          <li>
+            <Link href={`/${locale}/offices`} className="inline-flex min-h-11 items-center hover:underline">
+              {OFFICE_COPY[locale].finder}
             </Link>
           </li>
           <li>

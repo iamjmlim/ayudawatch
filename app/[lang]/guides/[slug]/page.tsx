@@ -2,8 +2,10 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Calculator, ExternalLink, ShieldCheck } from 'lucide-react';
+import { Calculator, ExternalLink, MapPin, ShieldCheck } from 'lucide-react';
 import { CALCULATORS } from '@/lib/calculators';
+import { AGENCIES } from '@/lib/offices';
+import { OFFICE_COPY } from '@/lib/offices/copy';
 import { hreflang } from '@/lib/seo';
 import { getDictionary, isLocale, type Locale } from '@/lib/i18n';
 import { GUIDES, getGuide } from '@/lib/guides';
@@ -56,6 +58,8 @@ async function GuideBody({ params }: { params: Params }) {
   const text = guide[lang];
   const checked = formatDate(guide.checkedOn, lang);
   const calc = CALCULATORS.find((c) => c.guideSlug === guide.slug);
+  // SSS and PhilHealth guides point to the office finder for that agency.
+  const officeAgency = AGENCIES.find((a) => guide.slug.startsWith(`${a.slug}-`));
 
   const jsonLd = graph(
     {
@@ -123,6 +127,16 @@ async function GuideBody({ params }: { params: Params }) {
       {text.sections.map((s) => (
         <GuideSection key={s.heading} s={s} />
       ))}
+
+      {officeAgency && (
+        <Link
+          href={`/${lang}/offices/${officeAgency.slug}`}
+          className="mt-10 flex min-h-11 items-center gap-2 rounded-lg border border-border px-5 py-3 font-medium text-primary hover:border-primary/40 hover:bg-paper"
+        >
+          <MapPin className="size-5 shrink-0" aria-hidden />
+          {OFFICE_COPY[lang].findNearest(officeAgency[lang].short)} →
+        </Link>
+      )}
 
       <p className="mt-12 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground">{t.guideNotice}</p>
     </article>

@@ -4,6 +4,7 @@ import { getSitemapStories } from '@/lib/news';
 import { GUIDES } from '@/lib/guides';
 import { CALCULATORS } from '@/lib/calculators';
 import { TABLES } from '@/lib/tables';
+import { AGENCIES, OFFICES_CHECKED_ON, placesWithCounts } from '@/lib/offices';
 
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
 
@@ -24,6 +25,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...TABLES.map((t) => ({ path: `/tables/${t.slug}`, lastModified: t.checkedOn })),
     { path: '/holidays/2026', lastModified: '2026-11-25' },
     { path: '/holidays/2027', lastModified: '2026-11-25' },
+    { path: '/offices', lastModified: OFFICES_CHECKED_ON },
+    ...AGENCIES.flatMap((a) => [
+      { path: `/offices/${a.slug}`, lastModified: OFFICES_CHECKED_ON },
+      ...placesWithCounts(a.slug).map((p) => ({ path: `/offices/${a.slug}/${p.slug}`, lastModified: OFFICES_CHECKED_ON })),
+    ]),
+    ...placesWithCounts().map((p) => ({ path: `/offices/in/${p.slug}`, lastModified: OFFICES_CHECKED_ON })),
     { path: '/which-benefits' },
     { path: '/walang-pasok', lastModified: newest },
     ...CATEGORY_SLUGS.map((c) => ({ path: `/${c}`, lastModified: newest })),

@@ -4,6 +4,7 @@ import { getActiveCategories } from '@/lib/news';
 import { LangSwitch } from './lang-switch';
 import { ThemeToggle } from './theme-toggle';
 import { SectionNav } from './section-nav';
+import { OFFICE_COPY } from '@/lib/offices/copy';
 
 export async function SiteHeader({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -13,6 +14,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
     { href: `/${locale}`, label: t.navTop },
     { href: `/${locale}/guides`, label: t.guides },
     { href: `/${locale}/calculators`, label: t.calculators },
+    { href: `/${locale}/offices`, label: OFFICE_COPY[locale].nav },
     { href: `/${locale}/walang-pasok`, label: t.suspensions },
     ...CATEGORY_SLUGS.filter((c) => active.has(c)).map((c) => ({ href: `/${locale}/${c}`, label: t.categories[c] })),
   ];

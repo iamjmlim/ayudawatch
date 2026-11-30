@@ -1,0 +1,1355 @@
+[
+ {
+  "name": "NCR OPERATIONS GROUP",
+  "address": "2F & 3F, TUAZON BLDG. NEW PANADEROS COR. SAN ROQUE ST., MANDALUYONG CITY",
+  "phone": "+63 (02) 85316461",
+  "email": "ncr@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "NCR NORTH DIVISION",
+  "address": "8F, SSS BLDG., EAST AVE., QUEZON CITY",
+  "phone": "+63 (02) 89223453",
+  "email": "ncrnorth@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BATASAN HILLS",
+  "address": "DILIMAN COMMERCIAL CENTER BLDG., 46 COMMONWEALTH AVE., BRGY. BATASAN HILLS, QUEZON CITY 1126 METRO MANILA",
+  "phone": "+63 (02) 87141567",
+  "email": "batasanhills@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "CONGRESSIONAL",
+  "address": "2F, NORTHRIDGE PLAZA BLDG., 12 CONGRESSIONAL AVE., BRGY. BAHAY TORO, QUEZON CITY 1106 METRO MANILA",
+  "phone": "+63 (02) 82943872",
+  "email": "congressional@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "CUBAO",
+  "address": "2F, PUREGOLD, AURORA BLVD. COR. GEN. SANTOS AVE., BRGY. SOCORRO, CUBAO, QUEZON CITY 1109 METRO MANILA",
+  "phone": "+63 (02) 89111864",
+  "email": "cubao@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "DEPARO",
+  "address": "METROPLAZA VICAS CAMARIN, CAMARIN ROAD, BRGY. 173, CALOOCAN CITY",
+  "phone": "+63 (02) 89617510",
+  "email": "deparo@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "DILIMAN",
+  "address": "SSS LIVELIHOOD BLDG., EAST TRIANGLE PROPERTY, EAST AVE., BRGY. PINYAHAN, DILIMAN, QUEZON CITY",
+  "phone": "+63 (02) 89247901",
+  "email": "diliman@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "EASTWOOD",
+  "address": "ABQ BLDG., E. RODRIGUEZ AVE., BRGY. BAGUMBAYAN, QUEZON CITY 1110 METRO MANILA",
+  "phone": "+63 (02) 83511623",
+  "email": "libis-eastwood@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "FAIRVIEW",
+  "address": "GEM BLDG., REGALADO AVE., BRGY. NORTH FAIRVIEW, QUEZON CITY 1121 METRO MANILA",
+  "phone": "+63 (02) 84616937",
+  "email": "fairview@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "KALOOKAN",
+  "address": "5F, SM CITY GRAND CENTRAL, RIZAL AVE. EXT., EAST GRACE PARK BRGY. 88, CALOOCAN CITY",
+  "phone": "+63 (02) 83627626",
+  "email": "kalookan@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "MALABON",
+  "address": "4F, MALABON CITISQUARE, C-4 ROAD COR. DAGAT- DAGATAN, BRGY. LONGOS, MALABON CITY 1472 METRO MANILA",
+  "phone": "+63 (02) 82875620",
+  "email": "malabon@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "NAVOTAS",
+  "address": "PHIL. MARINER BLDG., BRGY. NORTH BAY BLVD. SOUTH, NAVOTAS CITY 1485 METRO MANILA",
+  "phone": "+63 (02) 83518890",
+  "email": "navotas@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "NOVALICHES",
+  "address": "GF, ROBINSONS NOVALICHES, QUIRINO HIGHWAY, BRGY. PASONG PUTIK, NOVALICHES, QUEZON CITY",
+  "phone": "+63 (02) 89357302",
+  "email": "novaliches@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "PASO DE BLAS",
+  "address": "4F, PUREGOLD PASO DE BLAS, NLEX VALENZUELA EXIT COR. EAST SERVICE ROAD, BRGY. PASO DE BLAS, VALENZUELA CITY 1442 METRO MANILA",
+  "phone": "+63 (02) 89617424",
+  "email": "pasodeblas@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "SAN FRANCISCO DEL MONTE",
+  "address": "3F-DS2 FISHER MALL, 325 QUEZON AVE. COR. FPJ AVE., BRGY. STA. CRUZ, QUEZON CITY",
+  "phone": "+63 (02) 83711148",
+  "email": "sfdm@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "VALENZUELA",
+  "address": "GF, UNIT 110, C&B CIRCLE MALL, MAYSAN ROAD, BRGY. MALINTA, VALENZUELA CITY",
+  "phone": "+63 (02) 82924225",
+  "email": "valenzuela@sss.gov.ph",
+  "division": "NCR NORTH DIVISION"
+ },
+ {
+  "name": "NCR EAST DIVISION",
+  "address": "2F, CROMAGEN BLDG., 8007 PIONEER ST., BRGY. KAPITOLYO, PASIG CITY 1603",
+  "phone": "+63 (02) 86337616",
+  "email": "ncreast@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "ANTIPOLO",
+  "address": "2F, ANTIPOLO TRIANGLE MALL, SEN. SUMULONG MEMORIAL CIRCLE, BRGY.SAN JOSE, ANTIPOLO CITY",
+  "phone": "+63 (02) 86507627",
+  "email": "antipolo@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "MANDALUYONG- SHAW",
+  "address": "2F, 500 SHAW ZENTRUM, SHAW BLVD. CORNER LAUREL ST., BRGY. PLEASANT HILLS, MANDALUYONG CITY 1550 METRO MANILA",
+  "phone": "+63 (02) 86961060",
+  "email": "mandaluyongshaw@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "MARIKINA",
+  "address": "3F, XELAND, GIL FERNANDO AVE. CORNER GUERILLA ST., BRGY. SANTO NIÑO, MARIKINA CITY 1800 METRO MANILA",
+  "phone": "+63 (02) 86454070",
+  "email": "marikina@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "MARIKINA- MALANDAY",
+  "address": "GRACELAND PLAZA, J.P. RIZAL AVE., BRGY. MALANDAY, MARIKINA CITY 1805 METRO MANILA",
+  "phone": "+63 (02) 85321573",
+  "email": "sssmarikinamalanday@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "NEW PANADEROS",
+  "address": "2F & 3F, TUAZON BLDG., NEW PANADEROS COR. SAN ROQUE ST., MANDALUYONG CITY 1550 METRO MANILA",
+  "phone": "+63 (02) 85341445",
+  "email": "newpanaderos@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "ORTIGAS",
+  "address": "LOWER LEVEL 1, WEST LANE, ROBINSONS GALLERIA, EDSA COR. ORTIGAS AVE., BRGY. UGONG NORTE, QUEZON CITY 1110 METRO MANILA",
+  "phone": "+63 (02) 82340790",
+  "email": "ortigas@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "PASIG-MABINI",
+  "address": "MARIUS ARCADIA BLDG., C. RAYMUNDO AVE. COR. PAG-ASA ST., BRGY. CANIOGAN, PASIG CITY",
+  "phone": "+63 (02) 86436310",
+  "email": "pasigrotunda@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "PASIG-PIONEER",
+  "address": "2F, CROMAGEN BLDG., 8007 PIONEER ST., BRGY. KAPITOLYO, PASIG CITY 1603 METRO MANILA",
+  "phone": "+63 (02) 87212473",
+  "email": "pasigpioneer@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "PASIG-ROSARIO",
+  "address": "ALFONSO COMMERCIAL COMPLEX, 185 DR. SIXTO ANTONIO AVE., BRGY. ROSARIO, PASIG CITY 1609 METRO MANILA",
+  "phone": "+63 (02) 86333986",
+  "email": "pasigrosario@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "SAN JUAN",
+  "address": "GLIALCON VILLAS BLDG. 1, 128 F. BLUMENTRITT ST., BRGY. BATIS, SAN JUAN CITY 1500 METRO MANILA",
+  "phone": "+63 (02) 87215195",
+  "email": "sanjuan@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "TANAY",
+  "address": "KM. 54, MANILA EAST ROAD, BRGY. TANDANG KUTYO, TANAY 1980 RIZAL",
+  "phone": "+63 (02) 86961078",
+  "email": "tanay@sss.gov.ph",
+  "division": "NCR EAST DIVISION"
+ },
+ {
+  "name": "NCR WEST DIVISION",
+  "address": "GF, PADILLA DELOS REYES BLDG., 232 JUAN LUNA ST., BRGY. 291, BINONDO, MANILA CITY 1006 METRO MANILA",
+  "phone": "+63 (02) 83959897",
+  "email": "ncrwest@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BINONDO",
+  "address": "GF, PADILLA DELOS REYES BLDG., 232 JUAN LUNA ST., BRGY. 291, BINONDO, MANILA CITY 1006 METRO MANILA",
+  "phone": "+63 (02) 82453187",
+  "email": "binondo@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "LEGARDA",
+  "address": "COBEE BLDG., 2485 LEGARDA ST., BRGY. 412, SAMPALOC, MANILA CITY 1008 METRO MANILA",
+  "phone": "+63 (02) 87349293",
+  "email": "legarda@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "MANILA",
+  "address": "C-201, 2F, ZEN TOWER 2, 1111 NATIVIDAD A. LOPEZ ST., BRGY. 659, ERMITA, MANILA CITY 1000 METRO MANILA",
+  "phone": "+63 (02) 85275488",
+  "email": "manila@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "PASAY-CCP COMPLEX",
+  "address": "SEASCAPE VILLAGE, ATANG DELA RAMA COR. ZOILO HILARIO STS., CCP COMPLEX, BRGY. 76, PASAY CITY 1302 METRO MANILA",
+  "phone": "+63 (02) 85561556",
+  "email": "pasayroxas@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "PASAY-TAFT",
+  "address": "ERL INVESTMENT CORP. BLDG., 2532 TAFT AVE., BRGY. 93, PASAY CITY 1303 METRO MANILA",
+  "phone": "+63 (02) 85517645",
+  "email": "pasaytaft@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "STA. MESA",
+  "address": "2F, J & T BLDG., 3894 RAMON MAGSAYSAY BLVD. COR. SANTOL EXT., BRGY. 587-A, SAMPALOC, MANILA CITY 1016 METRO MANILA",
+  "phone": "+63 (02) 87130509",
+  "email": "stamesa@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "TONDO",
+  "address": "ST CONDOMINIUM, 1480 G. MASANGKAY ST. COR. BAMBANG ST., BRGY. 261, TONDO, MANILA CITY 1013 METRO MANILA",
+  "phone": "+63 (02) 82571531",
+  "email": "tondo@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "WELCOME",
+  "address": "ESPAÑA TOWER CONDOMINIUM, ESPAÑA BLVD. COR. JOSEFINA ST., BRGY. 512, SAMPALOC, MANILA CITY 1008 METRO MANILA",
+  "phone": "+63 (02) 87810053",
+  "email": "welcome@sss.gov.ph",
+  "division": "NCR WEST DIVISION"
+ },
+ {
+  "name": "NCR SOUTH DIVISION",
+  "address": "2F, SSS MAKATI BLDG., 6782 AYALA AVE. COR. RUFINO ST., MAKATI CITY",
+  "phone": "+63 (02) 88134301",
+  "email": "ncrsouth@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "ALABANG- MUNTINLUPA",
+  "address": "GF & 2F NORFIL BLDG., 22 NATIONAL HIGHWAY, BRGY. PUTATAN, MUNTINLUPA CITY 1776 METRO MANILA",
+  "phone": "+63 (02) 88072608",
+  "email": "alabang@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "ALABANG - ZAPOTE",
+  "address": "2F, ESTRELLITA CENTER, ALABANG-ZAPOTE ROAD, BRGY. NEW ALABANG, MUNTINLUPA CITY 1780 METRO MANILA",
+  "phone": "+63 (02) 88944220",
+  "email": "alabangzapote@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "BICUTAN-SUN VALLEY",
+  "address": "FTO BLDG., 4145 SUN VALLEY DRIVE, BRGY. SUN VALLEY, BICUTAN, PARAÑAQUE CITY 1700 METRO MANILA",
+  "phone": "+63 (02) 85192406",
+  "email": "bicutansunvalley@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "LAS PIÑAS",
+  "address": "LGF, SM SOUTHMALL, ALABANG-ZAPOTE ROAD, BRGY. ALMANZA UNO, LAS PIÑAS CITY 1750 METRO MANILA",
+  "phone": "+63 (02) 88744744",
+  "email": "laspinas@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "MAKATI-CHINO ROCES",
+  "address": "2F, MAKATI CENTRAL SQUARE, 2130 CHINO ROCES AVE., BRGY. PIO DEL PILAR, MAKATI CITY 1230 METRO MANILA",
+  "phone": "+63 (02) 88137801",
+  "email": "makatichinoroces@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "MAKATI-GIL PUYAT",
+  "address": "ECC BLDG., 355 GIL PUYAT AVE., BRGY. BEL-AIR, MAKATI CITY 1209 METRO MANILA",
+  "phone": "+63 (02) 88967134",
+  "email": "makatigilpuyat@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "MAKATI- GUADALUPE",
+  "address": "3F, GUADALUPE COMMERCIAL COMPLEX, 9 EDSA, BRGY. GUADALUPE NUEVO, MAKATI CITY 1212 METRO MANILA",
+  "phone": "+63 (02) 85561848",
+  "email": "makatiguadalupe@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "MAKATI-JP RIZAL",
+  "address": "3F, KBC BLDG., 353 J.P. RIZAL ST., BRGY. OLYMPIA, MAKATI CITY 1207 METRO MANILA",
+  "phone": "+63 (02) 88992916",
+  "email": "makatijprizal@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "PARAÑAQUE",
+  "address": "2F, PUREGOLD SUCAT, DR. A. SANTOS AVE., BRGY. SAN ISIDRO, SUCAT, PARAÑAQUE CITY 1715 METRO MANILA",
+  "phone": "+63 (02) 88250077",
+  "email": "paranaque@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "PARAÑAQUE- TAMBO",
+  "address": "3F, AIRPORT GLOBAL PLAZA, NAIA ROAD, BRGY. TAMBO, PARAÑAQUE CITY 1701 METRO MANILA",
+  "phone": "+63 (02) 88942913",
+  "email": "paranaquetambo@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "TAGUIG",
+  "address": "UNIT 705, 7F, SM AURA TOWER, BRGY. FORT BONIFACIO, TAGUIG CITY 1634 METRO MANILA",
+  "phone": "+63 (02) 85563686",
+  "email": "taguig@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "TAGUIG-GATE",
+  "address": "3 3F, GATE 3 PLAZA, LAWTON AVE. COR. JULIANO AVE., PH 3, AFPOVAI, BRGY. WESTERN BICUTAN, TAGUIG CITY 1634 METRO MANILA",
+  "phone": "+63 (02) 89310592",
+  "email": "taguig-gate3@sss.gov.ph",
+  "division": "NCR SOUTH DIVISION"
+ },
+ {
+  "name": "LUZON OPERATIONS GROUP",
+  "address": "7F, SSS BLDG., EAST AVE., QUEZON CITY",
+  "phone": "+63 (02) 89221064",
+  "email": "luzon@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "LUZON NORTH DIVISION",
+  "address": "1 SSS BLDG., HARRISON ROAD, BRGY. HARRISON- CLAUDIO CARANTES, BAGUIO CITY 2600 BENGUET",
+  "phone": "+63 (074) 4470362",
+  "email": "luzonnorth@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "AGOO",
+  "address": "3F, B & D BLDG., MC ARTHUR HIGHWAY, BRGY. SAN ANTONIO, AGOO 2504 LA UNION",
+  "phone": "+63 (072) 6822779",
+  "email": "agoo@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "BAGUIO",
+  "address": "SSS BLDG., HARRISON ROAD, BRGY. HARRISON- CLAUDIO CARANTES, BAGUIO CITY 2600 BENGUET",
+  "phone": "+63 (074) 4423705",
+  "email": "baguio@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "BANGUED",
+  "address": "SEARES BLDG., RIZAL ST., BRGY. ZONE 5, BANGUED 2800 ABRA",
+  "phone": "+63 (074) 7527476",
+  "email": "bangued@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "BONTOC",
+  "address": "A. KIAT-ONG BLDG., LOK- ONG ST., BRGY. POBLACION, BONTOC 2616 MT. PROVINCE",
+  "phone": "+63 (074) 6330007",
+  "email": "bontoc@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "CANDON",
+  "address": "BRGY. SAN NICOLAS, CANDON CITY 2710 ILOCOS SUR",
+  "phone": "+63 (077) 6040343",
+  "email": "candon@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "LA TRINIDAD",
+  "address": "GF, JEWEL IGOROT BLDG., KM. 4, BRGY. BALILILA, LA TRINIDAD 2601 BENGUET",
+  "phone": "+63 (074) 4224702",
+  "email": "malatagdg@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "LA UNION",
+  "address": "SSS BLDG., GOVERNMENT CENTER, BRGY. SEVILLA, SAN FERNANDO CITY 2500 LA UNION",
+  "phone": "+63 (072) 2425812",
+  "email": "launion@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "LAOAG",
+  "address": "RT BUENO BLDG., DON E. RUIZ ST., BRGY. 18-SAN QUIRINO (POB.), LAOAG CITY 2900 ILOCOS NORTE",
+  "phone": "+63 (077) 7714414",
+  "email": "laoag@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "VIGAN",
+  "address": "2F, UNP TOWN CENTER, BRGY. TAMAG, VIGAN CITY 2700 ILOCOS SUR",
+  "phone": "+63 (077) 7222360",
+  "email": "vigan@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "LUZON NORTH DIVISION",
+  "address": "2 2F, PUREGOLD CAUAYAN, DON JUAN DACANAY ST., BRGY. SAN FERMIN, CAUAYAN CITY 3305 ISABELA",
+  "phone": "+63 (078) 6521215",
+  "email": "luzonnorth2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "CAUAYAN, ISABELA",
+  "address": "2F, PUREGOLD CAUAYAN, DON JUAN DACANAY ST., BRGY. SAN FERMIN, CAUAYAN CITY 3305 ISABELA",
+  "phone": "+63 (078) 6522083",
+  "email": "cauayan@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "ILAGAN",
+  "address": "2F, NORTH STAR MALL, MAHARLIKA HIGHWAY, BRGY. ALIBAGU, ILAGAN CITY 3300 ISABELA",
+  "phone": "+63 (078) 3232182",
+  "email": "ilagan@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "SANTIAGO, ISABELA",
+  "address": "2F, XENTRO MALL SANTIAGO, FOUR LANES ST. COR. MAHARLIKA HIGHWAY, BRGY. VILLASIS, SANTIAGO CITY 3311 ISABELA",
+  "phone": "+63 (078) 3050498",
+  "email": "santiago@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "SOLANO",
+  "address": "GUEVARDAN BLDG., BURGOS ST., BRGY. QUEZON, SOLANO 3709 NUEVA VIZCAYA",
+  "phone": "+63 (078) 3267325",
+  "email": "solano@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "TUGUEGARAO",
+  "address": "LINGKOD PINOY CENTER, LEVEL 2, ROBINSONS PLACE, BRGY. TANZA, TUGUEGARAO CITY, CAGAYAN",
+  "phone": "+63 (078) 8442108",
+  "email": "tuguegarao@sss.gov.ph",
+  "division": "LUZON NORTH DIVISION"
+ },
+ {
+  "name": "LUZON CENTRAL 1 DIVISION",
+  "address": "SSS BLDG., MACABULOS DRIVE, BRGY. SAN VICENTE, TARLAC CITY 2300 TARLAC",
+  "phone": "+63 (045) 9826967",
+  "email": "luzoncentral@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "ALAMINOS",
+  "address": "AMA BLDG., MARCOS AVE., BRGY. PALAMIS, ALAMINOS CITY 2404 PANGASINAN",
+  "phone": "+63 (075) 6960752",
+  "email": "alaminos@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "BALANGA",
+  "address": "GF, WONG CHUN KAR BLDG., ROTARY AVE., BRGY. TENEJERO, BALANGA CITY 2100 BATAAN",
+  "phone": "+63 (047) 2373349",
+  "email": "balanga@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "BALER",
+  "address": "2F, NE MALL BALER, NATIONAL HIGHWAY, BRGY. SUKLAYIN, BALER 3200 AURORA",
+  "phone": "+63 9203883968",
+  "email": "baler@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "CABANATUAN",
+  "address": "NE PACIFIC SHOPPING CENTER, KM. 111, MAHARLIKA HIGHWAY, BRGY. HERMOGENES C. CONCEPCION, SR., CABANATUAN CITY 3100 NUEVA ECIJA",
+  "phone": "+63 (044) 4630691",
+  "email": "cabanatuan@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "CAMILING",
+  "address": "JULIAN QUI BLDG., BONIFACIO ST., BRGY. POBLACION H, CAMILING, TARLAC",
+  "phone": "+63 (045) 9340463",
+  "email": "camiling@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "DAGUPAN",
+  "address": "EAST GATE PLAZA, AB FERNANDEZ AVE., BRGY. MAYOMBO, DAGUPAN CITY 2400 PANGASINAN",
+  "phone": "+63 (075) 5234094",
+  "email": "dagupan@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "IBA",
+  "address": "GF & 2F, ACM BLDG. II, NATL. ROAD, BRGY. PALANGINAN, IBA 2201 ZAMBALES",
+  "phone": "+63 (047) 6030487",
+  "email": "iba@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "MARIVELES- BEPZ",
+  "address": "BASEMENT, AFAB ADMINISTRATION BLDG., FREEPORT AREA OF BATAAN, BRGY. MALAYA, MARIVELES 2106 BATAAN",
+  "phone": "+63 (047) 9354479",
+  "email": "mariveles@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "SAN CARLOS, PANGASINAN",
+  "address": "2F, SAN CARLOS TOWN CENTER, RIZAL AVE. COR. ZAMORA ST., BRGY. RIZAL (POB.), SAN CARLOS CITY 2420 PANGASINAN",
+  "phone": "+63 9564913175/ 9272574801",
+  "email": "sancarlospangasinan@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "SAN JOSE NE",
+  "address": "NE BODEGA, BRGY. ABAR 2ND, SAN JOSE CITY 3121 NUEVA ECIJA",
+  "phone": "+63 (044) 9587502",
+  "email": "sanjosene@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "TARLAC",
+  "address": "SSS BLDG., MACABULOS DRIVE, BRGY. SAN VICENTE, TARLAC CITY 2300 TARLAC",
+  "phone": "+63 (045) 9823366",
+  "email": "tarlac@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "URDANETA",
+  "address": "3F, GOVERNMENT CENTER CB MALL, MCARTHUR HIGHWAY, BRGY. NANCAYASAN, URDANETA CITY 2428 PANGASINAN",
+  "phone": "+63 (075) 5688512",
+  "email": "urdaneta@sss.gov.ph",
+  "division": "LUZON CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "LUZON CENTRAL 2 DIVISION",
+  "address": "SSS BLDG. DIOSDADO MACAPAGAL GOVT. CENTER, BRGY. MAIMPIS, SAN FERNANDO CITY 2000 PAMPANGA",
+  "phone": "+63 (045) 4555359",
+  "email": "luzoncentral2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "ANGELES",
+  "address": "LEVEL 3, MARQUEE MALL, FRANCISCO G. NEPO AVE., BRGY. PULONG MARAGUL, ANGELES CITY 2009 PAMPANGA",
+  "phone": "+63 (045) 3084158",
+  "email": "angeles@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "BALIUAG",
+  "address": "GF & 2F, A&C BLDG., B.S. AQUINO AVE., BRGY. TANGOS, BALIUAG 3006 BULACAN",
+  "phone": "+63 (044) 7978871",
+  "email": "baliuag@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "BOCAUE",
+  "address": "ORO VILLAS 2, 229 MCARTHUR HIGHWAY, BRGY. WAKAS, BOCAUE 3018 BULACAN",
+  "phone": "+63 (044) 7691644",
+  "email": "bocaue@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "DAU",
+  "address": "GF & 2F, PUREGOLD DAU, MCARTHUR HIGHWAY, BRGY. DAU, MABALACAT CITY 2010 PAMPANGA",
+  "phone": "+63 (045) 4042129",
+  "email": "dau@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "MALOLOS",
+  "address": "GF & 2F, N-4 BLDG., THE CABANAS, MCARTHUR HIGHWAY, BRGY. LONGOS, MALOLOS CITY 3000 BULACAN",
+  "phone": "+63 (044) 8963325",
+  "email": "malolos@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "MEYCAUAYAN",
+  "address": "2F, ESPERANZA MALL, MAC ARTHUR HIGHWAY, BRGY. CALVARIO, MEYCAUAYAN CITY 3020 BULACAN",
+  "phone": "+63 (044) 2285886",
+  "email": "meycauayan@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "OLONGAPO",
+  "address": "WONG CHUN KAR BLDG., 35 GORDON AVE., BRGY. PAG- ASA, OLONGAPO CITY 2200 ZAMBALES",
+  "phone": "+63 (047) 2235201",
+  "email": "olongapo@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "PAMPANGA",
+  "address": "SSS BLDG., BRGY. MAIMPIS, SAN FERNANDO CITY 2000 PAMPANGA",
+  "phone": "+63 (045) 8613175",
+  "email": "pampanga@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "SAN JOSE DEL MONTE",
+  "address": "STARMALL SAN JOSE DEL MONTE, QUIRINO HIGHWAY, KAYPIAN ROAD, BRGY. KAYPIAN, SAN JOSE DEL MONTE 3023 BULACAN",
+  "phone": "+63 (044) 7970394",
+  "email": "sjdm@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "STA. MARIA",
+  "address": "ONE SANTIAGO PARK, NEW BYPASS ROAD, BRGY. BAGBAGUIN, STA. MARIA, BULACAN",
+  "phone": "+63 (044) 8150898",
+  "email": "stamaria@sss.gov.ph",
+  "division": "LUZON CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "LUZON SOUTH DIVISION",
+  "address": "1 SSS BLDG., BALAGTAS BLVD. COR. M. PAULINO ST., BRGY. III-A (POB.), SAN PABLO CITY 4000 LAGUNA",
+  "phone": "+63 (049) 5620324",
+  "email": "luzonsouth@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BACOOR",
+  "address": "JOLLY HOME APARTELLE, AGUINALDO HIGHWAY COR. COASTAL ROAD, BRGY. TALABA 7, BACOOR CITY 4102 CAVITE",
+  "phone": "+63 (046) 4722368",
+  "email": "bacoor@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "BIÑAN",
+  "address": "LEVEL 3, CENTRAL MALL BIÑAN, MALVAR ST., BRGY. SAN VICENTE, BIÑAN 4024 LAGUNA",
+  "phone": "+63 (049) 5116758",
+  "email": "binan@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "CALAMBA",
+  "address": "SSS BLDG., NATIONAL HIGHWAY, BRGY. PARIAN, CALAMBA CITY 4027 LAGUNA",
+  "phone": "+63 (049) 5456860",
+  "email": "calamba@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "CARMONA",
+  "address": "2F, REMINGTON PLAZA, GOVERNOR'S DRIVE, BRGY. 8 (POB.), CARMONA 4116 CAVITE",
+  "phone": "+63 (046) 4130683",
+  "email": "carmona@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "DASMARIÑAS",
+  "address": "2F, CENTRAL MALL ANNEX, KM. 28, SALITRAN ROAD COR. AGUINALDO HIGWAY, BRGY. SALITRAN II, DASMARIÑAS CITY 4114 CAVITE",
+  "phone": "+63 (046) 4166170",
+  "email": "dasmarinas@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "INFANTA",
+  "address": "CNV BUSINESS HUB, 311 GENERAL LUNA ST., BRGY. POBLACION 39, INFANTA 4336 QUEZON",
+  "phone": "+63 (042) 5352707",
+  "email": "infanta@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "LUCENA",
+  "address": "LUCENA GRAND CENTRAL TERMINAL BLDG., DIVERSION ROAD, BRGY. ILAYANG DUPAY, LUCENA CITY 4301 QUEZON",
+  "phone": "+63 (042) 7108626",
+  "email": "lucena@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "ROSARIO",
+  "address": "ABUTIN BLDG., 248 GEN. TRIAS DRIVE, BRGY. TEJEROS CONVENTION, ROSARIO 4106 CAVITE",
+  "phone": "+63 (046) 4370025",
+  "email": "epzarosario@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "SAN PABLO",
+  "address": "SSS BLDG., BALAGTAS BLVD. COR. M. PAULINO ST., BRGY. III-A (POB.), SAN PABLO CITY 4000 LAGUNA",
+  "phone": "+63 (049) 5210831",
+  "email": "sanpablo@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "SAN PEDRO",
+  "address": "2F, ROBINSONS GALLERIA SOUTH, KM. 31, NATIONAL HIGHWAY, BRGY. NUEVA, SAN PEDRO CITY 4023 LAGUNA",
+  "phone": "+63 (02) 82922554",
+  "email": "sanpedro@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "SANTA ROSA",
+  "address": "3F, ROBINSONS SANTA ROSA, BRGY. TAGAPO, SANTA ROSA CITY, LAGUNA",
+  "phone": "+63 (049) 5430844",
+  "email": "starosa@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "STA. CRUZ",
+  "address": "GF, METRO CENTRAL MALL, SITIO ANTIPOLO, BRGY. LABUIN, STA. CRUZ, LAGUNA",
+  "phone": "+63 (049) 5014531",
+  "email": "stacruz@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "TAGAYTAY",
+  "address": "LGF, PRIMARK TOWN CENTER, BRGY. MAHARLIKA EAST, TAGAYTAY CITY 4120 CAVITE",
+  "phone": "+63 9274359018",
+  "email": "tagaytay@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "LUZON SOUTH DIVISION",
+  "address": "2 SSS BLDG., NATIONAL HIGHWAY, BRGY. KUMINTANG ILAYA, BATANGAS CITY 4200 BATANGAS",
+  "phone": "+63 (043) 7235185",
+  "email": "luzonsouth2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BATANGAS",
+  "address": "SSS BLDG., NATIONAL HIGHWAY, BRGY. KUMINTANG ILAYA, BATANGAS CITY 4200 BATANGAS",
+  "phone": "+63 (043) 7233873",
+  "email": "batangas@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "BOAC",
+  "address": "10 DE OKTUBRE ST., BRGY. MALUSAK, BOAC 4900 MARINDUQUE",
+  "phone": "+63 (042) 3321872",
+  "email": "boac@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "CALAPAN",
+  "address": "AQUA TIERRA ONE BLDG., ROXAS DRIVE, BRGY. SANTO NIÑO, CALAPAN 5200 ORIENTAL MINDORO",
+  "phone": "+63 (043) 2867133",
+  "email": "calapan@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "LEMERY",
+  "address": "SM CENTER LEMERY, ILLUSTRE AVE. COR. CALLE P. GOMEZ ST. BRGY. DISTRICT IV (POB.) LEMERY, BATANGAS",
+  "phone": "+63 (043) 3182623",
+  "email": "lemery@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "LIPA",
+  "address": "GF & 2F, THE ONLY PLACE BUSINESS CENTER, BRGY. MARAUOY, LIPA CITY 4217 BATANGAS",
+  "phone": "+63 (043) 7567507",
+  "email": "lipa@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "ODIONGAN",
+  "address": "LFH SUITE PROMENADE, J.P. LAUREL ST., BRGY. DAPAWAN, ODIONGAN, ROMBLON",
+  "phone": "+63 (042) 5675114",
+  "email": "odiongan@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "PUERTO PRINCESA",
+  "address": "GF, GRANDWAY BLDG., EASTVILLE CITY WALK, BRGY. SAN PEDRO, PUERTO PRINCESA 5300 PALAWAN",
+  "phone": "+63 (048) 4337147",
+  "email": "puertoprincesa@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "SAN JOSE, MINDORO",
+  "address": "OCC. 2F, BALMES BLDG., DIEGO SILANG ST., BRGY. 5, SAN JOSE 5100 OCCIDENTAL MINDORO",
+  "phone": "+63 (043) 4570093",
+  "email": "sanjose@sss.gov.ph",
+  "division": "LUZON SOUTH DIVISION"
+ },
+ {
+  "name": "LUZON BICOL DIVISION",
+  "address": "SSS BLDG., BRGY. CONCEPCION PEQUEÑA, NAGA CITY 4400 CAMARINES SUR",
+  "phone": "+63 (054) 2508120",
+  "email": "luzonbicol@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "DAET",
+  "address": "CHING BLDG., MERCHANT ST., CENTRAL PLAZA COMPLEX, BRGY. LAG-ON, DAET 4600 CAMARINES NORTE",
+  "phone": "+63 (054) 5712764",
+  "email": "daet@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "IRIGA",
+  "address": "CERILLO BLDG., 272 NATIONAL HIGHWAY, BRGY. SAN NICOLAS, IRIGA CITY 4431 CAMARINES SUR",
+  "phone": "+63 (054) 4560876",
+  "email": "iriga@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "LEGAZPI",
+  "address": "MORANTE BLDG., IMPERIAL COURT SUBD., PHASE II, BRGY. 23 (IMPERIAL COURT SUBD.), LEGAZPI CITY 4500 ALBAY",
+  "phone": "+63 (052) 2012700",
+  "email": "legaspi@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "MASBATE",
+  "address": "GF & 2F, KLM DE LUNA BLDG., 30 MABINI ST., BRGY. CENTRO (POB.), MASBATE CITY 5400 MASBATE",
+  "phone": "+63 (056) 5880711",
+  "email": "masbate@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "NAGA",
+  "address": "SSS BLDG., BRGY. CONCEPCION PEQUEÑA, NAGA CITY 4400 CAMARINES SUR",
+  "phone": "+63 (054) 4729791",
+  "email": "naga@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "SORSOGON",
+  "address": "SSS BLDG., MAHARLIKA HIGHWAY, BRGY. GUINLAJON, SORSOGON CITY",
+  "phone": "+63 (056) 2111638",
+  "email": "sorsogon@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "TABACO",
+  "address": "J. SPAZIO BLDG., ZIGA AVE., BRGY. TAGAS, TABACO CITY 4511 ALBAY",
+  "phone": "+63 (052) 8303092",
+  "email": "tabaco@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "VIRAC",
+  "address": "P. ARAOJO SHOPPING ARCADE, BRGY. CAVINITAN, VIRAC 4800 CATANDUANES",
+  "phone": "",
+  "email": "virac@sss.gov.ph",
+  "division": "LUZON BICOL DIVISION"
+ },
+ {
+  "name": "VISAYAS OPERATIONS GROUP",
+  "address": "SSS BLDG., OSMEÑA BLVD., BRGY. KALUBIHAN, CEBU CITY 6000 CEBU",
+  "phone": "+63 (032) 2531085",
+  "email": "visayas@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "VISAYAS CENTRAL 1 DIVISION",
+  "address": "3F, SSS BLDG., OSMEÑA BLVD., BRGY. KALUBIHAN, CEBU CITY 6000 CEBU",
+  "phone": "+63 (032) 2531085",
+  "email": "visayascentral1@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BOGO",
+  "address": "GF & 2F, OSING BLDG., SIM BOGO BUSINESS PARK, P. RODRIGUEZ ST., BRGY. LA PURISIMA CONCEPCION (POB.), BOGO CITY 6010 CEBU",
+  "phone": "+63 (032) 4348692",
+  "email": "bogo@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "CEBU",
+  "address": "SSS BLDG., OSMEÑA BLVD., BRGY. KALUBIHAN, CEBU CITY 6000 CEBU",
+  "phone": "+63 (032) 5059301",
+  "email": "cebu@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "CEBU-NRA",
+  "address": "LEVEL 3, LINGKOD PINOY CENTER, ROBINSONS GALLERIA CEBU, MANGO AVE. EXT., BRGY. TEJERO, CEBU CITY 6000 CEBU",
+  "phone": "+63 (032) 2552705",
+  "email": "cebu-nra@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "DANAO",
+  "address": "2F, CITY MALL DANAO, OLIVER SR. EXT. COR. F. RALOTA ST., BRGY. POBLACION, DANAO CITY 6004 CEBU",
+  "phone": "+63 (032) 3409200",
+  "email": "danao@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "LAPU-LAPU",
+  "address": "GF, ANNEX BLDG., GAISANO MACTAN ISLAND MALL, BRGY. PAJO, LAPU- LAPU CITY 6015 CEBU",
+  "phone": "+63 (032) 3411004",
+  "email": "lapu-lapu@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "MANDAUE",
+  "address": "2F, PARKMALL, OUANO AVE., BRGY. GUIZO, MANDAUE CITY, CEBU",
+  "phone": "+63 (032) 3464983",
+  "email": "mandaue@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "TAGBILARAN",
+  "address": "2F, GALLERIA LUISA BLDG., GOV. CELESTINO GALLARES ST., BRGY. POBLACION 2, TAGBILARAN CITY 6300 BOHOL",
+  "phone": "+63 (038) 4123934",
+  "email": "tagbilaran@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "TALISAY",
+  "address": "2F, ROSALIE BLDG., GAISANO GRAND FIESTA MALL, HIGHWAY, BRGY. TABUNOK, TALISAY 6045 CEBU",
+  "phone": "+63 (032) 5207234",
+  "email": "talisay@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "TOLEDO",
+  "address": "2F, TE BLDG., DIOSDADO MACAPAGAL HIGHWAY, BRGY. SANGI, TOLEDO CITY 6038 CEBU",
+  "phone": "+63 (032) 4679644",
+  "email": "toledo@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 1 DIVISION"
+ },
+ {
+  "name": "VISAYAS CENTRAL 2 DIVISION",
+  "address": "GF, YUVALLOS BLDG., D. VELOSO AVE., BRGY. PUNTA, ORMOC CITY 6541 LEYTE",
+  "phone": "+63 (053) 2554658",
+  "email": "visayascentral2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "CALBAYOG",
+  "address": "GF, 5RR BLDG., RUEDA ST., BRGY. AWANG EAST (POB.), CALBAYOG CITY, WESTERN SAMAR",
+  "phone": "+63 (055) 2092738",
+  "email": "calbayog@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "CATBALOGAN",
+  "address": "NOYDEN BLDG., SAN BARTHOLOMEW ST., BRGY. 7, CATBALOGAN CITY 6700 WESTERN SAMAR",
+  "phone": "+63 9178229106",
+  "email": "catbalogan@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "MAASIN",
+  "address": "JQD BLDG., KANGLEON ST., BRGY. MANTAHAN (POB.), MAASIN CITY 6600 SOUTHERN LEYTE",
+  "phone": "+63 (053) 3812117",
+  "email": "maasin@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "ORMOC",
+  "address": "GF, YUVALLOS BLDG., D. VELOSO AVE., BRGY. PUNTA, ORMOC CITY 6541 LEYTE",
+  "phone": "+63 (053) 5612476",
+  "email": "ormoc@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "TACLOBAN",
+  "address": "GF & 2F, CAROLINE CORDIEL BLDG., 103 LOPEZ JAENA ST. COR. M.H. DEL PILAR ST., BRGY. 2, TACLOBAN CITY 6500 LEYTE",
+  "phone": "+63 (053) 8321160",
+  "email": "tacloban@sss.gov.ph",
+  "division": "VISAYAS CENTRAL 2 DIVISION"
+ },
+ {
+  "name": "VISAYAS WEST DIVISION",
+  "address": "1 SSS BLDG., LACSON ST., BRGY. 17 (POB.), BACOLOD CITY 6100 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 4339434",
+  "email": "visayaswest1@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BACOLOD",
+  "address": "SSS BLDG., LACSON ST., BRGY. 17 (POB.), BACOLOD CITY 6100 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 4332293",
+  "email": "bacolod@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "BACOLOD EAST",
+  "address": "EAST ONE ATRIUM BLDG., BURGOS EXT., BRGY. VILLAMONTE, BACOLOD CITY 6100 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 4416599",
+  "email": "bacolodeast@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "BAGO",
+  "address": "TOPBRANDS BLDG., RIZAL ST., BRGY. POBLACION, BAGO CITY 6101 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 7328888",
+  "email": "bagobranch@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "BAIS",
+  "address": "AMORGANDA BLDG., NATIONAL HIGHWAY, BRGY. TALUNGON, BAIS CITY 6206 NEGROS ORIENTAL",
+  "phone": "+63 (035) 5415361",
+  "email": "bais@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "DUMAGUETE",
+  "address": "MM KHO BLDG., ROMERO HIGHWAY, BRGY. BAGACAY, DUMAGUETE CITY 6200 NEGROS ORIENTAL",
+  "phone": "+63 (035) 2254340",
+  "email": "dumaguete@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "KABANKALAN",
+  "address": "GF, PPZ ENTERPRISE-NZ COMMERCIAL BLDG., J.Y. PEREZ AVE., NATIONAL HIGHWAY, BRGY. TALUBANGI, KABANKALAN CITY 6111 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 4712224",
+  "email": "kabankalan@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "SAGAY",
+  "address": "GF, SQUARE AND CIRCLE'S BLDG., BRGY. OLD SAGAY, SAGAY CITY 6122 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 4880112",
+  "email": "sagay@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "SAN CARLOS, NEGROS OCCIDENTAL",
+  "address": "GF & 2F, BAYANILAJJ BLDG., COR. AZCONA & BROCE STS., BRGY. 4, SAN CARLOS CITY 6127 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 3125422",
+  "email": "sancarlos@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "VICTORIAS",
+  "address": "GF, REDKEY BLDG., OSMEÑA AVE., BRGY. 5, VICTORIAS CITY 6119 NEGROS OCCIDENTAL",
+  "phone": "+63 (034) 3992953",
+  "email": "victorias@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "VISAYAS WEST DIVISION",
+  "address": "2 GT PLAZA MALL, M.H. DEL PILAR ST., BRGY. POBLACION MOLO, ILOILO CITY 5000 ILOILO",
+  "phone": "+63 (033) 3302963",
+  "email": "visayaswest2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "ANTIQUE",
+  "address": "LGF, CITYMALL ANTIQUE, BRGY. 4, SAN JOSE, ANTIQUE",
+  "phone": "+63 (036) 5408112",
+  "email": "antique@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "ILOILO-CENTRAL",
+  "address": "GF, CITY MALL PAVIA, VP FERNANDO LOPEZ AVE. COR. ILOILO CIRCUMFERENTIAL RD. 1, BRGY. UNGKA II, PAVIA, ILOILO",
+  "phone": "+63 (033) 3375533",
+  "email": "iloilo@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "ILOILO- MANDURRIAO",
+  "address": "UNIT B1-B4, ILOILO FESTIVE WALK MALL ANNEX, MEGAWORLD BLVD., BRGY. BUHANG TAFT NORTH MANDURRIAO, ILOILO CITY",
+  "phone": "+63 (033) 3302963",
+  "email": "iloilo2@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "KALIBO",
+  "address": "GF & 2F, CASA CONSTANCIA BLDG., ROXAS AVE. EXT., BRGY. ANDAGAO, KALIBO 5600 AKLAN",
+  "phone": "+63 (036) 5008360",
+  "email": "kalibo@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "ROXAS",
+  "address": "CITY MALL ROXAS ANNEX BLDG., ARNALDO BLVD., BRGY. BAYBAY, ROXAS CITY 5800 CAPIZ",
+  "phone": "+63 (036) 5223839",
+  "email": "roxas@sss.gov.ph",
+  "division": "VISAYAS WEST DIVISION"
+ },
+ {
+  "name": "MINDANAO OPERATIONS GROUP",
+  "address": "SSS BLDG., J.P. LAUREL AVE., BAJADA, DAVAO CITY",
+  "phone": "+63 (082) 2223023",
+  "email": "mindanao@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "MINDANAO NORTH DIVISION",
+  "address": "SSS BLDG., CARMEN PATAG ROAD, BRGY. CARMEN, CAGAYAN DE ORO CITY 9000 MISAMIS ORIENTAL",
+  "phone": "+63 (088) 8583792",
+  "email": "mindanaonorth@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BUTUAN",
+  "address": "RUDY TIU BLDG., A.D. CURATO ST., BRGY. RAJAH SOLIMAN POB. (BGY. 4), BUTUAN CITY 8600 AGUSAN DEL NORTE",
+  "phone": "+63 (085) 3051003",
+  "email": "butuan@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "CAGAYAN DE ORO",
+  "address": "SSS BLDG., CARMEN PATAG ROAD, BRGY. CARMEN, CAGAYAN DE ORO CITY 9000 MISAMIS ORIENTAL",
+  "phone": "+63 (088) 3503529",
+  "email": "cagayandeoro@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "CDO-LAPASAN",
+  "address": "2ND LEVEL, EAST ANNEX BLDG., LIMKETKAI CENTER, BRGY. LAPASAN, CAGAYAN DE ORO CITY",
+  "phone": "+63 (088) 8807024",
+  "email": "cdo-lapasan@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "GINGOOG",
+  "address": "MORENO BLDG., DOÑA GRACIANA ST., BRGY. 22-A, GINGOOG CITY 9014 MISAMIS ORIENTAL",
+  "phone": "+63 (088) 8610636",
+  "email": "gingoog@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "ILIGAN",
+  "address": "GF, HING RAMIRO BLDG., NO. 2, PUROK 6, ISABEL RAMIRO ST., TAMBO, BRGY. HINAPLANON, ILIGAN CITY, LANAO DEL NORTE",
+  "phone": "+63 (063) 2212988",
+  "email": "iligan@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "OROQUIETA",
+  "address": "OROQUIETA TOWN CENTER, BRGY. CANUBAY, OROQUIETA CITY 7207 MISAMIS OCCIDENTAL",
+  "phone": "+63 (088) 5311210",
+  "email": "oroquieta@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "OZAMIS",
+  "address": "GRANDWAY BLDG., DON ANSELMO BERNARD AVE., BRGY. CATADMAN- MANABAY, OZAMIS CITY 7200 MISAMIS OCCIDENTAL",
+  "phone": "+63 (088) 5210441",
+  "email": "ozamis@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "SAN FRANCISCO, AGUSAN",
+  "address": "ALEXANDER BLDG., PUROK IV, BRGY. HUBANG, SAN FRANCISCO 8501 AGUSAN DEL SUR",
+  "phone": "+63 9774905731",
+  "email": "sanfranciscoagusandelsur@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "SURIGAO",
+  "address": "PARKWAY BLDG., KM 2 NATIONAL HIGHWAY, BRGY. LUNA, SURIGAO CITY 8400 SURIGAO DEL NORTE",
+  "phone": "+63 (086) 2317033",
+  "email": "surigao@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "TANDAG",
+  "address": "PIMENTEL BLDG., DONASCO ST., BRGY. BAGONG LUNGSOD (POB.), TANDAG CITY 8300 SURIGAO DEL SUR",
+  "phone": "+63 (086) 2113718",
+  "email": "tandag@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "VALENCIA",
+  "address": "2F, ROBINSONS PLACE VALENCIA, SAYRE HIGHWAY, BRGY. BAGONTAAS, VALENCIA CITY 8709 BUKIDNON",
+  "phone": "+63 (088) 8280275",
+  "email": "valencia@sss.gov.ph",
+  "division": "MINDANAO NORTH DIVISION"
+ },
+ {
+  "name": "MINDANAO SOUTH 1 DIVISION",
+  "address": "SSS BLDG., J.P. LAUREL AVE., BRGY. 20-B (POB.), DAVAO CITY 8000 DAVAO DEL SUR",
+  "phone": "+63 (082) 2223148",
+  "email": "mindanaosouth1@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "BISLIG",
+  "address": "NATALIO PLAZA BLDG., ESPIRITU ST., BRGY. MANGAGOY, BISLIG CITY 8311 SURIGAO DEL SUR",
+  "phone": "+63 (086) 8532334",
+  "email": "bislig@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "DAVAO",
+  "address": "SSS BLDG., J.P. LAUREL AVE., BRGY. 20-B (POB.), DAVAO CITY 8000 DAVAO DEL SUR",
+  "phone": "+63 (082) 2213575",
+  "email": "davao@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "DAVAO-SAN PEDRO",
+  "address": "GF, OAKWOOD PINES ACREAGE CORPORATION BLDG., SAN PEDRO ST., BRGY. 3-A, DAVAO CITY, DAVAO DEL SUR",
+  "phone": "+63 (082) 224-2167 or 297-6595",
+  "email": "davao-sanpedro@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "DIGOS",
+  "address": "REBECCA SY BLDG., LAPU- LAPU EXT., BRGY. ZONE 3 (POB.), DIGOS CITY 8002 DAVAO DEL SUR",
+  "phone": "+63 (082) 5537343",
+  "email": "digos@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "MATI",
+  "address": "OLD NIA BLDG., LIMATOC ST., BRGY. MATIAO, MATI CITY 8200 DAVAO ORIENTAL",
+  "phone": "+63 (087) 3883754",
+  "email": "mati@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "PANABO",
+  "address": "GF&2F, MARCEL BLDG., NATIONAL HIGHWAY, BRGY. SAN FRANCISCO, PANABO CITY",
+  "phone": "+63 (084) 6284037",
+  "email": "panabo@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "TAGUM",
+  "address": "LEVEL 2, GAISANO GRAND MALL, APOKON ROAD, BRGY. APOKON, TAGUM CITY 8100 DAVAO DEL NORTE",
+  "phone": "+63 (084) 4001035",
+  "email": "tagum@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "TORIL",
+  "address": "GF, GAISANO GRAND MALL- TORIL, SAAVEDRA ST., BRGY. TORIL, DAVAO CITY 8025 DAVAO DEL SUR",
+  "phone": "+63 (082) 2910156",
+  "email": "toril@sss.gov.ph",
+  "division": "MINDANAO SOUTH 1 DIVISION"
+ },
+ {
+  "name": "MINDANAO SOUTH 2 DIVISION",
+  "address": "SSS BLDG., MACAR HIGHWAY, BRGY. LABANGAL, GENERAL SANTOS CITY 9500 SOUTH COTABATO",
+  "phone": "+63 (083) 5545754",
+  "email": "ssssouthernmindanao2@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "COTABATO",
+  "address": "S.T. LIM HOLDINGS, INC. BLDG., MAKAKUA ST., BRGY. POBLACION, COTABATO CITY 9600 ARMM",
+  "phone": "+63 (064) 4218289",
+  "email": "cotabato@sss.gov.ph",
+  "division": "MINDANAO SOUTH 2 DIVISION"
+ },
+ {
+  "name": "GENERAL SANTOS CITY",
+  "address": "SSS BLDG., MACAR HIGHWAY, BRGY. LABANGAL, GENERAL SANTOS CITY 9500 SOUTH COTABATO",
+  "phone": "+63 (083) 5545751",
+  "email": "generalsantos@sss.gov.ph",
+  "division": "MINDANAO SOUTH 2 DIVISION"
+ },
+ {
+  "name": "KIDAPAWAN",
+  "address": "GF, ROMA BLDG., QUEZON BLVD., BRGY. POBLACION, KIDAPAWAN CITY 9400 NORTH COTABATO",
+  "phone": "+63 (064) 2783384",
+  "email": "kidapawan@sss.gov.ph",
+  "division": "MINDANAO SOUTH 2 DIVISION"
+ },
+ {
+  "name": "KORONADAL",
+  "address": "2F, GAISANO GRAND MALL, GEN. SANTOS DRIVE, BRGY. STO. NIÑO (BO. 2), KORONADAL CITY 9506 SOUTH COTABATO",
+  "phone": "+63 (083) 8220916",
+  "email": "koronadal@sss.gov.ph",
+  "division": "MINDANAO SOUTH 2 DIVISION"
+ },
+ {
+  "name": "TACURONG",
+  "address": "GF & 2F, GENSAN AMICITIA REALTY DEVT. CORP. BLDG., LAPULAPU ST., BRGY. POBLACION, TACURONG CITY 9800 SULTAN KUDARAT",
+  "phone": "+63 (064) 4770164",
+  "email": "tacurong@sss.gov.ph",
+  "division": "MINDANAO SOUTH 2 DIVISION"
+ },
+ {
+  "name": "MINDANAO WEST DIVISION",
+  "address": "GF, CITY MALL TETUAN, DON ALFARO ST., BRGY. TETUAN, ZAMBOANGA CITY, ZAMBOANGA DEL SUR",
+  "phone": "+63 (062) 9910118",
+  "email": "mindanaowest@sss.gov.ph",
+  "kind": "division",
+  "division": ""
+ },
+ {
+  "name": "DIPOLOG",
+  "address": "RAMOS BLDG., RIZAL AVE., BRGY. CENTRAL (POB.), DIPOLOG CITY 7100 ZAMBOANGA DEL NORTE",
+  "phone": "+63 (065) 2122518",
+  "email": "dipolog@sss.gov.ph",
+  "division": "MINDANAO WEST DIVISION"
+ },
+ {
+  "name": "IPIL",
+  "address": "CHIONG BLDG., BRGY. POBLACION, IPIL 7001 ZAMBOANGA SIBUGAY",
+  "phone": "+63 (062) 3332295",
+  "email": "ipil@sss.gov.ph",
+  "division": "MINDANAO WEST DIVISION"
+ },
+ {
+  "name": "PAGADIAN",
+  "address": "ANCAJAS BLDG., SANSON ST., BRGY. SAN FRANCISCO, PAGADIAN CITY 7016 ZAMBOANGA DEL SUR",
+  "phone": "+63 (062) 2141633",
+  "email": "pagadian@sss.gov.ph",
+  "division": "MINDANAO WEST DIVISION"
+ },
+ {
+  "name": "ZAMBOANGA",
+  "address": "GF, CITY MALL TETUAN, DON ALFARO ST., BRGY. TETUAN, ZAMBOANGA CITY, ZAMBOANGA DEL SUR",
+  "phone": "+63 (062) 9930418",
+  "email": "zamboanga@sss.gov.ph",
+  "division": "MINDANAO WEST DIVISION"
+ },
+ {
+  "name": "DMW",
+  "address": "BLAS F. OPLE BUILDING, ORTIGAS AVE., COR. EDSA AVE., MANDALUYONG CITY",
+  "phone": "+63 (02) 87261679",
+  "email": "dmw@sss.gov.ph",
+  "division": "MINDANAO WEST DIVISION"
+ }
+]
