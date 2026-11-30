@@ -91,6 +91,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱130', label: 'clearance fee, plus e-payment charge' }, facts: ['Apply online, then visit a branch', 'Bring 2 valid government IDs', 'Free for first-time jobseekers'] },
     fil: { big: { value: '₱130', label: 'bayad sa clearance, dagdag ang e-payment' }, facts: ['Mag-apply online, saka pumunta sa branch', 'Magdala ng 2 valid government ID', 'Libre sa first-time jobseeker'] },
   },
+  'psa-birth-certificate': {
+    en: { big: { value: '₱330', label: 'per copy, delivered nationwide' }, facts: ['Order online through PSA Serbilis', '3–4 working days in Metro Manila', 'Only you or immediate family can request'] },
+    fil: { big: { value: '₱330', label: 'kada kopya, may delivery sa buong bansa' }, facts: ['Mag-order online sa PSA Serbilis', '3–4 working days sa Metro Manila', 'Ikaw o immediate family lang ang puwedeng mag-request'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },
