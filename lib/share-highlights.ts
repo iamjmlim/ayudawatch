@@ -107,6 +107,14 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱685', label: 'new non-professional license' }, facts: ['Student permit first: ₱250, age 16+', 'Practical course + 2 exams', 'Renewal ₱585, late penalty from ₱75'] },
     fil: { big: { value: '₱685', label: 'bagong non-professional license' }, facts: ['Student permit muna: ₱250, edad 16+', 'Practical course + 2 exam', 'Renewal ₱585, multa sa late mula ₱75'] },
   },
+  'dswd-aics': {
+    en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
+    fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },
+  },
+  '4ps-pantawid': {
+    en: { big: { value: '₱750', label: 'health and nutrition grant per family' }, facts: ['₱300 to ₱700 per child in school', '₱600 rice subsidy', '85% school attendance required'] },
+    fil: { big: { value: '₱750', label: 'health at nutrition grant kada pamilya' }, facts: ['₱300 hanggang ₱700 kada anak na nag-aaral', '₱600 rice subsidy', '85% attendance sa eskwela'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },

@@ -141,6 +141,7 @@ export const LIFE_EVENTS: LifeEvent[] = [
       steps: [
         { heading: 'SSS death benefit', text: 'The spouse and children of an SSS member may receive a monthly pension or a lump sum.', links: [{ kind: 'guide', slug: 'sss-death-benefit' }] },
         { heading: 'SSS funeral benefit', text: 'Whoever paid for the funeral of an SSS member or pensioner can claim this.', links: [{ kind: 'guide', slug: 'sss-funeral-benefit' }] },
+        { heading: 'DSWD burial assistance', text: 'Families in crisis can also ask the DSWD for funeral assistance under AICS, once for each family member who died.', links: [{ kind: 'guide', slug: 'dswd-aics' }] },
         // PSA Serbilis lists death certificates at the same prices as birth certificates.
         { heading: 'PSA certificates', text: 'Claims usually need PSA documents. PSA Serbilis issues death certificates the same way as birth certificates, for immediate family.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }] },
         { heading: 'Find an office', text: 'If you need to file in person, find the nearest SSS branch.', links: [{ kind: 'offices', agency: 'sss' }] },
@@ -154,6 +155,7 @@ export const LIFE_EVENTS: LifeEvent[] = [
       steps: [
         { heading: 'SSS death benefit', text: 'Puwedeng makatanggap ng buwanang pension o lump sum ang asawa at mga anak ng miyembro ng SSS.', links: [{ kind: 'guide', slug: 'sss-death-benefit' }] },
         { heading: 'SSS funeral benefit', text: 'Ang nagbayad ng libing ng miyembro o pensioner ng SSS ang puwedeng mag-claim nito.', links: [{ kind: 'guide', slug: 'sss-funeral-benefit' }] },
+        { heading: 'Burial assistance ng DSWD', text: 'Puwede ring humingi sa DSWD ng funeral assistance sa ilalim ng AICS ang mga pamilyang nasa krisis, isang beses para sa bawat pumanaw na kapamilya.', links: [{ kind: 'guide', slug: 'dswd-aics' }] },
         { heading: 'Mga PSA certificate', text: 'Karaniwang kailangan ng PSA documents sa claim. Naglalabas ang PSA Serbilis ng death certificate sa parehong paraan ng birth certificate, para sa immediate family.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }] },
         { heading: 'Maghanap ng opisina', text: 'Kung kailangang mag-file nang personal, hanapin ang pinakamalapit na sangay ng SSS.', links: [{ kind: 'offices', agency: 'sss' }] },
       ],
