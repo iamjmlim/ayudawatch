@@ -6,6 +6,7 @@ import { passportGuide } from './passport.ts';
 import { psaBirthCertificateGuide } from './psa-birth-certificate.ts';
 import { policeClearanceGuide } from './police-clearance.ts';
 import { tinGuide } from './tin.ts';
+import { driversLicenseGuide } from './drivers-license.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -49,6 +50,7 @@ export const GUIDES: Guide[] = [
   psaBirthCertificateGuide,
   policeClearanceGuide,
   tinGuide,
+  driversLicenseGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

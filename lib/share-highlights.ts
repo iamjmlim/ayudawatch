@@ -103,6 +103,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱150', label: 'clearance fee, plus convenience fee' }, facts: ['Apply at pnpclearance.ph', 'Bring 1 valid government ID', 'Renew without appearing within 3 years'] },
     fil: { big: { value: '₱150', label: 'bayad sa clearance, dagdag ang convenience fee' }, facts: ['Mag-apply sa pnpclearance.ph', 'Magdala ng 1 valid government ID', 'Mag-renew nang hindi pumupunta sa loob ng 3 taon'] },
   },
+  'drivers-license': {
+    en: { big: { value: '₱685', label: 'new non-professional license' }, facts: ['Student permit first: ₱250, age 16+', 'Practical course + 2 exams', 'Renewal ₱585, late penalty from ₱75'] },
+    fil: { big: { value: '₱685', label: 'bagong non-professional license' }, facts: ['Student permit muna: ₱250, edad 16+', 'Practical course + 2 exam', 'Renewal ₱585, multa sa late mula ₱75'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },
