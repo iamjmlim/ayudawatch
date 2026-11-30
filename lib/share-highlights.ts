@@ -95,6 +95,14 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱330', label: 'per copy, delivered nationwide' }, facts: ['Order online through PSA Serbilis', '3–4 working days in Metro Manila', 'Only you or immediate family can request'] },
     fil: { big: { value: '₱330', label: 'kada kopya, may delivery sa buong bansa' }, facts: ['Mag-order online sa PSA Serbilis', '3–4 working days sa Metro Manila', 'Ikaw o immediate family lang ang puwedeng mag-request'] },
   },
+  'tin-registration': {
+    en: { big: { value: 'Free', label: 'TIN and your first TIN ID card' }, facts: ['New hires: register within 10 days', 'Online through ORUS or at your RDO', 'BIR Form 1902 or 1904'] },
+    fil: { big: { value: 'Libre', label: 'ang TIN at unang TIN ID card' }, facts: ['Bagong hire: magparehistro sa loob ng 10 araw', 'Online sa ORUS o sa RDO mo', 'BIR Form 1902 o 1904'] },
+  },
+  'police-clearance': {
+    en: { big: { value: '₱150', label: 'clearance fee, plus convenience fee' }, facts: ['Apply at pnpclearance.ph', 'Bring 1 valid government ID', 'Renew without appearing within 3 years'] },
+    fil: { big: { value: '₱150', label: 'bayad sa clearance, dagdag ang convenience fee' }, facts: ['Mag-apply sa pnpclearance.ph', 'Magdala ng 1 valid government ID', 'Mag-renew nang hindi pumupunta sa loob ng 3 taon'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },

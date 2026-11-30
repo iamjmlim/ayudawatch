@@ -5,6 +5,7 @@ import { LangSwitch } from './lang-switch';
 import { ThemeToggle } from './theme-toggle';
 import { SectionNav } from './section-nav';
 import { OFFICE_COPY } from '@/lib/offices/copy';
+import { LIFE_COPY } from '@/lib/life-events';
 
 export async function SiteHeader({ locale }: { locale: Locale }) {
   const t = getDictionary(locale);
@@ -13,6 +14,7 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
   const items = [
     { href: `/${locale}`, label: t.navTop },
     { href: `/${locale}/guides`, label: t.guides },
+    { href: `/${locale}/life-events`, label: LIFE_COPY[locale].nav },
     { href: `/${locale}/calculators`, label: t.calculators },
     { href: `/${locale}/offices`, label: OFFICE_COPY[locale].nav },
     { href: `/${locale}/walang-pasok`, label: t.suspensions },
