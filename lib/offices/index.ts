@@ -82,7 +82,7 @@ export const AGENCIES: Agency[] = [
     slug: 'dfa',
     name: 'DFA',
     source: { name: 'DFA Office of Consular Affairs, Directory of Consular Offices', url: 'https://consular.dfa.gov.ph/directory-co/' },
-    guides: [],
+    guides: ['passport-requirements'],
     calculators: [],
     en: {
       short: 'DFA passport offices',

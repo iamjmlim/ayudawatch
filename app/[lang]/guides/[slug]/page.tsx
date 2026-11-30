@@ -58,8 +58,8 @@ async function GuideBody({ params }: { params: Params }) {
   const text = guide[lang];
   const checked = formatDate(guide.checkedOn, lang);
   const calc = CALCULATORS.find((c) => c.guideSlug === guide.slug);
-  // SSS and PhilHealth guides point to the office finder for that agency.
-  const officeAgency = AGENCIES.find((a) => guide.slug.startsWith(`${a.slug}-`));
+  // Guides for an agency in the office finder (SSS, PhilHealth, and the DFA passport guide) point to its offices.
+  const officeAgency = AGENCIES.find((a) => guide.slug.startsWith(`${a.slug}-`) || a.guides.includes(guide.slug));
 
   const jsonLd = graph(
     {

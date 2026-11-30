@@ -79,6 +79,18 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
   'sss-maternity-benefit': CALCULATOR_HIGHLIGHTS['sss-maternity'],
   'sss-sickness-benefit': CALCULATOR_HIGHLIGHTS['sss-sickness'],
   'sss-retirement-benefit': CALCULATOR_HIGHLIGHTS['sss-pension'],
+  'passport-requirements': {
+    en: { big: { value: '₱950', label: 'regular passport fee (₱1,200 expedited)' }, facts: ['Online appointment required', 'PSA birth certificate + 1 valid ID', 'Valid 10 years for adults'] },
+    fil: { big: { value: '₱950', label: 'regular na bayad sa passport (₱1,200 expedited)' }, facts: ['Kailangan ng online appointment', 'PSA birth certificate + 1 valid ID', '10 taon ang bisa para sa adult'] },
+  },
+  'national-id-registration': {
+    en: { big: { value: '1+', label: 'years old can register' }, facts: ['PSA birth certificate + 1 government ID', 'No expiration for Filipinos', 'ePhilID and Digital ID have the same validity'] },
+    fil: { big: { value: '1+', label: 'taong gulang puwedeng magparehistro' }, facts: ['PSA birth certificate + 1 government ID', 'Walang expiration para sa Pilipino', 'Pareho ang bisa ng ePhilID at Digital ID'] },
+  },
+  'nbi-clearance': {
+    en: { big: { value: '₱130', label: 'clearance fee, plus e-payment charge' }, facts: ['Apply online, then visit a branch', 'Bring 2 valid government IDs', 'Free for first-time jobseekers'] },
+    fil: { big: { value: '₱130', label: 'bayad sa clearance, dagdag ang e-payment' }, facts: ['Mag-apply online, saka pumunta sa branch', 'Magdala ng 2 valid government ID', 'Libre sa first-time jobseeker'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },

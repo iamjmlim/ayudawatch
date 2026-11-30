@@ -1,5 +1,8 @@
 import type { CategorySlug } from '../i18n';
 import { holidayPayGuide } from './holiday-pay.ts';
+import { nationalIdGuide } from './national-id.ts';
+import { nbiClearanceGuide } from './nbi-clearance.ts';
+import { passportGuide } from './passport.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -37,6 +40,9 @@ export const GUIDES: Guide[] = [
   pagibigMp2,
   separationPayGuide,
   retirementPayGuide,
+  passportGuide,
+  nationalIdGuide,
+  nbiClearanceGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
