@@ -146,4 +146,78 @@ export const VIDEOS = [
       { kind: 'cta', title: 'Kuwentahin ang sa’yo', sub: 'Libreng SSS maternity calculator', secs: 4 },
     ],
   },
+  {
+    // From the NBI clearance guide (NBI "How to Apply for NBI Clearance" page, read 2026-11-30).
+    slug: 'nbi-clearance',
+    link: 'ayudawatch.com/fil/guides/nbi-clearance',
+    caption:
+      'NBI clearance: ₱130 lang, at libre sa first-time jobseeker 🪪 Paano mag-apply online at ano ang dadalhin. Buong gabay sa ayudawatch.com #NBIclearance #trabaho #requirements',
+    slides: [
+      { kind: 'hook', kicker: 'NBI CLEARANCE', title: 'Paano kumuha ng NBI clearance?', sub: 'Online muna, saka sa branch', secs: 3 },
+      { kind: 'big', title: 'Bayad', value: '₱130', sub: 'dagdag ang e-payment service charge na karaniwang ₱25–₱30', secs: 4 },
+      {
+        kind: 'list',
+        title: 'Mga hakbang',
+        items: [
+          ['Magparehistro sa clearance.nbi.gov.ph', 'gamit ang aktibong mobile number at email'],
+          ['Pumili ng branch, petsa at oras', 'saka magbayad (GCash, Maya, 7-Eleven, atbp.)'],
+          ['Pumunta sa branch', 'kuha ng litrato, fingerprint at pirma'],
+        ],
+        secs: 5,
+      },
+      {
+        kind: 'list',
+        title: 'Ano ang dadalhin',
+        items: [
+          ['Reference number o QR code', 'naka-print o nasa phone'],
+          ['Patunay ng bayad', 'kapag “PAID” na ang status'],
+          ['2 valid government ID', 'orihinal at hindi expired'],
+        ],
+        secs: 5,
+      },
+      { kind: 'big', title: 'First-time jobseeker?', value: 'LIBRE', sub: 'sa ilalim ng R.A. 11261, may barangay certificate at oath of undertaking', secs: 4 },
+      { kind: 'cta', title: 'Basahin ang buong gabay', sub: 'NBI clearance: requirements at renewal', secs: 4 },
+    ],
+  },
+  {
+    // From the passport guide (DFA requirement pages, FAQs and courtesy lane page, read 2026-11-30).
+    slug: 'passport',
+    link: 'ayudawatch.com/fil/guides/passport-requirements',
+    caption:
+      'Passport requirements 2026: ₱950 regular, ₱1,200 expedited ✈️ Ano ang dadalhin, gaano katagal at sino ang puwede sa courtesy lane. Buong gabay sa ayudawatch.com #passport #DFA #requirements',
+    slides: [
+      { kind: 'hook', kicker: 'DFA PASSPORT', title: 'Magkano at ano ang dadalhin?', sub: 'Bago at renewal, 18 pataas', secs: 3 },
+      {
+        kind: 'list',
+        title: 'Bayad',
+        items: [
+          ['Regular · ₱950', 'mga 10 working days sa Metro Manila, 12 sa labas'],
+          ['Expedited · ₱1,200', 'mga 5 working days sa Metro Manila, 7 sa labas'],
+        ],
+        secs: 5,
+      },
+      {
+        kind: 'list',
+        title: 'Bagong passport',
+        items: [
+          ['Online appointment', 'sa passport.gov.ph'],
+          ['PSA birth certificate', 'orihinal at photocopy'],
+          ['1 valid ID', 'gaya ng PhilID, UMID o driver’s license'],
+        ],
+        secs: 5,
+      },
+      {
+        kind: 'list',
+        title: 'Walang appointment? Courtesy lane',
+        items: [
+          ['Senior citizen at PWD', 'may isang kasama'],
+          ['Buntis at batang 7 pababa', 'kasama ang magulang'],
+          ['Solo parent at OFW', 'may patunay'],
+        ],
+        secs: 5,
+      },
+      { kind: 'big', title: 'Bisa ng passport', value: '10 taon', sub: '5 taon kung wala pang 18 nang mag-apply', secs: 4 },
+      { kind: 'cta', title: 'Basahin ang buong gabay', sub: 'Passport: requirements, bayad at renewal', secs: 4 },
+    ],
+  },
 ];

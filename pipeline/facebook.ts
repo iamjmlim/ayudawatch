@@ -19,6 +19,7 @@ import { check, getDb } from './lib/db.ts';
 import { firstSentences } from '../lib/excerpt.ts';
 import { GUIDES } from '../lib/guides/index.ts';
 import { CALCULATORS } from '../lib/calculators.ts';
+import { LIFE_EVENTS } from '../lib/life-events.ts';
 
 const DRY_RUN = process.argv.includes('--dry-run');
 const PAGE_ID = process.env.FB_PAGE_ID;
@@ -165,6 +166,45 @@ function rotation(): Evergreen[] {
   return items;
 }
 
+/** A life-event checklist page ("Starting your first job", …). */
+function lifeEventItem(slug: string): Evergreen | undefined {
+  const e = LIFE_EVENTS.find((x) => x.slug === slug);
+  if (!e) return undefined;
+  const t = e[LANG];
+  const link = `${SITE_URL}/${LANG}/life-events/${slug}`;
+  const lines =
+    LANG === 'fil'
+      ? [`CHECKLIST: ${t.title}`, t.description, `Tingnan ang checklist: ${link}`, 'Hindi ito website ng gobyerno. Laging kumpirmahin sa opisyal na ahensya.']
+      : [`CHECKLIST: ${t.title}`, t.description, `See the checklist: ${link}`, 'Not a government website. Always confirm with the official agency.'];
+  return { key: `life:${slug}`, message: lines.join('\n\n'), link };
+}
+
+/** The office finder for one agency (or all agencies). */
+function officesItem(agency?: 'sss' | 'philhealth' | 'dfa'): Evergreen {
+  const link = `${SITE_URL}/${LANG}/offices${agency ? `/${agency}` : ''}`;
+  const name = agency ? { sss: 'SSS', philhealth: 'PhilHealth', dfa: 'DFA' }[agency] : '';
+  const lines =
+    LANG === 'fil'
+      ? [
+          agency ? `HANAPIN ANG PINAKAMALAPIT NA ${name} OFFICE` : 'HANAPIN ANG PINAKAMALAPIT NA OPISINA NG SSS, PHILHEALTH AT DFA',
+          'Address, numero ng telepono, email at direksiyon ng bawat opisina, mula sa opisyal na listahan ng ahensya. Hanapin ayon sa lungsod o probinsya mo.',
+          `Hanapin dito: ${link}`,
+          'Hindi ito website ng gobyerno. Tumawag o mag-email muna bago pumunta.',
+        ]
+      : [
+          agency ? `FIND THE NEAREST ${name} OFFICE` : 'FIND THE NEAREST SSS, PHILHEALTH AND DFA OFFICES',
+          'Addresses, phone numbers, emails and directions for every office, from each agency’s official list. Search by your city or province.',
+          `Find yours: ${link}`,
+          'Not a government website. Call or email the office before you go.',
+        ];
+  return { key: `page:offices${agency ? `-${agency}` : ''}`, message: lines.join('\n\n'), link };
+}
+
+const guideBySlug = (slug: string) => {
+  const g = GUIDES.find((x) => x.slug === slug);
+  return g && guideItem(g);
+};
+
 // ---------- one-time seasonal posts ----------
 // Extra evergreen posts on set dates (Philippine time), on top of the weekly one.
 // Each is posted once; posted keys are remembered in settings.fb_special_state.
@@ -179,6 +219,18 @@ const SPECIAL_POSTS: { key: string; date: string; hour: number; item: () => Ever
       return calc && calculatorItem(calc);
     },
   },
+  // Launch posts for the ID guides, life-event checklists and office finder (noon, one a day).
+  { key: 'special:2026-12-02:nbi', date: '2026-12-02', hour: 12, item: () => guideBySlug('nbi-clearance') },
+  { key: 'special:2026-12-03:passport', date: '2026-12-03', hour: 12, item: () => guideBySlug('passport-requirements') },
+  { key: 'special:2026-12-04:first-job', date: '2026-12-04', hour: 12, item: () => lifeEventItem('first-job') },
+  { key: 'special:2026-12-05:national-id', date: '2026-12-05', hour: 12, item: () => guideBySlug('national-id-registration') },
+  { key: 'special:2026-12-06:offices', date: '2026-12-06', hour: 12, item: () => officesItem() },
+  { key: 'special:2026-12-07:police', date: '2026-12-07', hour: 12, item: () => guideBySlug('police-clearance') },
+  { key: 'special:2026-12-08:tin', date: '2026-12-08', hour: 12, item: () => guideBySlug('tin-registration') },
+  { key: 'special:2026-12-09:psa', date: '2026-12-09', hour: 12, item: () => guideBySlug('psa-birth-certificate') },
+  { key: 'special:2026-12-10:license', date: '2026-12-10', hour: 12, item: () => guideBySlug('drivers-license') },
+  { key: 'special:2026-12-11:sss-offices', date: '2026-12-11', hour: 12, item: () => officesItem('sss') },
+  { key: 'special:2026-12-12:lost-job', date: '2026-12-12', hour: 12, item: () => lifeEventItem('lost-my-job') },
 ];
 
 type SpecialState = { posted?: string[]; last_posted_at?: string; last_post_id?: string };
@@ -257,6 +309,24 @@ const REELS: Reel[] = [
     description:
       'Hanggang ₱70,000 ang SSS maternity benefit mo 🤱\n105 araw para sa live birth, 120 araw para sa solo parent, 60 araw para sa miscarriage. Kailangan lang ng kahit 3 hulog sa 12 buwan bago ang semester ng panganganak.\nCalculator sa comments 👇\n#SSS #maternitybenefit #nanay',
     comment: `Kuwentahin ang sa'yo: ${SITE_URL}/fil/calculators/sss-maternity`,
+  },
+  {
+    key: 'reel:nbi-clearance',
+    date: '2026-12-06',
+    hour: 19,
+    file: 'content/reels/nbi-clearance.mp4',
+    description:
+      'NBI clearance: ₱130 lang 🪪\nMagparehistro online sa clearance.nbi.gov.ph, pumili ng branch, magbayad, saka dalhin ang 2 valid government ID. LIBRE para sa first-time jobseeker (R.A. 11261).\nBuong gabay sa comments 👇\n#NBIclearance #trabaho #requirements',
+    comment: `Buong gabay: ${SITE_URL}/fil/guides/nbi-clearance`,
+  },
+  {
+    key: 'reel:passport',
+    date: '2026-12-13',
+    hour: 19,
+    file: 'content/reels/passport.mp4',
+    description:
+      'Magkano ang passport? ✈️\n₱950 regular (mga 10 working days sa Metro Manila), ₱1,200 expedited (mga 5). Kailangan ng online appointment, PSA birth certificate at 1 valid ID. May courtesy lane para sa senior, PWD, buntis at batang 7 pababa.\nBuong gabay sa comments 👇\n#passport #DFA #requirements',
+    comment: `Buong gabay: ${SITE_URL}/fil/guides/passport-requirements`,
   },
   {
     key: 'reel:holiday-pay-december',
