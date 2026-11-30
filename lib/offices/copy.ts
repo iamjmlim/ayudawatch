@@ -28,7 +28,7 @@ export const OFFICE_COPY = {
     checked: (d: string) => `List checked on ${d}`,
     verify: 'Offices can move or change hours. Call or email the office, or check the agency’s official website, before you go.',
     finder: 'Office finder',
-    findNearest: (short: string) => `Find ${short.toLowerCase()} near you`,
+    findNearest: (short: string) => `Find ${short.replace(/^Mga /, 'mga ')} near you`,
   },
   fil: {
     nav: 'Mga opisina',
@@ -56,6 +56,6 @@ export const OFFICE_COPY = {
     checked: (d: string) => `Sinuri ang listahan noong ${d}`,
     verify: 'Puwedeng lumipat o magbago ng oras ang mga opisina. Tumawag o mag-email sa opisina, o tingnan ang opisyal na website ng ahensya, bago pumunta.',
     finder: 'Hanapin ang opisina',
-    findNearest: (short: string) => `Hanapin ang ${short.toLowerCase()} na malapit sa iyo`,
+    findNearest: (short: string) => `Hanapin ang ${short.replace(/^Mga /, 'mga ')} na malapit sa iyo`,
   },
 } satisfies Record<Locale, unknown>;
