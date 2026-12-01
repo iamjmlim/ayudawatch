@@ -13,6 +13,62 @@ export type CalcExplainer = { sections: GuideSection[]; faqs: Faq[] };
 export const CALCULATOR_CONTENT: Record<Calculator['slug'], { en: CalcExplainer; fil: CalcExplainer }> = {
   ...LABOR_CONTENT,
   ...BENEFIT_CONTENT,
+  // From the Pag-IBIG Regular and Affordable Housing Loan pages (lib/housing-loan.ts). Examples computed
+  // with monthlyAmortization(), which reproduces Pag-IBIG's ₱950,000 / 3% / 30-year sample of ₱4,005.24.
+  'pagibig-housing-loan': {
+    en: {
+      sections: [
+        {
+          heading: 'How the monthly amortization is computed',
+          text: 'Monthly payment = loan × monthly rate ÷ (1 − (1 + monthly rate) to the power of −number of months). The monthly rate is the yearly rate ÷ 12.',
+          note: 'Pag-IBIG’s own example: ₱950,000 at 3% for 30 years is ₱4,005.24 a month, the same result this formula gives.',
+        },
+        {
+          heading: 'Examples (principal and interest, before insurance)',
+          points: [
+            '₱1,000,000 at the 4.5% promo rate for 30 years: about ₱5,066.85 a month.',
+            '₱2,000,000 at 4.5% for 30 years: about ₱10,133.71 a month.',
+            '₱3,000,000 at 4.5% for 20 years: about ₱18,979.48 a month.',
+            '₱1,000,000 at the regular 6.5% (5-year repricing) for 30 years: about ₱6,320.68 a month.',
+          ],
+          note: 'Promo rates last for the first 3 years only. After that, Pag-IBIG reprices your loan, so your payment can change.',
+        },
+      ],
+      faqs: [
+        { q: 'What is the Pag-IBIG housing loan interest rate in 2026?', a: 'Until December 31, 2026: a 4.5% promo rate for loans up to ₱4.9 million and 5.75% for loans over ₱4.9 million to ₱10 million, for the first 3 years. Regular rates run from 6.5% (5-year repricing) to 9.75% (30-year repricing).' },
+        { q: 'How much can I borrow from Pag-IBIG?', a: 'Up to ₱10 million. Pag-IBIG lends the lowest of your actual need, the amount you apply for, what your income can pay, and the loan-to-appraised-value limit.' },
+        { q: 'How many contributions do I need?', a: 'At least 24 monthly savings for the regular housing loan, and at least 12 for the Affordable Housing Loan. Missing months can be paid in a lump sum.' },
+        { q: 'What is the longest loan term?', a: '30 years, but the loan must end by the time the main borrower turns 70.' },
+        { q: 'Is insurance included in this estimate?', a: 'No. Pag-IBIG adds mortgage redemption insurance and fire insurance, so your actual monthly payment will be a little higher.' },
+      ],
+    },
+    fil: {
+      sections: [
+        {
+          heading: 'Paano kinukuwenta ang buwanang hulog',
+          text: 'Buwanang hulog = loan × buwanang rate ÷ (1 − (1 + buwanang rate) sa power na −bilang ng buwan). Ang buwanang rate ay ang taunang rate ÷ 12.',
+          note: 'Sariling halimbawa ng Pag-IBIG: ₱950,000 sa 3% sa 30 taon ay ₱4,005.24 kada buwan, ang parehong resulta ng formula na ito.',
+        },
+        {
+          heading: 'Mga halimbawa (principal at interes, bago ang insurance)',
+          points: [
+            '₱1,000,000 sa 4.5% na promo rate sa 30 taon: mga ₱5,066.85 kada buwan.',
+            '₱2,000,000 sa 4.5% sa 30 taon: mga ₱10,133.71 kada buwan.',
+            '₱3,000,000 sa 4.5% sa 20 taon: mga ₱18,979.48 kada buwan.',
+            '₱1,000,000 sa regular na 6.5% (5-taong repricing) sa 30 taon: mga ₱6,320.68 kada buwan.',
+          ],
+          note: 'Sa unang 3 taon lang ang promo rate. Pagkatapos, ire-reprice ng Pag-IBIG ang loan mo, kaya puwedeng magbago ang hulog.',
+        },
+      ],
+      faqs: [
+        { q: 'Magkano ang interest rate ng Pag-IBIG housing loan sa 2026?', a: 'Hanggang Disyembre 31, 2026: 4.5% na promo rate sa loan hanggang ₱4.9 milyon at 5.75% sa loan na lampas ₱4.9 milyon hanggang ₱10 milyon, sa unang 3 taon. Ang regular na rate ay mula 6.5% (5-taong repricing) hanggang 9.75% (30-taong repricing).' },
+        { q: 'Magkano ang puwedeng hiramin sa Pag-IBIG?', a: 'Hanggang ₱10 milyon. Ipapautang ng Pag-IBIG ang pinakamababa sa aktuwal mong pangangailangan, halagang ina-apply mo, kayang bayaran ng kita mo, at loan-to-appraised-value na limit.' },
+        { q: 'Ilang hulog ang kailangan?', a: 'Hindi bababa sa 24 na buwanang hulog sa regular na housing loan, at 12 sa Affordable Housing Loan. Puwedeng bayaran nang bagsakan ang kulang na buwan.' },
+        { q: 'Gaano katagal ang pinakamahabang termino?', a: '30 taon, pero dapat matapos ang loan bago mag-70 ang pangunahing borrower.' },
+        { q: 'Kasama ba ang insurance sa tantiyang ito?', a: 'Hindi. Nagdadagdag ang Pag-IBIG ng mortgage redemption insurance at fire insurance, kaya medyo mas mataas ang aktuwal mong buwanang hulog.' },
+      ],
+    },
+  },
   // From the DOLE Revised Guidelines on PD 851 and Labor Advisory No. 21, s. 2026 (the 13th month guide's
   // sources), plus the ₱90,000 exclusion in RA 10963 (TRAIN), Sec. 32(B)(7)(e).
   'thirteenth-month': {

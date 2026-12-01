@@ -24,6 +24,10 @@ export const CALCULATOR_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱2,075', label: 'employee share on a ₱25,000 salary' }, facts: ['SSS 15% of salary credit', 'PhilHealth 5%, shared equally', 'Pag-IBIG up to ₱200 each'] },
     fil: { big: { value: '₱2,075', label: 'bahagi ng empleyado sa ₱25,000 na sahod' }, facts: ['SSS 15% ng salary credit', 'PhilHealth 5%, hati ng empleyado at employer', 'Pag-IBIG hanggang ₱200 bawat isa'] },
   },
+  'pagibig-housing-loan': {
+    en: { big: { value: '4.5%', label: 'Pag-IBIG promo rate for loans up to ₱4.9M' }, facts: ['Borrow up to ₱10 million', 'Pay for up to 30 years', '₱1M for 30 years ≈ ₱5,067 a month'] },
+    fil: { big: { value: '4.5%', label: 'promo rate ng Pag-IBIG sa loan hanggang ₱4.9M' }, facts: ['Humiram hanggang ₱10 milyon', 'Bayaran hanggang 30 taon', '₱1M sa 30 taon ≈ ₱5,067 kada buwan'] },
+  },
   'pagibig-mp2': {
     en: { big: { value: '7.12%', label: 'MP2 dividend rate for 2025' }, facts: ['₱500 a month → about ₱35,921 in 5 years', 'Dividends are tax-free', 'Minimum ₱500 per remittance'] },
     fil: { big: { value: '7.12%', label: 'MP2 dividend rate sa 2025' }, facts: ['₱500 kada buwan → mga ₱35,921 sa 5 taon', 'Walang tax ang dibidendo', '₱500 ang pinakamababang hulog'] },
@@ -74,6 +78,7 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
   'thirteenth-month-pay': CALCULATOR_HIGHLIGHTS['thirteenth-month'],
   'holiday-pay': CALCULATOR_HIGHLIGHTS['holiday-pay'],
   'pagibig-mp2': CALCULATOR_HIGHLIGHTS['pagibig-mp2'],
+  'pagibig-housing-loan': CALCULATOR_HIGHLIGHTS['pagibig-housing-loan'],
   'separation-pay': CALCULATOR_HIGHLIGHTS['separation-pay'],
   'retirement-pay': CALCULATOR_HIGHLIGHTS['retirement-pay'],
   'sss-maternity-benefit': CALCULATOR_HIGHLIGHTS['sss-maternity'],
@@ -130,6 +135,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
   'pagibig-registration': {
     en: { big: { value: '₱200', label: 'monthly Pag-IBIG contribution, matched by employers' }, facts: ['Register online for your MID number', 'Self-employed: ₱400 a month', '6.62% dividend for 2025'] },
     fil: { big: { value: '₱200', label: 'buwanang hulog sa Pag-IBIG, tatapatan ng employer' }, facts: ['Mag-register online para sa MID number', 'Self-employed: ₱400 kada buwan', '6.62% dibidendo para sa 2025'] },
+  },
+  'minimum-wage': {
+    en: { big: { value: '₱755', label: 'daily minimum wage in NCR' }, facts: ['₱582 in Metro Cebu', '₱540 in Davao', 'Kasambahay in NCR: ₱7,800 a month'] },
+    fil: { big: { value: '₱755', label: 'arawang minimum wage sa NCR' }, facts: ['₱582 sa Metro Cebu', '₱540 sa Davao', 'Kasambahay sa NCR: ₱7,800 kada buwan'] },
   },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },

@@ -19,6 +19,8 @@ import { soloParentGuide } from './solo-parent.ts';
 import { sssNumberRegistrationGuide } from './sss-number-registration.ts';
 import { philhealthRegistrationGuide } from './philhealth-registration.ts';
 import { pagibigRegistrationGuide } from './pagibig-registration.ts';
+import { pagibigHousingLoanGuide } from './pagibig-housing-loan.ts';
+import { minimumWageGuide } from './minimum-wage.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -75,6 +77,8 @@ export const GUIDES: Guide[] = [
   sssNumberRegistrationGuide,
   philhealthRegistrationGuide,
   pagibigRegistrationGuide,
+  pagibigHousingLoanGuide,
+  minimumWageGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

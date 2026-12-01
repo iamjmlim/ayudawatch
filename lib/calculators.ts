@@ -2,6 +2,7 @@ import type { CategorySlug } from './i18n.ts';
 import { HOLIDAY_PAY_CHECKED_ON, HOLIDAY_PAY_SOURCES, HOLIDAYS_2027_SOURCES } from './holiday-pay.ts';
 import { TAX_CHECKED_ON, TAX_SOURCES } from './tax.ts';
 import { LABOR_CHECKED_ON, LABOR_CODE_SOURCE } from './labor.ts';
+import { HOUSING_LOAN_CHECKED_ON, HOUSING_LOAN_SOURCES } from './housing-loan.ts';
 
 // Benefit calculators. Every formula comes from the official page in `sources`
 // (read on `checkedOn`); the calculator components only do that arithmetic.
@@ -24,7 +25,8 @@ export type Calculator = {
     | 'sss-pension'
     | 'sss-maternity'
     | 'sss-sickness'
-    | 'pagibig-mp2';
+    | 'pagibig-mp2'
+    | 'pagibig-housing-loan';
   category: CategorySlug;
   checkedOn: string;
   guideSlug?: string; // the matching guide, if there is one
@@ -34,6 +36,25 @@ export type Calculator = {
 };
 
 const CALCULATOR_LIST: Calculator[] = [
+  {
+    slug: 'pagibig-housing-loan',
+    category: 'pabahay',
+    checkedOn: HOUSING_LOAN_CHECKED_ON,
+    guideSlug: 'pagibig-housing-loan',
+    sources: HOUSING_LOAN_SOURCES,
+    en: {
+      title: 'Pag-IBIG housing loan calculator 2026',
+      description: 'Estimate your monthly Pag-IBIG housing loan amortization using the official 2026 promo and regular interest rates, for loans up to ₱10 million and terms up to 30 years.',
+      intro:
+        'Enter the amount you want to borrow, the term, and an interest rate. The calculator uses Pag-IBIG’s published rates until December 31, 2026 and the standard monthly amortization formula, which matches Pag-IBIG’s own sample computation.',
+    },
+    fil: {
+      title: 'Pag-IBIG housing loan calculator 2026',
+      description: 'Tantiyahin ang buwanang hulog sa Pag-IBIG housing loan gamit ang opisyal na promo at regular na interest rate sa 2026, para sa loan hanggang ₱10 milyon at termino hanggang 30 taon.',
+      intro:
+        'Ilagay ang halagang gusto mong hiramin, ang tagal, at interest rate. Ginagamit ng calculator ang mga rate na inilathala ng Pag-IBIG hanggang Disyembre 31, 2026 at ang karaniwang formula ng buwanang amortization, na tugma sa sariling halimbawang kuwenta ng Pag-IBIG.',
+    },
+  },
   {
     slug: 'thirteenth-month',
     category: 'trabaho',
@@ -295,6 +316,7 @@ const DEMAND_ORDER: Calculator['slug'][] = [
   'holiday-pay', // seasonal: December holidays
   'take-home-pay', // 'salary calculator philippines' / 'tax calculator philippines' are searched all year
   'pagibig-mp2', // highest year-round search interest of the topics checked
+  'pagibig-housing-loan', // 'pag-ibig housing loan calculator' is searched year-round
   'contributions', // 'sss contribution table 2026' is the top SSS search
   'sss-pension', // 'sss pension calculator' is the top suggestion for 'sss pension'
   'sss-maternity',
@@ -312,7 +334,8 @@ export const RELATED: Record<Calculator['slug'], Calculator['slug'][]> = {
   'holiday-pay': ['overtime-pay', 'thirteenth-month', 'take-home-pay'],
   'take-home-pay': ['contributions', 'thirteenth-month', 'overtime-pay'],
   contributions: ['take-home-pay', 'sss-pension', 'pagibig-mp2'],
-  'pagibig-mp2': ['contributions', 'sss-pension', 'retirement-pay'],
+  'pagibig-mp2': ['pagibig-housing-loan', 'contributions', 'sss-pension'],
+  'pagibig-housing-loan': ['pagibig-mp2', 'take-home-pay', 'contributions'],
   'sss-pension': ['retirement-pay', 'contributions', 'pagibig-mp2'],
   'sss-maternity': ['sss-sickness', 'contributions', 'take-home-pay'],
   'sss-sickness': ['sss-maternity', 'contributions', 'take-home-pay'],
