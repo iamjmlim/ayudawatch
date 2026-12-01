@@ -123,6 +123,14 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '90%', label: 'of your Pag-IBIG Regular Savings' }, facts: ['MPL: 1.4583% a month', 'Calamity Loan: 5.95% a year', '12 monthly savings to qualify'] },
     fil: { big: { value: '90%', label: 'ng iyong Pag-IBIG Regular Savings' }, facts: ['MPL: 1.4583% kada buwan', 'Calamity Loan: 5.95% kada taon', '12 buwanang hulog para maging qualified'] },
   },
+  'owwa-benefits': {
+    en: { big: { value: '₱200,000', label: 'OWWA accidental death benefit' }, facts: ['₱20,000 burial gratuity', 'MEDplus up to ₱50,000', '₱20,000 Balik-Pinas livelihood aid'] },
+    fil: { big: { value: '₱200,000', label: 'death benefit ng OWWA kung aksidente' }, facts: ['₱20,000 para sa libing', 'MEDplus hanggang ₱50,000', '₱20,000 Balik-Pinas para sa kabuhayan'] },
+  },
+  'sss-for-ofws': {
+    en: { big: { value: '₱8,000', label: 'minimum salary credit for land-based OFWs' }, facts: ['SSS is compulsory for OFWs', 'Jan–Sep due Dec 31', 'Oct–Dec due Jan 31'] },
+    fil: { big: { value: '₱8,000', label: 'minimum salary credit ng land-based na OFW' }, facts: ['Sapilitan ang SSS para sa OFW', 'Ene–Set bago mag-Dis 31', 'Okt–Dis bago mag-Ene 31'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },

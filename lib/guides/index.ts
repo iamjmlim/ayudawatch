@@ -11,6 +11,8 @@ import { dswdAicsGuide } from './dswd-aics.ts';
 import { fourPsGuide } from './4ps.ts';
 import { tupadGuide } from './tupad.ts';
 import { pagibigMplGuide } from './pagibig-mpl.ts';
+import { owwaBenefitsGuide } from './owwa-benefits.ts';
+import { sssOfwGuide } from './sss-ofw.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -59,6 +61,8 @@ export const GUIDES: Guide[] = [
   fourPsGuide,
   tupadGuide,
   pagibigMplGuide,
+  owwaBenefitsGuide,
+  sssOfwGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

@@ -9,7 +9,8 @@ export type LifeLink =
   | { kind: 'guide'; slug: string }
   | { kind: 'calculator'; slug: string }
   | { kind: 'table'; slug: string }
-  | { kind: 'offices'; agency: AgencySlug };
+  | { kind: 'offices'; agency: AgencySlug }
+  | { kind: 'page'; path: string; title: Record<Locale, string> };
 
 export type LifeStep = { heading: string; text: string; links: LifeLink[] };
 type LifeText = { title: string; short: string; description: string; intro: string; steps: LifeStep[] };
@@ -163,11 +164,42 @@ export const LIFE_EVENTS: LifeEvent[] = [
       ],
     },
   },
+  {
+    slug: 'working-abroad',
+    en: {
+      title: 'Working abroad as an OFW: passport, SSS, OWWA, PhilHealth and Pag-IBIG',
+      short: 'Working abroad',
+      description: 'A checklist for OFWs: getting a passport, staying covered by SSS, what OWWA membership gives you and your family, PhilHealth premiums, and Pag-IBIG savings and loans.',
+      intro: 'Working abroad means keeping your government memberships active from far away. Here is what to look into, with a guide for each.',
+      steps: [
+        { heading: 'Get or renew your passport', text: 'Book a DFA appointment and bring your PSA birth certificate and a valid ID.', links: [{ kind: 'guide', slug: 'passport-requirements' }, { kind: 'offices', agency: 'dfa' }] },
+        // Compulsory SSS coverage and the Dec 31 / Jan 31 deadlines: SSS OFW Member page.
+        { heading: 'Keep paying SSS', text: 'SSS is compulsory for OFWs. Land-based OFWs pay January to September contributions by December 31, and October to December by January 31.', links: [{ kind: 'guide', slug: 'sss-for-ofws' }] },
+        { heading: 'Know your OWWA benefits', text: 'OWWA members and their families can get death, disability, medical, livelihood and education assistance.', links: [{ kind: 'guide', slug: 'owwa-benefits' }] },
+        // Overseas Filipinos (except sea-based) are self-paying; all premiums due by Dec 31: PhilHealth Circular PC2026-0011.
+        { heading: 'Keep PhilHealth active', text: 'Overseas Filipinos other than sea-based workers pay PhilHealth as self-paying members. All premiums for the year are due by December 31.', links: [{ kind: 'page', path: '/deadlines', title: { en: 'Payment and filing deadlines', fil: 'Mga deadline sa pagbabayad at pag-file' } }] },
+        { heading: 'Save and borrow with Pag-IBIG', text: 'Grow your savings with MP2, and borrow against your Pag-IBIG savings when you need cash.', links: [{ kind: 'guide', slug: 'pagibig-mp2' }, { kind: 'guide', slug: 'pagibig-multi-purpose-loan' }] },
+      ],
+    },
+    fil: {
+      title: 'Pagtatrabaho sa abroad bilang OFW: passport, SSS, OWWA, PhilHealth at Pag-IBIG',
+      short: 'Pagtatrabaho sa abroad',
+      description: 'Checklist para sa OFW: pagkuha ng passport, pananatili sa SSS, ano ang naibibigay ng OWWA sa iyo at sa pamilya mo, premium sa PhilHealth, at ipon at loan sa Pag-IBIG.',
+      intro: 'Ang pagtatrabaho sa abroad ay nangangahulugang pananatilihing aktibo ang mga membership mo sa gobyerno kahit malayo ka. Narito ang dapat tingnan, may gabay sa bawat isa.',
+      steps: [
+        { heading: 'Kumuha o mag-renew ng passport', text: 'Mag-book ng appointment sa DFA at dalhin ang PSA birth certificate at isang valid ID.', links: [{ kind: 'guide', slug: 'passport-requirements' }, { kind: 'offices', agency: 'dfa' }] },
+        { heading: 'Ituloy ang hulog sa SSS', text: 'Sapilitan ang SSS para sa OFW. Ang land-based na OFW ay nagbabayad ng hulog para sa Enero hanggang Setyembre bago mag-Disyembre 31, at Oktubre hanggang Disyembre bago mag-Enero 31.', links: [{ kind: 'guide', slug: 'sss-for-ofws' }] },
+        { heading: 'Alamin ang mga benepisyo ng OWWA', text: 'Puwedeng makakuha ang mga miyembro ng OWWA at kanilang pamilya ng tulong sa pagpanaw, kapansanan, medical, kabuhayan at pag-aaral.', links: [{ kind: 'guide', slug: 'owwa-benefits' }] },
+        { heading: 'Panatilihing aktibo ang PhilHealth', text: 'Ang mga overseas Filipino maliban sa sea-based ay nagbabayad sa PhilHealth bilang self-paying member. Dapat bayad na ang lahat ng premium ng taon bago o sa Disyembre 31.', links: [{ kind: 'page', path: '/deadlines', title: { en: 'Payment and filing deadlines', fil: 'Mga deadline sa pagbabayad at pag-file' } }] },
+        { heading: 'Mag-ipon at humiram sa Pag-IBIG', text: 'Palaguin ang ipon sa MP2, at humiram gamit ang ipon mo sa Pag-IBIG kapag kailangan mo ng pera.', links: [{ kind: 'guide', slug: 'pagibig-mp2' }, { kind: 'guide', slug: 'pagibig-multi-purpose-loan' }] },
+      ],
+    },
+  },
 ];
 
 export const getLifeEvent = (slug: string) => LIFE_EVENTS.find((e) => e.slug === slug);
 
-export const LIFE_COPY: Record<Locale, { nav: string; title: string; description: string; intro: string; guide: string; calculator: string; table: string; offices: string }> = {
+export const LIFE_COPY: Record<Locale, { nav: string; title: string; description: string; intro: string; guide: string; calculator: string; table: string; offices: string; page: string }> = {
   en: {
     nav: 'Life events',
     title: 'Government services by life event: first job, baby, job loss, retirement, death',
@@ -177,6 +209,7 @@ export const LIFE_COPY: Record<Locale, { nav: string; title: string; description
     calculator: 'Calculator',
     table: 'Table',
     offices: 'Office finder',
+    page: 'Page',
   },
   fil: {
     nav: 'Mga yugto ng buhay',
@@ -187,5 +220,6 @@ export const LIFE_COPY: Record<Locale, { nav: string; title: string; description
     calculator: 'Calculator',
     table: 'Table',
     offices: 'Hanapin ang opisina',
+    page: 'Pahina',
   },
 };

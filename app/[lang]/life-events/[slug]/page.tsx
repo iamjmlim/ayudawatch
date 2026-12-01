@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { BookOpen, Calculator, MapPin, Table2 } from 'lucide-react';
+import { BookOpen, Calculator, CalendarClock, MapPin, Table2 } from 'lucide-react';
 import { hreflang } from '@/lib/seo';
 import { isLocale, type Locale } from '@/lib/i18n';
 import { LIFE_COPY, LIFE_EVENTS, getLifeEvent, type LifeLink } from '@/lib/life-events';
@@ -46,6 +46,7 @@ function resolveLink(l: LifeLink, lang: Locale) {
     const t = getTable(l.slug);
     return t && { href: `/${lang}/tables/${t.slug}`, title: t[lang].title, label: c.table, Icon: Table2 };
   }
+  if (l.kind === 'page') return { href: `/${lang}${l.path}`, title: l.title[lang], label: c.page, Icon: CalendarClock };
   const a = getAgency(l.agency);
   return a && { href: `/${lang}/offices/${a.slug}`, title: OFFICE_COPY[lang].findNearest(a[lang].short), label: c.offices, Icon: MapPin };
 }
