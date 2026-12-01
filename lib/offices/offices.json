@@ -17073,6 +17073,1113 @@
    "emails": [],
    "place": "cebu",
    "id": "lto-balamban-extension-office"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Aklan",
+   "type": "gsis-office",
+   "address": "Ryan M. Llorin Building, 083 Buswang New Road, New Buswang, Kalibo, Aklan",
+   "phones": [
+    "(036) 268-9379"
+   ],
+   "emails": [
+    {
+     "email": "gsisaklan@gsis.gov.ph"
+    }
+   ],
+   "place": "aklan",
+   "id": "gsis-aklan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Antique",
+   "type": "gsis-office",
+   "address": "Business Park Annex Building, Corner Villavert Jimenez and C. O. Zaldivar Streets, San Jose De Buenavista, Antique",
+   "phones": [
+    "(036) 540-9596"
+   ],
+   "emails": [
+    {
+     "email": "gsisantique@gsis.gov.ph"
+    }
+   ],
+   "place": "antique",
+   "id": "gsis-antique"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Bacolod",
+   "type": "gsis-office",
+   "address": "Araneta St., Brgy. Tangub, Bacolod City",
+   "phones": [
+    "(034) 444-0982, 0945-5912939"
+   ],
+   "emails": [
+    {
+     "email": "gsisbacolod@gsis.gov.ph"
+    }
+   ],
+   "place": "negros-occidental",
+   "id": "gsis-bacolod"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Baguio",
+   "type": "gsis-office",
+   "address": "PNR Compund, Marcoville, Baguio City, 2600",
+   "phones": [
+    "0906-051-0026, 0945-9682441"
+   ],
+   "emails": [
+    {
+     "email": "gsisbaguio@gsis.gov.ph"
+    }
+   ],
+   "covers": "Provinces of Benguet and Mountain Province",
+   "place": "benguet",
+   "id": "gsis-baguio"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Basilan",
+   "type": "gsis-office",
+   "address": "Valderosa St., Isabela City, 7300",
+   "phones": [
+    "0936 252 3755"
+   ],
+   "emails": [
+    {
+     "email": "gsisbasilan@gsis.gov.ph"
+    }
+   ],
+   "place": "basilan",
+   "id": "gsis-basilan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Bataan",
+   "type": "gsis-office",
+   "address": "San Ramon, Dinalupihan, Bataan, 2110",
+   "phones": [
+    "0905-0927332 / 0920-2360513"
+   ],
+   "emails": [
+    {
+     "email": "gsisbataan@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Bataan",
+   "place": "bataan",
+   "id": "gsis-bataan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Batangas",
+   "type": "gsis-office",
+   "address": "Bgy. Alangilan, Batangas City, 4200",
+   "phones": [
+    "(043) 723-4345 / (043) 723-4123"
+   ],
+   "emails": [
+    {
+     "email": "gsisbatangas@gsis.gov.ph"
+    },
+    {
+     "email": "gsisromblon@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Batangas and Romblon",
+   "place": "batangas",
+   "id": "gsis-batangas"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Bayombong",
+   "type": "gsis-office",
+   "address": "UBAP Building, NVSU Bayombong Compound, Don Domingo Maddela, Bayombong, Nueva Vizcaya, 3700",
+   "phones": [
+    "0915-332-3961, 0915-691-6988"
+   ],
+   "emails": [
+    {
+     "email": "gsisbayombong@gsis.gov.ph"
+    }
+   ],
+   "covers": "Nueva Vizcaya, Ifugao, Quirino",
+   "place": "nueva-vizcaya",
+   "id": "gsis-bayombong"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Boac",
+   "type": "gsis-office",
+   "address": "Bangbangalon, Boac, Marinduque",
+   "phones": [
+    "(042) 332-2460, 0916-5691437"
+   ],
+   "emails": [
+    {
+     "email": "gsisboac@gsis.gov.ph"
+    }
+   ],
+   "covers": "Marinduque",
+   "place": "marinduque",
+   "id": "gsis-boac"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Bohol",
+   "type": "gsis-office",
+   "address": "C.P.G. North Avenue, Cogon District, Tagbilaran City",
+   "phones": [
+    "(038) 501-0579, 412-8136"
+   ],
+   "emails": [
+    {
+     "email": "gsisbohol@gsis.gov.ph"
+    }
+   ],
+   "place": "bohol",
+   "id": "gsis-bohol"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Borongan",
+   "type": "gsis-office",
+   "address": "JRC Bldg. Brgy. Songco Borongan, Eastern Samar 6800",
+   "phones": [
+    "(055) 560-1784, 0997-3619086"
+   ],
+   "emails": [
+    {
+     "email": "gsisborongan@gsis.gov.ph"
+    }
+   ],
+   "place": "eastern-samar",
+   "id": "gsis-borongan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Bulacan",
+   "type": "gsis-office",
+   "address": "CPKP Bldg., Km.40 McArthur Hi-Way Sumapang Matanda, City of Malolos, Bulacan 3000",
+   "phones": [
+    "(02) 8859-0213; telefax (044) 792-0484"
+   ],
+   "emails": [
+    {
+     "email": "gsisbulacan@gsis.gov.ph"
+    }
+   ],
+   "covers": "Bulacan Province",
+   "place": "bulacan",
+   "id": "gsis-bulacan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Butuan",
+   "type": "gsis-office",
+   "address": "Libertad, Butuan City",
+   "phones": [
+    "09317245103, 09469732841"
+   ],
+   "emails": [
+    {
+     "email": "gsisbutuan@gsis.gov.ph"
+    }
+   ],
+   "place": "agusan-del-norte",
+   "id": "gsis-butuan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Cabanatuan",
+   "type": "gsis-office",
+   "address": "Maharlika Highway, Cabanatuan City, Nueva Ecija, 3100",
+   "phones": [
+    "(044) 958-9702; fax (044) 958-9703"
+   ],
+   "emails": [
+    {
+     "email": "gsiscabanatuan@gsis.gov.ph"
+    }
+   ],
+   "covers": "Provinces of Nueva Ecija and Aurora",
+   "place": "nueva-ecija",
+   "id": "gsis-cabanatuan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Cagayan de Oro",
+   "type": "gsis-office",
+   "address": "Mayor P.N. Roa St., Brgy. Carmen, Cagayan De Oro City",
+   "phones": [
+    "(088) 567-1577, 0967-448-3297"
+   ],
+   "emails": [
+    {
+     "email": "gsiscdo@gsis.gov.ph"
+    }
+   ],
+   "place": "misamis-oriental",
+   "id": "gsis-cagayan-de-oro"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Calapan",
+   "type": "gsis-office",
+   "address": "ETVR Bldg., Roxas Drive, Sto. Niño, Calapan City, Oriental Mindoro, 5200",
+   "phones": [
+    "(043) 288-1770, 0966-8830053"
+   ],
+   "emails": [
+    {
+     "email": "gsiscalapan@gsis.gov.ph"
+    }
+   ],
+   "covers": "Oriental Mindoro",
+   "place": "oriental-mindoro",
+   "id": "gsis-calapan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Catarman",
+   "type": "gsis-office",
+   "address": "NSDWCC Building, Brgy. Lapu-Lapu, J. P. Rizal Ave., Catarman, Northern Samar 6400",
+   "phones": [
+    "(055) 500-0946"
+   ],
+   "emails": [
+    {
+     "email": "gsiscatarman@gsis.gov.ph"
+    }
+   ],
+   "place": "northern-samar",
+   "id": "gsis-catarman"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Catbalogan",
+   "type": "gsis-office",
+   "address": "Del Rosario St., Catbalogan, Samar",
+   "phones": [
+    "(055) 544-3515"
+   ],
+   "emails": [
+    {
+     "email": "gsiscatbalogan@gsis.gov.ph"
+    }
+   ],
+   "place": "samar",
+   "id": "gsis-catbalogan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Cauayan",
+   "type": "gsis-office",
+   "address": "Tagaran, Cauayan City, Isabela",
+   "phones": [
+    "(078) 652-1127, 652-1042"
+   ],
+   "emails": [
+    {
+     "email": "gsiscauayan@gsis.gov.ph"
+    }
+   ],
+   "covers": "Isabela",
+   "place": "isabela",
+   "id": "gsis-cauayan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Cebu",
+   "type": "gsis-office",
+   "address": "Leon Kilat St., Brgy. Kalubihan, Cebu City, 6000",
+   "phones": [
+    "(032) 253-2940"
+   ],
+   "emails": [
+    {
+     "email": "gsiscebu@gsis.gov.ph"
+    }
+   ],
+   "place": "cebu",
+   "id": "gsis-cebu"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Cotabato",
+   "type": "gsis-office",
+   "address": "Gov. Gutierrez Ave., Cotabato City, 9600",
+   "phones": [
+    "(064) 421-3215"
+   ],
+   "emails": [
+    {
+     "email": "gsiscotabato@gsis.gov.ph"
+    }
+   ],
+   "place": "maguindanao",
+   "id": "gsis-cotabato"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Dagupan",
+   "type": "gsis-office",
+   "address": "Cityscape Lifestyle Center, National Road, Catacdang, Bonuan Gueset, Dagupan City, Pangasinan 2400",
+   "phones": [
+    "(075) 522-0436, 523-0199; telefax (075) 523-7511"
+   ],
+   "emails": [
+    {
+     "email": "gsisdagupan@gsis.gov.ph"
+    }
+   ],
+   "place": "pangasinan",
+   "id": "gsis-dagupan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Davao",
+   "type": "gsis-office",
+   "address": "McArthur Highway, Matina, Davao City, 8000",
+   "phones": [
+    "(082) 296-2431; fax (082) 299-0141"
+   ],
+   "emails": [
+    {
+     "email": "gsisdavao@gsis.gov.ph"
+    }
+   ],
+   "place": "davao-del-sur",
+   "id": "gsis-davao"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Dipolog",
+   "type": "gsis-office",
+   "address": "Minaog, Dipolog City 7100",
+   "phones": [
+    "(065) 917-5226, 917-5232"
+   ],
+   "emails": [
+    {
+     "email": "gsisdipolog@gsis.gov.ph"
+    }
+   ],
+   "place": "zamboanga-del-norte",
+   "id": "gsis-dipolog"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Dumaguete",
+   "type": "gsis-office",
+   "address": "National North Road, Dumaguete City, 6200",
+   "phones": [
+    "(035) 402-7802, 225-0370, 0926-7162839"
+   ],
+   "emails": [
+    {
+     "email": "gsisdumaguete@gsis.gov.ph"
+    }
+   ],
+   "place": "negros-oriental",
+   "id": "gsis-dumaguete"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS General Santos",
+   "type": "gsis-office",
+   "address": "General Santos Business Park, National Highway, Lagao (1st and 3rd), General Santos City, 9500",
+   "phones": [
+    "(083) 887-2677"
+   ],
+   "emails": [
+    {
+     "email": "gsisgeneralsantos@gsis.gov.ph"
+    }
+   ],
+   "place": "south-cotabato",
+   "id": "gsis-general-santos"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Iba",
+   "type": "gsis-office",
+   "address": "PEO Compound, Sitio Balili, Bgy Palanginan, Iba, Zambales, 2201",
+   "phones": [
+    "0998-1747665"
+   ],
+   "emails": [
+    {
+     "email": "gsisiba@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Zambales",
+   "place": "zambales",
+   "id": "gsis-iba"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Iligan",
+   "type": "gsis-office",
+   "address": "YIMA Bldg. cor. Badelles and Ramiro Streets, Poblacion, Iligan City, Lanao Del Norte 9200",
+   "phones": [
+    "(063) 221-8698, 221-8020, 221-8362"
+   ],
+   "emails": [
+    {
+     "email": "gsisiligan@gsis.gov.ph"
+    }
+   ],
+   "place": "lanao-del-norte",
+   "id": "gsis-iligan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Iloilo",
+   "type": "gsis-office",
+   "address": "Cor. Sto. Rosario and Zamora Sts., Iloilo City",
+   "phones": [
+    "(033) 337 4308, 335 0638"
+   ],
+   "emails": [
+    {
+     "email": "gsisiloilo@gsis.gov.ph"
+    }
+   ],
+   "place": "iloilo",
+   "id": "gsis-iloilo"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Kidapawan",
+   "type": "gsis-office",
+   "address": "APOL J BUILDING, National Highway, Kidapawan City",
+   "phones": [
+    "(064) 572-6685"
+   ],
+   "emails": [
+    {
+     "email": "gsiskidapawan@gsis.gov.ph"
+    }
+   ],
+   "place": "cotabato",
+   "id": "gsis-kidapawan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS La Union",
+   "type": "gsis-office",
+   "address": "Bugayong Bldg., Quezon Ave., Brgy. Catbangen, San Fernando City, La Union, 2500",
+   "phones": [
+    "(072) 242-6893, 687-0377; 0915 361 2595, 0949 334 8475"
+   ],
+   "emails": [
+    {
+     "email": "gsislaunion@gsis.gov.ph"
+    }
+   ],
+   "covers": "Provinces of La Union and Abra",
+   "place": "la-union",
+   "id": "gsis-la-union"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Laguna",
+   "type": "gsis-office",
+   "address": "Barangay Binan, Pagsanjan, Laguna 4008",
+   "phones": [
+    "(049) 5016955, 0917-3121539, 0917-3121903"
+   ],
+   "emails": [
+    {
+     "email": "gsislaguna@gsis.gov.ph"
+    }
+   ],
+   "covers": "Laguna",
+   "place": "laguna",
+   "id": "gsis-laguna"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Laoag",
+   "type": "gsis-office",
+   "address": "P. Paterno St., Brgy. 23, Laoag City, 2900",
+   "phones": [
+    "(077) 772-0053"
+   ],
+   "emails": [
+    {
+     "email": "gsislaoag@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Ilocos Norte and Ilocos Sur",
+   "place": "ilocos-norte",
+   "id": "gsis-laoag"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Legazpi",
+   "type": "gsis-office",
+   "address": "Benny Imperial St. Alternate Road, Brgy 16 Kawit-East, Washington Drive, Legazpi City Albay 4500",
+   "phones": [
+    "(052) 820-3175, 0963-6974139"
+   ],
+   "emails": [
+    {
+     "email": "gsislegazpi@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Albay, Legazpi City, Ligao City, Tabaco City",
+   "place": "albay",
+   "id": "gsis-legazpi"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Lucena",
+   "type": "gsis-office",
+   "address": "GSIS Bldg., Maharlika Highway, Bgy. Isabang, Lucena City, 4301",
+   "phones": [
+    "(042) 710-7772 / (042) 373-6358"
+   ],
+   "emails": [
+    {
+     "email": "gsislucena@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Quezon",
+   "place": "quezon",
+   "id": "gsis-lucena"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Maasin",
+   "type": "gsis-office",
+   "address": "Servacio Building, R. Kangleon Street, Brgy. Mantahan, Maasin City, Southern Leyte",
+   "phones": [
+    "(053) 570-8011"
+   ],
+   "emails": [
+    {
+     "email": "gsismaasin@gsis.gov.ph"
+    }
+   ],
+   "place": "southern-leyte",
+   "id": "gsis-maasin"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Malaybalay",
+   "type": "gsis-office",
+   "address": "Onda Bldg. Sayre Highway, Casisang, Malaybalay City, Bukidnon 8700",
+   "phones": [
+    "(088) 813-4711, 813-0581"
+   ],
+   "emails": [
+    {
+     "email": "gsismalaybalay@gsis.gov.ph"
+    }
+   ],
+   "place": "bukidnon",
+   "id": "gsis-malaybalay"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Mamburao",
+   "type": "gsis-office",
+   "address": "National Road Barangay 8 Mamburao, Occidental Mindoro 5106",
+   "phones": [
+    "0905-0914177"
+   ],
+   "emails": [
+    {
+     "email": "gsismamburao@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Occidental Mindoro",
+   "place": "occidental-mindoro",
+   "id": "gsis-mamburao"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Masbate",
+   "type": "gsis-office",
+   "address": "Ten-7 Building, Mabini Street, Brgy. Kalipay, Masbate City 5400",
+   "phones": [
+    "(056) 582 5770"
+   ],
+   "emails": [
+    {
+     "email": "gsismasbate@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Masbate, Masbate City",
+   "place": "masbate",
+   "id": "gsis-masbate"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Naga",
+   "type": "gsis-office",
+   "address": "Del Rosario, Naga City, 4400",
+   "phones": [
+    "(054) 884-8188, 884-8073"
+   ],
+   "emails": [
+    {
+     "email": "gsisnaga@gsis.gov.ph"
+    }
+   ],
+   "covers": "Camarines Sur, Camarines Norte, Cities of Naga & Iriga",
+   "place": "camarines-sur",
+   "id": "gsis-naga"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Ormoc",
+   "type": "gsis-office",
+   "address": "Yuvallos Bldg., D. Veloso Ave., Brgy. Punta, Ormoc City",
+   "phones": [
+    "(053) 255-7901"
+   ],
+   "emails": [
+    {
+     "email": "gsisormoc@gsis.gov.ph"
+    }
+   ],
+   "place": "leyte",
+   "id": "gsis-ormoc"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Pagadian",
+   "type": "gsis-office",
+   "address": "Jaloux Bldg., Purok Subida, Dao, Pagadian City 7016",
+   "phones": [
+    "(062) 925-0731"
+   ],
+   "emails": [
+    {
+     "email": "gsispagadian@gsis.gov.ph"
+    }
+   ],
+   "place": "zamboanga-del-sur",
+   "id": "gsis-pagadian"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Palawan",
+   "type": "gsis-office",
+   "address": "National Highway, Bgy San Miguel, Puerto Princesa City",
+   "phones": [
+    "0947-7343878, 09195375663"
+   ],
+   "emails": [
+    {
+     "email": "gsispalawan@gsis.gov.ph"
+    }
+   ],
+   "place": "palawan",
+   "id": "gsis-palawan"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Pampanga",
+   "type": "gsis-office",
+   "address": "McArthur Hi-way, Sindalan, City of San Fernando, Pampanga, 2000",
+   "phones": [
+    "(045) 455-1261"
+   ],
+   "emails": [
+    {
+     "email": "gsispampanga@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Pampanga",
+   "place": "pampanga",
+   "id": "gsis-pampanga"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Quezon City",
+   "type": "gsis-office",
+   "address": "GSIS Bldg. Elliptical Road, Diliman, Quezon City 1101",
+   "phones": [
+    "(02) 8-859-0265"
+   ],
+   "emails": [
+    {
+     "email": "gsisquezoncity@gsis.gov.ph"
+    }
+   ],
+   "place": "quezon-city",
+   "id": "gsis-quezon-city"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Roxas",
+   "type": "gsis-office",
+   "address": "CL Business Center, Punta Tabuc, Roxas City, Capiz 5800",
+   "phones": [
+    "(036) 621 3127"
+   ],
+   "emails": [
+    {
+     "email": "gsisroxas@gsis.gov.ph"
+    }
+   ],
+   "place": "capiz",
+   "id": "gsis-roxas"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Sorsogon",
+   "type": "gsis-office",
+   "address": "Flores St., Capitol Compound, Sorsogon City",
+   "phones": [
+    "(056) 255-1159"
+   ],
+   "emails": [
+    {
+     "email": "gsissorsogon@gsis.gov.ph"
+    }
+   ],
+   "place": "sorsogon",
+   "id": "gsis-sorsogon"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Surigao",
+   "type": "gsis-office",
+   "address": "MYC Bldg, National Highway, Brgy. Luna, Surigao City",
+   "phones": [
+    "0970-691-9495"
+   ],
+   "emails": [
+    {
+     "email": "gsissurigao@gsis.gov.ph"
+    }
+   ],
+   "place": "surigao-del-norte",
+   "id": "gsis-surigao"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Tacloban",
+   "type": "gsis-office",
+   "address": "Marasbaras, Brgy. 77, Tacloban City 6500",
+   "phones": [
+    "(053) 523-0125"
+   ],
+   "emails": [
+    {
+     "email": "gsistacloban@gsis.gov.ph"
+    }
+   ],
+   "place": "leyte",
+   "id": "gsis-tacloban"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Tagum",
+   "type": "gsis-office",
+   "address": "National Highway corner Purok Pioneer, Visayan Village, 8100 Tagum City, Davao del Norte",
+   "phones": [
+    "(084) 655-6168, 655-6908"
+   ],
+   "emails": [
+    {
+     "email": "gsistagum@gsis.gov.ph"
+    }
+   ],
+   "place": "davao-del-norte",
+   "id": "gsis-tagum"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Tandag",
+   "type": "gsis-office",
+   "address": "Capitol Rd., Brgy. Telaje, Tandag City, Surigao Del Sur",
+   "phones": [
+    "(086) 214-6271"
+   ],
+   "emails": [
+    {
+     "email": "gsistandag@gsis.gov.ph"
+    }
+   ],
+   "place": "surigao-del-sur",
+   "id": "gsis-tandag"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Tarlac",
+   "type": "gsis-office",
+   "address": "Urquico Oval, San Roque, Tarlac City",
+   "phones": [
+    "(045) 982-9866"
+   ],
+   "emails": [
+    {
+     "email": "gsistarlac@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Tarlac",
+   "place": "tarlac",
+   "id": "gsis-tarlac"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Tuguegarao",
+   "type": "gsis-office",
+   "address": "Carig, Tuguegarao City, Cagayan 3500",
+   "phones": [
+    "(078) 396-0650, 396-0673"
+   ],
+   "emails": [
+    {
+     "email": "gsistuguegarao@gsis.gov.ph"
+    }
+   ],
+   "covers": "Cagayan, Kalinga, Apayao, and some agencies under Batanes",
+   "place": "cagayan",
+   "id": "gsis-tuguegarao"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Virac",
+   "type": "gsis-office",
+   "address": "NNU Bldg, Capilihan, Virac, Catanduanes 4800",
+   "phones": [
+    "(052) 741-2299, 0928-8366564"
+   ],
+   "emails": [
+    {
+     "email": "gsisvirac@gsis.gov.ph"
+    }
+   ],
+   "covers": "Province of Catanduanes",
+   "place": "catanduanes",
+   "id": "gsis-virac"
+  },
+  {
+   "agency": "gsis",
+   "name": "GSIS Zamboanga",
+   "type": "gsis-office",
+   "address": "Tomas Castillo Road, Baliwasan, Zamboanga City, 7000",
+   "phones": [
+    "09954952265"
+   ],
+   "emails": [
+    {
+     "email": "gsiszamboanga@gsis.gov.ph"
+    }
+   ],
+   "place": "zamboanga-del-sur",
+   "id": "gsis-zamboanga"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 1 - Ilocos Region",
+   "type": "dswd-field-office",
+   "address": "Quezon Avenue, San Fernando City, 2500, La Union",
+   "phones": [
+    "(072) 687-8000 local 11225/11223"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "dswd-field-office-1-ilocos-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 2 - Cagayan Valley",
+   "type": "dswd-field-office",
+   "address": "#3 Dalan na Pagayaya, Regional Government Center, Carig, Tuguegarao City, Cagayan",
+   "phones": [
+    "(078) 375-2640 / 304-1004 local 12888"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "dswd-field-office-2-cagayan-valley"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office - Cordillera Administrative Region",
+   "type": "dswd-field-office",
+   "address": "#40 North Drive, Baguio City",
+   "phones": [
+    "(074) 661-0430 local 25017"
+   ],
+   "emails": [],
+   "place": "benguet",
+   "id": "dswd-field-office-cordillera-administrative-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 3 - Central Luzon",
+   "type": "dswd-field-office",
+   "address": "DMGC, Maimpis, City of San Fernando, Pampanga, 2000",
+   "phones": [
+    "(045) 961-2143 / 861-2413 local 13012"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "dswd-field-office-3-central-luzon"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office - National Capital Region",
+   "type": "dswd-field-office",
+   "address": "389 San Rafael cor. Legarda St., Manila",
+   "phones": [
+    "8734-86-39 / 8488-31-10 local 202/203"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "dswd-field-office-national-capital-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 4-A - CALABARZON",
+   "type": "dswd-field-office",
+   "address": "Alabang-Zapote Rd., Alabang, Muntinlupa City",
+   "phones": [
+    "(02) 8807-15-18"
+   ],
+   "emails": [],
+   "place": "muntinlupa",
+   "id": "dswd-field-office-4-a-calabarzon"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office - MIMAROPA",
+   "type": "dswd-field-office",
+   "address": "1680 F.T. Benitez cor. Malvar Street, Malate, Manila",
+   "phones": [
+    "(02) 5336-8107 local 24011"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "dswd-field-office-mimaropa"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 5 - Bicol Region",
+   "type": "dswd-field-office",
+   "address": "PBN, Magnolia St., Legaspi City, Albay",
+   "phones": [
+    "(052) 8480-0425"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "dswd-field-office-5-bicol-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 6 - Western Visayas",
+   "type": "dswd-field-office",
+   "address": "M.H. Del Pilar, Molo, Iloilo City, 5000",
+   "phones": [
+    "(033) 8503-3703; direct line (033) 8337-6221"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "dswd-field-office-6-western-visayas"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office - Negros Island Region",
+   "type": "dswd-field-office",
+   "address": "MAGOR Building, St. Paul cor. St. Ignatius St., Maria Asuncion Village, Brgy. Daro, Dumaguete City",
+   "phones": [
+    "+63 35 402 1446"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "dswd-field-office-negros-island-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 7 - Central Visayas",
+   "type": "dswd-field-office",
+   "address": "MJ Cuenco Ave. cor. General Maxilom Ave. Carreta, Cebu City",
+   "phones": [
+    "(032) 232-9509 / 233-8798"
+   ],
+   "emails": [],
+   "place": "cebu",
+   "id": "dswd-field-office-7-central-visayas"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 8 - Eastern Visayas",
+   "type": "dswd-field-office",
+   "address": "Government Center, Candahug, Palo, Leyte, 6515",
+   "phones": [
+    "(053) 552-3698 local 18001"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "dswd-field-office-8-eastern-visayas"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 9 - Zamboanga Peninsula",
+   "type": "dswd-field-office",
+   "address": "General Alvarez St., Zone IV, Zamboanga City",
+   "phones": [
+    "(062) 991-1001"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "dswd-field-office-9-zamboanga-peninsula"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 10 - Northern Mindanao",
+   "type": "dswd-field-office",
+   "address": "Masterson Avenue, Upper Carmen, Cagayan de Oro City",
+   "phones": [
+    "(088) 858-8134 local 81006/81009"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "dswd-field-office-10-northern-mindanao"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 11 - Davao Region",
+   "type": "dswd-field-office",
+   "address": "Ramon Magsaysay Ave. cor. D. Suazo St., Davao City",
+   "phones": [
+    "(082) 8227-1964 local 1109"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "dswd-field-office-11-davao-region"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office 12 - SOCCSKSARGEN",
+   "type": "dswd-field-office",
+   "address": "Poblacion, Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 8228-2086"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "dswd-field-office-12-soccsksargen"
+  },
+  {
+   "agency": "dswd",
+   "name": "DSWD Field Office - Caraga",
+   "type": "dswd-field-office",
+   "address": "R. Palma St., Brgy. Dagohoy, Butuan City",
+   "phones": [],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "dswd-field-office-caraga"
   }
  ]
 }

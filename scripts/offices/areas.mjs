@@ -3,7 +3,7 @@
 
 export const NCR = [
   ['quezon-city', 'Quezon City', ['QUEZON CITY', 'CUBAO', 'DILIMAN', 'NOVALICHES', 'FAIRVIEW', 'COMMONWEALTH AVE']],
-  ['manila', 'Manila', ['CITY OF MANILA', 'ERMITA', 'TONDO', 'BINONDO', 'STA. MESA', 'STA MESA', 'SAMPALOC', 'MALATE', 'INTRAMUROS', 'STA. CRUZ, MANILA', 'SANTA CRUZ, MANILA', 'QUIAPO', 'PACO', 'MANILA 1', 'SAN MIGUEL, MANILA']],
+  ['manila', 'Manila', ['CITY OF MANILA', 'ERMITA', 'TONDO', 'BINONDO', 'STA. MESA', 'STA MESA', 'SAMPALOC', 'MALATE', 'INTRAMUROS', 'STA. CRUZ, MANILA', 'SANTA CRUZ, MANILA', 'QUIAPO', 'PACO', 'MANILA 1', 'SAN MIGUEL, MANILA', 'LEGARDA ST., MANILA']],
   ['caloocan', 'Caloocan', ['CALOOCAN', 'KALOOKAN']],
   ['las-pinas', 'Las Piñas', ['LAS PINAS', 'LAS PIÑAS']],
   ['makati', 'Makati', ['MAKATI']],

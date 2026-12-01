@@ -6,6 +6,8 @@
 //   nbi.kml                    NBI Clearance Map on https://nbi.gov.ph/clearance-office-locator/
 //   psa-crs.json               PSA CRS outlet pages, psa.gov.ph/directory/census-serbilis-center-* (saved in a browser)
 //   lto.json                   LTO regional directory tables, https://lto.gov.ph/directory/ (saved in a browser)
+//   gsis.json                  https://www.gsis.gov.ph/contact-gsis/, "List of All GSIS Branches and Extension Offices" (as of June 16, 2025)
+//   dswd.json                  https://www.dswd.gov.ph/directory-fo/ (DSWD Field Offices, read in a browser)
 //
 //   node scripts/offices/build.mjs
 //
@@ -293,13 +295,41 @@ for (const r of JSON.parse(read('lto.json'))) {
   });
 }
 
+// ---------- GSIS ----------
+// gsis.json: the GSIS branch and extension office list on the Contact Us page. Staff names are left out.
+for (const r of JSON.parse(read('gsis.json'))) {
+  offices.push({
+    agency: 'gsis',
+    name: `GSIS ${r.n}`,
+    type: 'gsis-office',
+    address: clean(r.a),
+    phones: r.p ? [clean(r.p)] : [],
+    emails: r.e.split(/,\s*/).filter(Boolean).map((email) => ({ email })),
+    ...(r.c ? { covers: clean(r.c) } : {}),
+  });
+}
+
+// ---------- DSWD ----------
+// dswd.json: DSWD Field Offices directory (one per region; BARMM has none). Staff names are left out, and a
+// phone line the page repeats from another office is left blank.
+for (const r of JSON.parse(read('dswd.json'))) {
+  offices.push({
+    agency: 'dswd',
+    name: `DSWD ${r.n}`,
+    type: 'dswd-field-office',
+    address: clean(r.a),
+    phones: r.p ? [clean(r.p)] : [],
+    emails: [],
+  });
+}
+
 // ---------- places, ids, checks ----------
 const ids = new Set();
 const unplaced = [];
 for (const o of offices) {
   o.place = placeOf(o.address) ?? placeOf(o.name);
   if (!o.place) unplaced.push(`${o.agency}: ${o.name} | ${o.address}`);
-  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA|LTO) /, '')}`);
+  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA|LTO|GSIS|DSWD) /, '')}`);
   while (ids.has(id)) id += '-2';
   ids.add(id);
   o.id = id;

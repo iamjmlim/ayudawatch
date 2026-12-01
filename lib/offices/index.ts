@@ -7,7 +7,7 @@ export { dialable } from './format.ts';
 
 export const OFFICES_CHECKED_ON = '2026-11-30';
 
-export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi';
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi' | 'gsis' | 'dswd';
 export type Office = {
   id: string;
   agency: AgencySlug;
@@ -175,6 +175,46 @@ export const AGENCIES: Agency[] = [
       note: 'Address lang ang nakalista sa mapa ng NBI, walang numero ng telepono.',
     },
   },
+  {
+    slug: 'gsis',
+    name: 'GSIS',
+    checkedOn: '2026-12-02',
+    source: { name: 'GSIS: Contact Us, list of all branches and extension offices', url: 'https://www.gsis.gov.ph/contact-gsis/' },
+    guides: ['gsis-mpl-flex'],
+    calculators: [],
+    en: {
+      short: 'GSIS offices',
+      plural: 'GSIS branches and extension offices',
+      services: 'Membership, loans, retirement and other benefits for government employees and GSIS pensioners. Many transactions can also be done on the GSIS Touch app or at a GWAPS kiosk.',
+      note: 'GSIS last updated this list on June 16, 2025. Some offices list only mobile numbers.',
+    },
+    fil: {
+      short: 'Mga opisina ng GSIS',
+      plural: 'mga sangay at extension office ng GSIS',
+      services: 'Membership, loan, pagreretiro at iba pang benepisyo ng mga kawani ng gobyerno at GSIS pensioner. Marami ring transaksyon ang puwedeng gawin sa GSIS Touch app o sa GWAPS kiosk.',
+      note: 'Huling in-update ng GSIS ang listahang ito noong Hunyo 16, 2025. Mobile number lang ang nakalista sa ilang opisina.',
+    },
+  },
+  {
+    slug: 'dswd',
+    name: 'DSWD',
+    checkedOn: '2026-12-02',
+    source: { name: 'DSWD: Field Offices directory', url: 'https://www.dswd.gov.ph/directory-fo/' },
+    guides: ['dswd-aics', '4ps-pantawid'],
+    calculators: [],
+    en: {
+      short: 'DSWD field offices',
+      plural: 'DSWD regional field offices',
+      services: 'AICS crisis assistance, 4Ps, social pension and other DSWD programs. There is one field office per region; BARMM has its own ministry instead. Ask the field office about satellite and SWAD offices nearer you.',
+      note: 'The DSWD directory repeats one Caraga phone line from another office, so it is left out.',
+    },
+    fil: {
+      short: 'Mga DSWD field office',
+      plural: 'mga regional field office ng DSWD',
+      services: 'AICS na tulong sa krisis, 4Ps, social pension at iba pang programa ng DSWD. May isang field office sa bawat rehiyon; may sariling ministry ang BARMM. Itanong sa field office ang mga satellite at SWAD office na mas malapit sa iyo.',
+      note: 'Inulit ng directory ng DSWD ang numero ng ibang opisina sa Caraga, kaya hindi ito isinama.',
+    },
+  },
 ];
 
 export const getAgency = (slug: string) => AGENCIES.find((a) => a.slug === slug);
@@ -213,6 +253,8 @@ export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
   'lto-district': { en: 'District office', fil: 'District office' },
   'lto-extension': { en: 'Extension office', fil: 'Extension office' },
   'lto-licensing': { en: 'Licensing office', fil: 'Licensing office' },
+  'gsis-office': { en: 'Branch or extension office', fil: 'Sangay o extension office' },
+  'dswd-field-office': { en: 'Regional field office', fil: 'Regional field office' },
   'nbi-clearance-center': { en: 'Clearance center', fil: 'Clearance center' },
   'nbi-district-office': { en: 'District office', fil: 'District office' },
   office: { en: 'Office', fil: 'Opisina' },
