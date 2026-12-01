@@ -140,6 +140,18 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱755', label: 'daily minimum wage in NCR' }, facts: ['₱582 in Metro Cebu', '₱540 in Davao', 'Kasambahay in NCR: ₱7,800 a month'] },
     fil: { big: { value: '₱755', label: 'arawang minimum wage sa NCR' }, facts: ['₱582 sa Metro Cebu', '₱540 sa Davao', 'Kasambahay sa NCR: ₱7,800 kada buwan'] },
   },
+  'leave-benefits': {
+    en: {"big":{"value":"105","label":"days of paid maternity leave"},"facts":["7 days paternity leave with full pay","Up to 7 days solo parent leave a year","5 days service incentive leave"]},
+    fil: {"big":{"value":"105","label":"araw na bayad na maternity leave"},"facts":["7 araw na paternity leave, buong bayad","Hanggang 7 araw na solo parent leave kada taon","5 araw na service incentive leave"]},
+  },
+  'sss-pension-loan': {
+    en: {"big":{"value":"₱300,000","label":"most a retiree pensioner can borrow"},"facts":["Up to 12 times your monthly pension","10% interest a year","Apply on My.SSS"]},
+    fil: {"big":{"value":"₱300,000","label":"pinakamalaking mahihiram ng retiree pensioner"},"facts":["Hanggang 12 beses ng buwanang pension","10% na interes kada taon","Mag-apply sa My.SSS"]},
+  },
+  'gsis-mpl-flex': {
+    en: {"big":{"value":"14x","label":"your basic monthly salary, the most you can borrow"},"facts":["Pick a term of 1 to 15 years","Pays off your old GSIS loans","Apply on GSIS Touch"]},
+    fil: {"big":{"value":"14x","label":"ng buwanang basic salary, pinakamalaking mahihiram"},"facts":["Pumili ng 1 hanggang 15 taong termino","Binabayaran ang lumang GSIS loan","Mag-apply sa GSIS Touch"]},
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },

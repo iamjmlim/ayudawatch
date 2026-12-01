@@ -36,6 +36,9 @@ import { sssSalaryLoan } from './sss-salary-loan.ts';
 import { sssSicknessBenefit } from './sss-sickness-benefit.ts';
 import { sssUnemploymentBenefit } from './sss-unemployment-benefit.ts';
 import { thirteenthMonthPay } from './thirteenth-month-pay.ts';
+import { leaveBenefitsGuide } from './leave-benefits.ts';
+import { sssPensionLoanGuide } from './sss-pension-loan.ts';
+import { gsisMplFlexGuide } from './gsis-mpl-flex.ts';
 import type { Guide } from './types.ts';
 
 export type { Guide, GuideSection, GuideText } from './types.ts';
@@ -79,6 +82,9 @@ export const GUIDES: Guide[] = [
   pagibigRegistrationGuide,
   pagibigHousingLoanGuide,
   minimumWageGuide,
+  leaveBenefitsGuide,
+  sssPensionLoanGuide,
+  gsisMplFlexGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
