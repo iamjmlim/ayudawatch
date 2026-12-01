@@ -7,6 +7,7 @@ import { formatDate, formatTime, getDictionary, isLocale } from '@/lib/i18n';
 import { getLatestStories } from '@/lib/news';
 import { website } from '@/lib/structured-data';
 import { JsonLd } from '@/components/site/json-ld';
+import { QuickLinks } from '@/components/site/quick-links';
 
 async function HomeStories({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
@@ -37,6 +38,7 @@ async function HomeStories({ params }: { params: Promise<{ lang: string }> }) {
           </p>
         )}
       </div>
+      <QuickLinks locale={lang} />
       <StoryList stories={rankStories(stories)} locale={lang} />
       <DigestSignup locale={lang} />
     </>
