@@ -42,6 +42,7 @@ import { gsisMplFlexGuide } from './gsis-mpl-flex.ts';
 import { collegeFreeTuitionGuide } from './college-free-tuition.ts';
 import { psaMarriageCenomarGuide } from './psa-marriage-cenomar.ts';
 import { dtiBusinessNameGuide } from './dti-business-name.ts';
+import { dostScholarshipGuide } from './dost-scholarship.ts';
 import type { Guide } from './types.ts';
 
 export type { Guide, GuideSection, GuideText } from './types.ts';
@@ -91,6 +92,7 @@ export const GUIDES: Guide[] = [
   collegeFreeTuitionGuide,
   psaMarriageCenomarGuide,
   dtiBusinessNameGuide,
+  dostScholarshipGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

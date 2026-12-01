@@ -164,6 +164,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: {"big":{"value":"₱200","label":"DTI business name fee for a barangay scope"},"facts":["₱500 city, ₱1,000 regional, ₱2,000 national","Plus ₱30 documentary stamp tax","Valid for 5 years"]},
     fil: {"big":{"value":"₱200","label":"bayad sa DTI business name, saklaw na barangay"},"facts":["₱500 lungsod, ₱1,000 rehiyon, ₱2,000 buong bansa","Dagdag na ₱30 documentary stamp tax","5 taon ang bisa"]},
   },
+  'dost-scholarship': {
+    en: {"big":{"value":"STEM","label":"students, or top 5% of other strands"},"facts":["DOST-SEI undergraduate scholarship","Qualifying exam required","No college units yet"]},
+    fil: {"big":{"value":"STEM","label":"estudyante, o top 5% ng ibang strand"},"facts":["DOST-SEI undergraduate scholarship","May qualifying exam","Wala pang college units"]},
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },
