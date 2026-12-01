@@ -2,13 +2,14 @@ import type { Guide } from './types';
 
 // Sources (read 2026-12-01): OWWA program pages for Death and Disability Benefit, MEDplus, Balik-Pinas Balik-Hanapbuhay,
 // Welfare Assistance Program and Education and Livelihood Assistance Program, plus the OWWA home page (hotline 1348,
-// owwacares@owwa.gov.ph, membership portal). Every amount below is on those pages. The membership fee is not on an
-// OWWA web page (only in its Citizen's Charter PDF), so none is given here.
+// owwacares@owwa.gov.ph, membership portal), and the OWWA Citizen's Charter 2026 (membership: US$25, validity,
+// renewal, requirements; Skills-for-Employment Scholarship up to ₱14,500). Every amount below is on those sources.
 export const owwaBenefitsGuide: Guide = {
   slug: 'owwa-benefits',
   category: 'ofw',
   checkedOn: '2026-12-01',
   sources: [
+    { name: 'OWWA Citizen’s Charter 2026', url: 'https://owwa.gov.ph/wp-content/uploads/2026/07/OWWA_CC_2026v3-1.pdf' },
     { name: 'OWWA: Death and Disability Benefit', url: 'https://owwa.gov.ph/death-and-disability-benefit/' },
     { name: 'OWWA: MEDplus', url: 'https://owwa.gov.ph/supplemental-medical-assistance-program-for-ofws-medplus/' },
     { name: 'OWWA: Balik-Pinas Balik-Hanapbuhay', url: 'https://owwa.gov.ph/balik-pinas-balik-hanapbuhay-program-bpbh/' },
@@ -18,10 +19,20 @@ export const owwaBenefitsGuide: Guide = {
   en: {
     title: 'OWWA benefits for OFWs: death, disability, medical, livelihood and education assistance',
     description:
-      'What OWWA members and their families can get: ₱100,000 to ₱200,000 death benefit, ₱20,000 burial, disability benefits, up to ₱50,000 MEDplus, ₱20,000 Balik-Pinas livelihood aid, and education help for dependents, from OWWA.',
+      'OWWA membership (US$25) and what members and their families can get: ₱100,000 to ₱200,000 death benefit, ₱20,000 burial, disability benefits, up to ₱50,000 MEDplus, ₱20,000 Balik-Pinas livelihood aid, and education help for dependents, from OWWA.',
     intro:
       'The Overseas Workers Welfare Administration (OWWA) gives benefits to its member OFWs and their families. Here is what each program gives and who it is for, from OWWA’s own pages.',
     sections: [
+      {
+        heading: 'Membership',
+        points: [
+          'The membership contribution is US$25.',
+          'You become a member either automatically when your employment contract is processed, or voluntarily at your job site or through electronic registration.',
+          'Membership stays active until your current employment contract ends, or for 2 years from the contract’s start, whichever comes first.',
+          'After that, renew it with proof of active employment, through the OWWA Mobile App or at overseas job sites. Your next of kin can also renew it at the nearest OWWA Regional Welfare Office.',
+          'To register you need a copy of your passport’s photo and personal data page, proof of employment and an information sheet.',
+        ],
+      },
       {
         heading: 'Death and disability benefit',
         text: 'An insurance package for OWWA members who were active members at the time of death or disability:',
@@ -52,6 +63,7 @@ export const owwaBenefitsGuide: Guide = {
           'Up to ₱10,000 a school year for college.',
           '₱15,000 for a livelihood activity for the surviving family.',
         ],
+        note: 'OWWA also has a Skills-for-Employment Scholarship Program: up to ₱14,500 per short-term technical or vocational course at a TESDA- or MARINA-accredited school, for active members and their beneficiaries (spouse, or child or sibling of a single OFW, 24 and below).',
       },
       {
         heading: 'Welfare Assistance Program (WAP)',
@@ -77,10 +89,20 @@ export const owwaBenefitsGuide: Guide = {
   fil: {
     title: 'Mga benepisyo ng OWWA para sa OFW: pagpanaw, kapansanan, medical, kabuhayan at edukasyon',
     description:
-      'Ano ang makukuha ng mga miyembro ng OWWA at kanilang pamilya: ₱100,000 hanggang ₱200,000 na death benefit, ₱20,000 sa libing, disability benefit, hanggang ₱50,000 na MEDplus, ₱20,000 na Balik-Pinas para sa kabuhayan, at tulong sa pag-aaral ng dependent, mula sa OWWA.',
+      'Ang OWWA membership (US$25) at ang makukuha ng mga miyembro at kanilang pamilya: ₱100,000 hanggang ₱200,000 na death benefit, ₱20,000 sa libing, disability benefit, hanggang ₱50,000 na MEDplus, ₱20,000 na Balik-Pinas para sa kabuhayan, at tulong sa pag-aaral ng dependent, mula sa OWWA.',
     intro:
       'Nagbibigay ang Overseas Workers Welfare Administration (OWWA) ng mga benepisyo sa mga miyembrong OFW at kanilang pamilya. Narito ang ibinibigay ng bawat programa at para kanino ito, mula sa sariling pahina ng OWWA.',
     sections: [
+      {
+        heading: 'Membership',
+        points: [
+          'US$25 ang membership contribution.',
+          'Nagiging miyembro ka nang awtomatiko kapag naproseso ang employment contract mo, o boluntaryo sa job site o sa electronic registration.',
+          'Aktibo ang membership hanggang matapos ang kasalukuyang employment contract mo, o 2 taon mula sa simula ng kontrata, alinman ang mauna.',
+          'Pagkatapos nito, i-renew ito na may patunay ng aktibong trabaho, sa OWWA Mobile App o sa overseas job site. Puwede ring i-renew ng next of kin mo sa pinakamalapit na OWWA Regional Welfare Office.',
+          'Para magparehistro, kailangan ng kopya ng pahina ng passport na may litrato at personal na detalye, patunay ng trabaho at information sheet.',
+        ],
+      },
       {
         heading: 'Death at disability benefit',
         text: 'Insurance package para sa mga miyembrong aktibo sa OWWA nang pumanaw o nagkaroon ng kapansanan:',
@@ -111,6 +133,7 @@ export const owwaBenefitsGuide: Guide = {
           'Hanggang ₱10,000 kada school year para sa kolehiyo.',
           '₱15,000 para sa kabuhayan ng naiwang pamilya.',
         ],
+        note: 'May Skills-for-Employment Scholarship Program din ang OWWA: hanggang ₱14,500 kada short-term na technical o vocational course sa paaralang accredited ng TESDA o MARINA, para sa aktibong miyembro at kanilang benepisyaryo (asawa, o anak o kapatid ng single na OFW, 24 pababa).',
       },
       {
         heading: 'Welfare Assistance Program (WAP)',
