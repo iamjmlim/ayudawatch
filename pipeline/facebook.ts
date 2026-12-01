@@ -366,6 +366,16 @@ const REELS: Reel[] = [
     comment: `Buong gabay: ${SITE_URL}/fil/guides/nbi-clearance`,
   },
   {
+    // Figures from the Pag-IBIG housing loan guide and calculator (Pag-IBIG pages read 2026-12-02).
+    key: 'reel:pagibig-housing-loan',
+    date: '2026-12-09',
+    hour: 19,
+    file: 'content/reels/pagibig-housing-loan.mp4',
+    description:
+      'Magkano ang hulog sa ₱1M na bahay sa Pag-IBIG? 🏠\nMga ₱5,067 kada buwan sa 4.5% promo rate, 30 taon (bago ang insurance). Promo hanggang Dis 31, 2026 para sa loan hanggang ₱4.9M. Kailangan ng 24 na buwanang hulog.\nCalculator sa comments 👇\n#PagIBIG #housingloan #bahay',
+    comment: `Kuwentahin ang hulog mo: ${SITE_URL}/fil/calculators/pagibig-housing-loan`,
+  },
+  {
     key: 'reel:passport',
     date: '2026-12-13',
     hour: 19,
@@ -373,6 +383,16 @@ const REELS: Reel[] = [
     description:
       'Magkano ang passport? ✈️\n₱950 regular (mga 10 working days sa Metro Manila), ₱1,200 expedited (mga 5). Kailangan ng online appointment, PSA birth certificate at 1 valid ID. May courtesy lane para sa senior, PWD, buntis at batang 7 pababa.\nBuong gabay sa comments 👇\n#passport #DFA #requirements',
     comment: `Buong gabay: ${SITE_URL}/fil/guides/passport-requirements`,
+  },
+  {
+    // Rates from the minimum wage guide (NWPC summary dated Nov 6, 2026); only rates unchanged through mid-January 2027.
+    key: 'reel:minimum-wage',
+    date: '2026-12-16',
+    hour: 19,
+    file: 'content/reels/minimum-wage.mp4',
+    description:
+      'Magkano ang minimum wage sa lugar mo? 💼\n₱755 sa NCR, ₱582 sa Metro Cebu, ₱540 sa Davao (non-agriculture). ₱7,800 kada buwan ang minimum ng kasambahay sa NCR.\nLahat ng 17 rehiyon sa comments 👇\n#minimumwage #sahod #trabaho',
+    comment: `Minimum wage sa bawat rehiyon: ${SITE_URL}/fil/guides/minimum-wage`,
   },
   {
     key: 'reel:holiday-pay-december',

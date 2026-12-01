@@ -220,4 +220,80 @@ export const VIDEOS = [
       { kind: 'cta', title: 'Basahin ang buong gabay', sub: 'Passport: requirements, bayad at renewal', secs: 4 },
     ],
   },
+  {
+    // From the Pag-IBIG housing loan guide and calculator (Pag-IBIG Regular and Affordable Housing Loan pages,
+    // read 2026-12-02). Monthly figures computed with lib/housing-loan.ts, principal and interest only.
+    slug: 'pagibig-housing-loan',
+    link: 'ayudawatch.com/fil/calculators/pagibig-housing-loan',
+    caption:
+      'Magkano ang hulog sa ₱1M na bahay sa Pag-IBIG? 🏠 Mga ₱5,067 kada buwan sa 4.5% promo rate, 30 taon. Libreng housing loan calculator sa ayudawatch.com #PagIBIG #housingloan #bahay',
+    slides: [
+      { kind: 'hook', kicker: 'PAG-IBIG HOUSING LOAN 2026', title: 'Magkano ang hulog sa ₱1M na bahay?', sub: 'Sa 4.5% na promo rate', secs: 3 },
+      { kind: 'big', title: 'Promo rate hanggang Dis 31, 2026', value: '4.5%', sub: 'sa loan hanggang ₱4.9M, unang 3 taon (5.75% kung lampas ₱4.9M)', secs: 4 },
+      {
+        kind: 'list',
+        title: 'Buwanang hulog sa 4.5%',
+        items: [
+          ['₱1,000,000 · 30 taon', 'mga ₱5,067 kada buwan'],
+          ['₱2,000,000 · 30 taon', 'mga ₱10,134 kada buwan'],
+          ['₱3,000,000 · 20 taon', 'mga ₱18,979 kada buwan'],
+        ],
+        secs: 5,
+      },
+      {
+        kind: 'list',
+        title: 'Sino ang qualified',
+        items: [
+          ['24 na buwanang hulog sa Pag-IBIG', 'puwedeng bayaran nang bagsakan ang kulang'],
+          ['Hanggang 65 taong gulang pag-apply', 'at 70 pagtatapos ng loan'],
+          ['Hanggang ₱10 milyon', 'babayaran nang hanggang 30 taon'],
+        ],
+        secs: 5,
+      },
+      { kind: 'big', title: 'Mababa ang kita?', value: '3%', sub: 'Affordable Housing Loan para sa socialized na bahay, unang 5 taon', secs: 4 },
+      { kind: 'cta', title: 'Kuwentahin ang sa’yo', sub: 'Libreng Pag-IBIG housing loan calculator', secs: 4 },
+    ],
+  },
+  {
+    // From the minimum wage guide (NWPC summary dated Nov 6, 2026 and the NWPC home page, read 2026-12-02).
+    // Only rates that do not change before mid-January 2027 are shown.
+    slug: 'minimum-wage',
+    link: 'ayudawatch.com/fil/guides/minimum-wage',
+    caption:
+      'Magkano ang minimum wage sa lugar mo? 💼 ₱755 sa NCR, ₱582 sa Metro Cebu, ₱540 sa Davao. Lahat ng rehiyon at sahod ng kasambahay sa ayudawatch.com #minimumwage #sahod #trabaho',
+    slides: [
+      { kind: 'hook', kicker: 'MINIMUM WAGE 2026', title: 'Magkano ang minimum wage sa lugar mo?', sub: 'Arawang sahod ayon sa rehiyon', secs: 3 },
+      {
+        kind: 'list',
+        title: 'Luzon',
+        items: [
+          ['NCR', '₱755 kada araw'],
+          ['CALABARZON', '₱550 hanggang ₱645'],
+          ['Central Luzon', '₱560 hanggang ₱600 (non-agriculture)'],
+        ],
+        secs: 5,
+      },
+      {
+        kind: 'list',
+        title: 'Visayas at Mindanao',
+        items: [
+          ['Metro Cebu', '₱582 kada araw'],
+          ['Western Visayas', '₱565 hanggang ₱590'],
+          ['Davao Region', '₱540 (non-agriculture)'],
+        ],
+        secs: 5,
+      },
+      { kind: 'big', title: 'Kasambahay sa NCR', value: '₱7,800', sub: 'minimum na sahod kada buwan', secs: 4 },
+      {
+        kind: 'list',
+        title: 'Tandaan',
+        items: [
+          ['Rehiyon kung saan ka nagtatrabaho', 'hindi kung saan ka nakatira'],
+          ['Iba-iba ang rate', 'ayon sa laki ng negosyo at kung agrikultura'],
+        ],
+        secs: 5,
+      },
+      { kind: 'cta', title: 'Tingnan ang lahat ng rehiyon', sub: 'Minimum wage sa 17 rehiyon', secs: 4 },
+    ],
+  },
 ];
