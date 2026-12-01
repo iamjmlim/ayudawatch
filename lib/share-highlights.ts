@@ -115,6 +115,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱750', label: 'health and nutrition grant per family' }, facts: ['₱300 to ₱700 per child in school', '₱600 rice subsidy', '85% school attendance required'] },
     fil: { big: { value: '₱750', label: 'health at nutrition grant kada pamilya' }, facts: ['₱300 hanggang ₱700 kada anak na nag-aaral', '₱600 rice subsidy', '85% attendance sa eskwela'] },
   },
+  'dole-tupad': {
+    en: { big: { value: '10–30', label: 'days of emergency community work' }, facts: ['For displaced and underemployed workers', 'PPE, micro-insurance and TUPAD ID', 'One household member a year'] },
+    fil: { big: { value: '10–30', label: 'araw ng emergency na trabaho sa komunidad' }, facts: ['Para sa nawalan ng trabaho at underemployed', 'PPE, micro-insurance at TUPAD ID', 'Isang miyembro ng sambahayan kada taon'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },
