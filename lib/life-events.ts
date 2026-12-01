@@ -364,7 +364,7 @@ export const getLifeEvent = (slug: string) => LIFE_EVENTS.find((e) => e.slug ===
 export const LIFE_COPY: Record<Locale, { nav: string; title: string; description: string; intro: string; guide: string; calculator: string; table: string; offices: string; page: string }> = {
   en: {
     nav: 'Life events',
-    title: 'Government services by life event: first job, baby, job loss, retirement, death',
+    title: 'Government services by life event: first job, marriage, baby, house, business, college, job loss, calamity, retirement',
     description: 'Step-by-step checklists of the government documents, benefits and offices you need for life’s big moments in the Philippines, linked to official-source guides.',
     intro: 'Pick what is happening in your life, and see the government documents, benefits and offices that apply, in order.',
     guide: 'Guide',
@@ -375,7 +375,7 @@ export const LIFE_COPY: Record<Locale, { nav: string; title: string; description
   },
   fil: {
     nav: 'Mga yugto ng buhay',
-    title: 'Serbisyo ng gobyerno ayon sa yugto ng buhay: unang trabaho, baby, nawalan ng trabaho, pagreretiro, pagpanaw',
+    title: 'Serbisyo ng gobyerno ayon sa yugto ng buhay: trabaho, kasal, baby, bahay, negosyo, kolehiyo, sakuna, pagreretiro',
     description: 'Mga checklist ng dokumento, benepisyo at opisina ng gobyerno na kailangan sa malalaking yugto ng buhay sa Pilipinas, naka-link sa mga gabay mula sa opisyal na source.',
     intro: 'Piliin kung ano ang nangyayari sa buhay mo, at tingnan ang mga dokumento, benepisyo at opisina ng gobyerno na kailangan, ayon sa pagkakasunod-sunod.',
     guide: 'Gabay',

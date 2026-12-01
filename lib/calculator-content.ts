@@ -15,6 +15,66 @@ export const CALCULATOR_CONTENT: Record<Calculator['slug'], { en: CalcExplainer;
   ...BENEFIT_CONTENT,
   // From the Pag-IBIG Regular and Affordable Housing Loan pages (lib/housing-loan.ts). Examples computed
   // with monthlyAmortization(), which reproduces Pag-IBIG's ₱950,000 / 3% / 30-year sample of ₱4,005.24.
+  // From the SSS Salary Loan page (read 2026-12-02). Examples computed with the standard amortization
+  // formula over 24 months at 8% a year on the diminishing balance.
+  'sss-salary-loan': {
+    en: {
+      sections: [
+        {
+          heading: 'How SSS computes the loan',
+          points: [
+            'One-month loan: the average of your 12 latest posted monthly salary credits (MSC) under the Regular SS Program, rounded to the next higher MSC, or the amount you apply for, whichever is lower.',
+            'Two-month loan: twice that average.',
+            'Regular SS salary credits stop at ₱20,000, so the most you can borrow is about ₱20,000 for a one-month loan and ₱40,000 for a two-month loan.',
+            'SSS deducts a 1% service fee, pro-rated interest up to the month before your first payment, and any unpaid earlier short-term loan from the proceeds.',
+          ],
+        },
+        {
+          heading: 'Examples at 8% a year, 24 monthly payments',
+          points: [
+            '₱15,000 loan: about ₱678.41 a month.',
+            '₱20,000 loan: about ₱904.55 a month.',
+            '₱40,000 two-month loan: about ₱1,809.09 a month.',
+          ],
+          note: 'The Annual Effective Interest Rate and exact figures appear in the Disclosure Statement SSS shows when you apply.',
+        },
+      ],
+      faqs: [
+        { q: 'How many contributions do I need for an SSS salary loan?', a: 'At least 36 posted monthly contributions for a one-month loan, or 72 for a two-month loan, with 6 of them in the 12 months before the month you apply.' },
+        { q: 'What is the SSS salary loan interest rate?', a: '8% a year on the diminishing balance for a first loan or a normal renewal, and 10% for a renewal if you used a penalty condonation program in the last 5 years.' },
+        { q: 'How long do I pay?', a: '24 equal monthly payments, starting the second month after the loan is approved.' },
+        { q: 'What if I pay late?', a: 'SSS charges a 1% penalty per month. If the loan is still unpaid after the term, 10% yearly interest and the 1% monthly penalty apply until it is paid.' },
+      ],
+    },
+    fil: {
+      sections: [
+        {
+          heading: 'Paano kinukuwenta ng SSS ang loan',
+          points: [
+            'One-month loan: ang average ng 12 pinakabagong naitalang monthly salary credit (MSC) mo sa Regular SS Program, ini-round sa susunod na mas mataas na MSC, o ang halagang ina-apply mo, kung alin ang mas mababa.',
+            'Two-month loan: doble ng average na iyon.',
+            'Hanggang ₱20,000 lang ang salary credit sa Regular SS, kaya mga ₱20,000 ang pinakamalaki sa one-month loan at ₱40,000 sa two-month loan.',
+            'Ibabawas ng SSS sa proceeds ang 1% na service fee, ang pro-rated na interes hanggang sa buwan bago ang unang hulog, at anumang hindi pa bayad na naunang short-term loan.',
+          ],
+        },
+        {
+          heading: 'Mga halimbawa sa 8% kada taon, 24 na buwanang hulog',
+          points: [
+            '₱15,000 na loan: mga ₱678.41 kada buwan.',
+            '₱20,000 na loan: mga ₱904.55 kada buwan.',
+            '₱40,000 na two-month loan: mga ₱1,809.09 kada buwan.',
+          ],
+          note: 'Nasa Disclosure Statement na ipinapakita ng SSS pag-apply ang Annual Effective Interest Rate at eksaktong halaga.',
+        },
+      ],
+      faqs: [
+        { q: 'Ilang hulog ang kailangan para sa SSS salary loan?', a: 'Hindi bababa sa 36 na naitalang buwanang hulog para sa one-month loan, o 72 para sa two-month loan, at 6 dito ay sa loob ng 12 buwan bago ang buwan ng pag-apply.' },
+        { q: 'Magkano ang interes ng SSS salary loan?', a: '8% kada taon sa lumiliit na balanse para sa unang loan o karaniwang renewal, at 10% para sa renewal kung gumamit ka ng penalty condonation program sa huling 5 taon.' },
+        { q: 'Gaano katagal babayaran?', a: '24 na pare-parehong buwanang hulog, simula sa ikalawang buwan matapos maaprubahan ang loan.' },
+        { q: 'Paano kung huli ang bayad?', a: 'May 1% na multa kada buwan. Kung hindi pa bayad pagkatapos ng termino, may 10% na taunang interes at 1% na buwanang multa hanggang mabayaran.' },
+      ],
+    },
+  },
   'pagibig-housing-loan': {
     en: {
       sections: [

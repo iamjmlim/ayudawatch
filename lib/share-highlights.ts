@@ -24,6 +24,10 @@ export const CALCULATOR_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱2,075', label: 'employee share on a ₱25,000 salary' }, facts: ['SSS 15% of salary credit', 'PhilHealth 5%, shared equally', 'Pag-IBIG up to ₱200 each'] },
     fil: { big: { value: '₱2,075', label: 'bahagi ng empleyado sa ₱25,000 na sahod' }, facts: ['SSS 15% ng salary credit', 'PhilHealth 5%, hati ng empleyado at employer', 'Pag-IBIG hanggang ₱200 bawat isa'] },
   },
+  'sss-salary-loan': {
+    en: { big: { value: '₱20,000', label: 'about the most for a one-month SSS salary loan' }, facts: ['₱40,000 for a two-month loan', '8% a year, 24 monthly payments', '₱20,000 ≈ ₱905 a month'] },
+    fil: { big: { value: '₱20,000', label: 'halos pinakamalaki sa one-month SSS salary loan' }, facts: ['₱40,000 sa two-month loan', '8% kada taon, 24 na buwanang hulog', '₱20,000 ≈ ₱905 kada buwan'] },
+  },
   'pagibig-housing-loan': {
     en: { big: { value: '4.5%', label: 'Pag-IBIG promo rate for loans up to ₱4.9M' }, facts: ['Borrow up to ₱10 million', 'Pay for up to 30 years', '₱1M for 30 years ≈ ₱5,067 a month'] },
     fil: { big: { value: '4.5%', label: 'promo rate ng Pag-IBIG sa loan hanggang ₱4.9M' }, facts: ['Humiram hanggang ₱10 milyon', 'Bayaran hanggang 30 taon', '₱1M sa 30 taon ≈ ₱5,067 kada buwan'] },
@@ -167,6 +171,22 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
   'dost-scholarship': {
     en: {"big":{"value":"STEM","label":"students, or top 5% of other strands"},"facts":["DOST-SEI undergraduate scholarship","Qualifying exam required","No college units yet"]},
     fil: {"big":{"value":"STEM","label":"estudyante, o top 5% ng ibang strand"},"facts":["DOST-SEI undergraduate scholarship","May qualifying exam","Wala pang college units"]},
+  },
+  'philhealth-yakap': {
+    en: {"big":{"value":"₱20,000","label":"of free medicines a year, per member and per dependent"},"facts":["Free check-ups and lab tests","Free cancer screening on referral","Private clinics: ₱900 a year at most"]},
+    fil: {"big":{"value":"₱20,000","label":"na libreng gamot kada taon, bawat miyembro at dependent"},"facts":["Libreng check-up at laboratoryo","Libreng cancer screening kapag nirefer","Pribadong clinic: hanggang ₱900 kada taon"]},
+  },
+  'birth-certificate-correction': {
+    en: {"big":{"value":"No court","label":"needed for clerical errors in your birth certificate"},"facts":["Misspelled names and places","Day and month of birth, and sex","File with your local civil registrar"]},
+    fil: {"big":{"value":"Walang korte","label":"para sa clerical error sa birth certificate"},"facts":["Maling spelling ng pangalan at lugar","Araw at buwan ng kapanganakan, at kasarian","Mag-file sa local civil registrar"]},
+  },
+  'prc-license-renewal': {
+    en: {"big":{"value":"Online","label":"PRC license renewal through LERIS"},"facts":["2x2 photo, white background","CPD undertaking accepted until Dec 31, 2026","Pick up or have it shipped"]},
+    fil: {"big":{"value":"Online","label":"pag-renew ng PRC license sa LERIS"},"facts":["2x2 na litrato, puting background","Tinatanggap ang CPD undertaking hanggang Dis. 31, 2026","Kunin o ipadala"]},
+  },
+  'avoid-scams': {
+    en: {"big":{"value":"Free","label":"services scammers charge you for"},"facts":["Centenarian cash gifts: no deductions","PRC appointment slots are free","Report to the agency hotline"]},
+    fil: {"big":{"value":"Libre","label":"na serbisyong sinisingil ng scammer"},"facts":["Cash gift ng centenarian: walang bawas","Libre ang appointment slot sa PRC","I-report sa hotline ng ahensya"]},
   },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },

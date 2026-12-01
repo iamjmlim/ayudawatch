@@ -26,7 +26,8 @@ export type Calculator = {
     | 'sss-maternity'
     | 'sss-sickness'
     | 'pagibig-mp2'
-    | 'pagibig-housing-loan';
+    | 'pagibig-housing-loan'
+    | 'sss-salary-loan';
   category: CategorySlug;
   checkedOn: string;
   guideSlug?: string; // the matching guide, if there is one
@@ -36,6 +37,25 @@ export type Calculator = {
 };
 
 const CALCULATOR_LIST: Calculator[] = [
+  {
+    slug: 'sss-salary-loan',
+    category: 'sss-gsis',
+    checkedOn: '2026-12-02',
+    guideSlug: 'sss-salary-loan',
+    sources: [{ name: 'SSS: Salary Loan', url: 'https://www.sss.gov.ph/salary-loan/' }],
+    en: {
+      title: 'SSS salary loan calculator 2026',
+      description: 'Estimate how much you can borrow with an SSS salary loan (one-month or two-month), the 1% service fee, and your monthly payment over 24 months at 8% a year.',
+      intro:
+        'Enter your average monthly salary over the last 12 months. The calculator converts it to your SSS salary credit, applies the loan rules on the SSS Salary Loan page, and estimates your 24 monthly payments.',
+    },
+    fil: {
+      title: 'SSS salary loan calculator 2026',
+      description: 'Tantiyahin kung magkano ang mahihiram mo sa SSS salary loan (one-month o two-month), ang 1% na service fee, at ang buwanang hulog sa 24 na buwan sa 8% kada taon.',
+      intro:
+        'Ilagay ang karaniwang buwanang sahod mo sa huling 12 buwan. Kino-convert ito ng calculator sa SSS salary credit mo, ginagamit ang mga patakaran sa SSS Salary Loan page, at tinatantiya ang 24 na buwanang hulog.',
+    },
+  },
   {
     slug: 'pagibig-housing-loan',
     category: 'pabahay',
@@ -317,6 +337,7 @@ const DEMAND_ORDER: Calculator['slug'][] = [
   'take-home-pay', // 'salary calculator philippines' / 'tax calculator philippines' are searched all year
   'pagibig-mp2', // highest year-round search interest of the topics checked
   'pagibig-housing-loan', // 'pag-ibig housing loan calculator' is searched year-round
+  'sss-salary-loan', // 'sss loan' is one of the most searched SSS topics
   'contributions', // 'sss contribution table 2026' is the top SSS search
   'sss-pension', // 'sss pension calculator' is the top suggestion for 'sss pension'
   'sss-maternity',
@@ -336,6 +357,7 @@ export const RELATED: Record<Calculator['slug'], Calculator['slug'][]> = {
   contributions: ['take-home-pay', 'sss-pension', 'pagibig-mp2'],
   'pagibig-mp2': ['pagibig-housing-loan', 'contributions', 'sss-pension'],
   'pagibig-housing-loan': ['pagibig-mp2', 'take-home-pay', 'contributions'],
+  'sss-salary-loan': ['contributions', 'sss-pension', 'take-home-pay'],
   'sss-pension': ['retirement-pay', 'contributions', 'pagibig-mp2'],
   'sss-maternity': ['sss-sickness', 'contributions', 'take-home-pay'],
   'sss-sickness': ['sss-maternity', 'contributions', 'take-home-pay'],

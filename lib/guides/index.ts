@@ -43,6 +43,10 @@ import { collegeFreeTuitionGuide } from './college-free-tuition.ts';
 import { psaMarriageCenomarGuide } from './psa-marriage-cenomar.ts';
 import { dtiBusinessNameGuide } from './dti-business-name.ts';
 import { dostScholarshipGuide } from './dost-scholarship.ts';
+import { philhealthYakapGuide } from './philhealth-yakap.ts';
+import { birthCertificateCorrectionGuide } from './birth-certificate-correction.ts';
+import { prcLicenseRenewalGuide } from './prc-license-renewal.ts';
+import { avoidScamsGuide } from './avoid-scams.ts';
 import type { Guide } from './types.ts';
 
 export type { Guide, GuideSection, GuideText } from './types.ts';
@@ -93,6 +97,10 @@ export const GUIDES: Guide[] = [
   psaMarriageCenomarGuide,
   dtiBusinessNameGuide,
   dostScholarshipGuide,
+  philhealthYakapGuide,
+  birthCertificateCorrectionGuide,
+  prcLicenseRenewalGuide,
+  avoidScamsGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
