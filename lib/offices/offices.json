@@ -16765,6 +16765,314 @@
    "emails": [],
    "place": "siquijor",
    "id": "lto-siquijor-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO RO Licensing Extension (Malasakit)",
+   "type": "lto-licensing",
+   "address": "2nd Floor Piazza Elesia, Gov. M. Cuenco Ave., Talamban, Cebu City, Cebu 6000",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-ro-licensing-extension-malasakit"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bantayan Island Extension Office",
+   "type": "lto-extension",
+   "address": "Poblacion, Santa Fe, Bantayan Island, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-bantayan-island-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Camotes Island Extension Office",
+   "type": "lto-extension",
+   "address": "Eastern Poblacion Poro, Camotes",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-camotes-island-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Carcar City District Office",
+   "type": "lto-district",
+   "address": "Sitio Pajo, Valladolid, Carcar City, Cebu",
+   "phones": [
+    "09171757523"
+   ],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-carcar-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cebu City District Office",
+   "type": "lto-district",
+   "address": "4th Flr. Robinsons Galleria, General Maxilom Avenue Corner Sergio Osmeña Extension, Brgy. Tejero, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-cebu-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cebu City Licensing Center",
+   "type": "lto-licensing",
+   "address": "SM Seaside, South Road Properties, Mambaling, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-cebu-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dalaguete Extension Office",
+   "type": "lto-extension",
+   "address": "Consolacion, Dalaguete, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-dalaguete-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Danao City District Office",
+   "type": "lto-district",
+   "address": "Taytay, Danao City, Cebu",
+   "phones": [
+    "(032) 344 3556"
+   ],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-danao-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-Robinsons Mall, Fuente Cebu",
+   "type": "lto-licensing",
+   "address": "Level 3, Robinsons Fuente, Fuente Osmeña Circle, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-dlro-robinsons-mall-fuente-cebu"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lapu-Lapu City District Office",
+   "type": "lto-district",
+   "address": "City Hall Drive, Pajo, Lapu-Lapu City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-lapu-lapu-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lapu-Lapu City Licensing Center",
+   "type": "lto-licensing",
+   "address": "2nd Floor Island Central Mall, Ibo Lapu- Lapu City",
+   "phones": [
+    "(032) 413 0632"
+   ],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-lapu-lapu-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mandaue City District Office",
+   "type": "lto-district",
+   "address": "3rd Flr. City Time Square 2, Tipolo Mandaue City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-mandaue-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mandaue City Licensing Center",
+   "type": "lto-licensing",
+   "address": "3rd Flr. City Time Square 2, Tipolo Mandaue City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-mandaue-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Liloan District Office",
+   "type": "lto-district",
+   "address": "Pier 88 Bldg., Liloan Port, Brgy. Cogon, Poblacion, Liloan, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-liloan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Medellin District Office",
+   "type": "lto-district",
+   "address": "New Medellin Estate Subdivision, Poblacion, Medellin, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-medellin-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ronda District Office",
+   "type": "lto-district",
+   "address": "Poblacion, Ronda, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-ronda-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Talisay City Extension Office (Licensing)",
+   "type": "lto-licensing",
+   "address": "Lawaan III, Talisay City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-talisay-city-extension-office-licensing"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Talisay City Extension Office (Registration)",
+   "type": "lto-extension",
+   "address": "Lawaan III, Talisay City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-talisay-city-extension-office-registration"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Toledo City District Office",
+   "type": "lto-district",
+   "address": "Sergio Osmeña Sr. St. Poblacion Toledo City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-toledo-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Toledo District Office Licensing Extension (Balamban Cebu)",
+   "type": "lto-licensing",
+   "address": "Sta. Cruz - Sto. Niño, Poblacion, Balamban, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-toledo-district-office-licensing-extension-balamban-cebu"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO City of Naga Extension Office",
+   "type": "lto-extension",
+   "address": "East Poblacion, Naga City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-city-of-naga-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Alcoy District Office",
+   "type": "lto-district",
+   "address": "Brgy. Atabay, Poblacion, Alcoy, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-alcoy-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Consolacion District Office",
+   "type": "lto-district",
+   "address": "2nd Flr., SM Consolacion, Consolacion, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-consolacion-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Jagna District Office-Garcia Hernandez",
+   "type": "lto-district",
+   "address": "West Canayaon, Garcia-Hernandez, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-jagna-district-office-garcia-hernandez"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tagbilaran City District Office",
+   "type": "lto-district",
+   "address": "Enerio Street, Poblacion 3, Tagbilaran City, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-tagbilaran-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tagbilaran City DO Licensing Extension (Alturas Mall)",
+   "type": "lto-licensing",
+   "address": "Alturas Mall, Tagbilaran City",
+   "phones": [
+    "(038) 427 5221"
+   ],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-tagbilaran-city-do-licensing-extension-alturas-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Talibon District Office",
+   "type": "lto-district",
+   "address": "Cajes Del Rosario Bldg. CPG. Avenue, Poblacion, Talibon, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-talibon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO- Tagbilaran City (Island City Mall)",
+   "type": "lto-licensing",
+   "address": "Island City Mall, Tagbilaran City, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-dlro-tagbilaran-city-island-city-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tubigon Extension Office",
+   "type": "lto-extension",
+   "address": "Barangay Cahayag, Tubigon, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "lto-tubigon-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Balamban Extension Office",
+   "type": "lto-extension",
+   "address": "Casa Mathea Brgy. Sta. Cruz-Sto. Niño, Balamban, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "lto-balamban-extension-office"
   }
  ]
 }

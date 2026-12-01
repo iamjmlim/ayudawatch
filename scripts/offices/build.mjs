@@ -276,7 +276,8 @@ for (const text of Object.values(JSON.parse(read('psa-crs.json')))) {
 // ---------- LTO ----------
 // lto.json: the regional directory tables on https://lto.gov.ph/directory/, saved from the page in a browser.
 // Only public-facing offices are kept (district, extension and licensing offices, license renewal offices).
-// Emails are left out: the page hides them behind Cloudflare's email protection. Rows whose table has no
+// Emails are left out: the page hides them behind Cloudflare's email protection. Central Visayas rows were
+// re-read separately (its header says "Office Addres"). Rows whose table has no
 // address column (the address cell holds an email) are skipped. Chiefs' names are not used.
 for (const r of JSON.parse(read('lto.json'))) {
   if (!/(district office|extension office|licensing center|licensing extension|renewal office|dlro)/i.test(r.n)) continue;
