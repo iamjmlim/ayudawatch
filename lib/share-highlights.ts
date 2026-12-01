@@ -119,6 +119,18 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱1,000', label: 'monthly subsidy for solo parents earning minimum wage or below' }, facts: ['Free Solo Parent ID, valid 1 year', '10% off baby needs until age 6', '7 days paid parental leave'] },
     fil: { big: { value: '₱1,000', label: 'buwanang subsidy sa solo parent na minimum wage pababa' }, facts: ['Libreng Solo Parent ID, valid 1 taon', '10% discount sa gamit ng bata hanggang 6 taon', '7 araw na parental leave na may bayad'] },
   },
+  'sss-number-registration': {
+    en: { big: { value: 'SS no.', label: 'get it online in minutes' }, facts: ['Apply online, link valid 5 days', 'Activate My.SSS within 30 days', 'Make it permanent with a PSA birth certificate or ID'] },
+    fil: { big: { value: 'SS no.', label: 'makukuha online sa ilang minuto' }, facts: ['Mag-apply online, 5 araw valid ang link', 'I-activate ang My.SSS sa loob ng 30 araw', 'Gawing permanent gamit ang PSA birth certificate o ID'] },
+  },
+  'philhealth-registration': {
+    en: { big: { value: 'PIN', label: 'your PhilHealth ID number' }, facts: ['Employees: submit the PMRF to HR', 'Self-employed: submit it at a PhilHealth office', 'Then use the Member Portal'] },
+    fil: { big: { value: 'PIN', label: 'ang PhilHealth ID number mo' }, facts: ['Empleyado: isumite ang PMRF sa HR', 'Self-employed: isumite sa opisina ng PhilHealth', 'Saka gamitin ang Member Portal'] },
+  },
+  'pagibig-registration': {
+    en: { big: { value: '₱200', label: 'monthly Pag-IBIG contribution, matched by employers' }, facts: ['Register online for your MID number', 'Self-employed: ₱400 a month', '6.62% dividend for 2025'] },
+    fil: { big: { value: '₱200', label: 'buwanang hulog sa Pag-IBIG, tatapatan ng employer' }, facts: ['Mag-register online para sa MID number', 'Self-employed: ₱400 kada buwan', '6.62% dibidendo para sa 2025'] },
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },

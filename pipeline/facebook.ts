@@ -259,6 +259,9 @@ const SPECIAL_POSTS: { key: string; date: string; hour: number; item: () => Ever
   { key: 'special:2026-12-17:lto-offices', date: '2026-12-17', hour: 12, item: () => officesItem('lto') },
   { key: 'special:2026-12-18:tupad', date: '2026-12-18', hour: 12, item: () => guideBySlug('dole-tupad') },
   { key: 'special:2026-12-19:psa-offices', date: '2026-12-19', hour: 12, item: () => officesItem('psa') },
+  { key: 'special:2026-12-20:senior', date: '2026-12-20', hour: 12, item: () => guideBySlug('senior-citizen-benefits') },
+  { key: 'special:2026-12-21:pwd', date: '2026-12-21', hour: 12, item: () => guideBySlug('pwd-id-benefits') },
+  { key: 'special:2026-12-22:solo-parent', date: '2026-12-22', hour: 12, item: () => guideBySlug('solo-parent') },
 ];
 
 type SpecialState = { posted?: string[]; last_posted_at?: string; last_post_id?: string };
