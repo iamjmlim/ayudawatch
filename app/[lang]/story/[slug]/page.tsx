@@ -52,7 +52,7 @@ async function MoreStories({ lang, slug, category }: { lang: 'en' | 'fil'; slug:
   return (
     <section aria-labelledby="more-heading" className="mt-14 border-t-2 border-foreground/80 pt-5">
       <h2 id="more-heading" className="font-serif text-xl font-semibold">
-        <Link href={`/${lang}/${category}`} className="underline decoration-border underline-offset-4 hover:decoration-foreground">
+        <Link href={`/${lang}/${category}`} className="py-1 underline decoration-border underline-offset-4 hover:decoration-foreground">
           {t.moreIn(t.categories[cat])}
         </Link>
       </h2>
@@ -112,7 +112,7 @@ async function StoryBody({ params }: { params: Params }) {
         </p>
         <p className="flex items-center gap-1.5">
           <Sparkles className="size-3.5 shrink-0" aria-hidden />
-          <a href="#ai-notice" className="underline decoration-border underline-offset-4 hover:decoration-current">
+          <a href="#ai-notice" className="py-1 underline decoration-border underline-offset-4 hover:decoration-current">
             {t.aiShort}
           </a>
         </p>

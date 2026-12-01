@@ -60,7 +60,7 @@ async function Body({ params }: { params: Params }) {
         )}
       />
       <nav aria-label="Breadcrumb" className="text-sm text-muted-foreground">
-        <Link href={`/${lang}/offices`} className="underline decoration-border underline-offset-4 hover:text-foreground">
+        <Link href={`/${lang}/offices`} className="py-1 underline decoration-border underline-offset-4 hover:text-foreground">
           {c.finder}
         </Link>
       </nav>

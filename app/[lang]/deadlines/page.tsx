@@ -164,7 +164,7 @@ async function Body({ params }: { params: Params }) {
         <ul className="mt-2 space-y-1">
           {SOURCES.map((s) => (
             <li key={s.url}>
-              <a href={s.url} target="_blank" rel="noopener" className="inline-flex items-center gap-1 font-medium text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">
+              <a href={s.url} target="_blank" rel="noopener" className="-my-1 inline-flex items-center gap-1 py-1 font-medium text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary">
                 {s.name}
                 <ExternalLink className="size-3.5" aria-hidden />
               </a>

@@ -4,15 +4,14 @@ import { hreflang } from '@/lib/seo';
 import { notFound } from 'next/navigation';
 import { Analytics } from '@vercel/analytics/next';
 import { Info } from 'lucide-react';
-import { Geist, Geist_Mono, Newsreader } from 'next/font/google';
+import { Geist, Newsreader } from 'next/font/google';
 import { SiteHeader } from '@/components/site/site-header';
 import { SiteFooter } from '@/components/site/site-footer';
 import { getDictionary, isLocale, LOCALES } from '@/lib/i18n';
 import '../globals.css';
 
 const sans = Geist({ variable: '--font-ui', subsets: ['latin'] });
-const mono = Geist_Mono({ variable: '--font-geist-mono', subsets: ['latin'] });
-const serif = Newsreader({ variable: '--font-serif', subsets: ['latin'], weight: ['500', '600', '700'] });
+const serif = Newsreader({ variable: '--font-serif', subsets: ['latin'], weight: ['600'] });
 
 export async function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
@@ -61,7 +60,7 @@ export default async function SiteLayout({
   return (
     <html
       lang={lang === 'fil' ? 'fil' : 'en'}
-      className={`${sans.variable} ${mono.variable} ${serif.variable} antialiased`}
+      className={`${sans.variable} ${serif.variable} antialiased`}
       suppressHydrationWarning // data-theme is set by THEME_SCRIPT before React loads
     >
       <head>
