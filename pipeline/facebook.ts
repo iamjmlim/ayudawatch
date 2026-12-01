@@ -262,6 +262,9 @@ const SPECIAL_POSTS: { key: string; date: string; hour: number; item: () => Ever
   { key: 'special:2026-12-20:senior', date: '2026-12-20', hour: 12, item: () => guideBySlug('senior-citizen-benefits') },
   { key: 'special:2026-12-21:pwd', date: '2026-12-21', hour: 12, item: () => guideBySlug('pwd-id-benefits') },
   { key: 'special:2026-12-22:solo-parent', date: '2026-12-22', hour: 12, item: () => guideBySlug('solo-parent') },
+  { key: 'special:2026-12-26:sss-number', date: '2026-12-26', hour: 12, item: () => guideBySlug('sss-number-registration') },
+  { key: 'special:2026-12-27:philhealth-reg', date: '2026-12-27', hour: 12, item: () => guideBySlug('philhealth-registration') },
+  { key: 'special:2026-12-28:pagibig-reg', date: '2026-12-28', hour: 12, item: () => guideBySlug('pagibig-registration') },
 ];
 
 type SpecialState = { posted?: string[]; last_posted_at?: string; last_post_id?: string };
