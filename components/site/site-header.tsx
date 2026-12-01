@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { Search } from 'lucide-react';
 import { CATEGORY_SLUGS, getDictionary, type Locale } from '@/lib/i18n';
 import { getActiveCategories } from '@/lib/news';
 import { LangSwitch } from './lang-switch';
@@ -13,6 +14,7 @@ const MENU_COPY = {
   en: {
     menu: 'Menu',
     close: 'Close',
+    search: 'Search',
     news: 'News',
     tools: 'Guides and tools',
     offices: 'Government offices',
@@ -27,6 +29,7 @@ const MENU_COPY = {
   fil: {
     menu: 'Menu',
     close: 'Isara',
+    search: 'Maghanap',
     news: 'Balita',
     tools: 'Mga gabay at tool',
     offices: 'Mga opisina ng gobyerno',
@@ -104,7 +107,15 @@ export async function SiteHeader({ locale }: { locale: Locale }) {
           </span>
           <span className="mt-1 text-[0.8125rem] text-muted-foreground sm:mt-0 sm:text-sm">{t.tagline}</span>
         </Link>
-        <div className="flex shrink-0 items-center gap-2">
+        <div className="flex shrink-0 items-center gap-1.5 sm:gap-2">
+          <Link
+            href={p('/search')}
+            aria-label={m.search}
+            title={m.search}
+            className="inline-flex size-11 shrink-0 items-center justify-center rounded-full border border-border text-foreground transition-colors hover:bg-accent focus-visible:ring-3 focus-visible:ring-ring/50 focus-visible:outline-none"
+          >
+            <Search className="size-5" aria-hidden />
+          </Link>
           <ThemeToggle label={t.themeToggle} />
           <LangSwitch label={t.switchLanguage} ariaLabel={t.switchLanguageLabel} />
         </div>
