@@ -1,10 +1,14 @@
 import Link from 'next/link';
-import { CalendarClock, Calculator, ListChecks, MapPin, Signpost } from 'lucide-react';
+import { Banknote, CalendarClock, Calculator, House, ListChecks, MapPin, Signpost, Wallet } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 
 // A row of shortcuts to the site's tools, shown above the news on the home page.
+// The three most-searched tools come right after the office finder.
 const LINKS = [
   { path: '/offices', Icon: MapPin, en: 'Find an office', fil: 'Hanapin ang opisina' },
+  { path: '/calculators/pagibig-housing-loan', Icon: House, en: 'Pag-IBIG housing loan', fil: 'Pag-IBIG housing loan' },
+  { path: '/calculators/sss-salary-loan', Icon: Banknote, en: 'SSS salary loan', fil: 'SSS salary loan' },
+  { path: '/guides/minimum-wage', Icon: Wallet, en: 'Minimum wage', fil: 'Minimum wage' },
   { path: '/deadlines', Icon: CalendarClock, en: 'Deadlines', fil: 'Mga deadline' },
   { path: '/life-events', Icon: Signpost, en: 'Life events', fil: 'Mga yugto ng buhay' },
   { path: '/calculators', Icon: Calculator, en: 'Calculators', fil: 'Mga calculator' },
