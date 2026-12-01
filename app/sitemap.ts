@@ -26,6 +26,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     ...TABLES.map((t) => ({ path: `/tables/${t.slug}`, lastModified: t.checkedOn })),
     { path: '/holidays/2026', lastModified: '2026-11-25' },
     { path: '/holidays/2027', lastModified: '2026-11-25' },
+    { path: '/deadlines', lastModified: '2026-12-01' },
     { path: '/life-events', lastModified: '2026-11-30' },
     ...LIFE_EVENTS.map((e) => ({ path: `/life-events/${e.slug}`, lastModified: '2026-11-30' })),
     { path: '/offices', lastModified: OFFICES_CHECKED_ON },

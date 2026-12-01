@@ -4,6 +4,7 @@
 //   dfa.json                   https://consular.dfa.gov.ph/directory-co/ (read in a browser; the site blocks scripts)
 //   bir-rdo.json               https://www.bir.gov.ph/contactus, Regional/District Offices (saved from the page in a browser)
 //   nbi.kml                    NBI Clearance Map on https://nbi.gov.ph/clearance-office-locator/
+//   psa-crs.json               PSA CRS outlet pages, psa.gov.ph/directory/census-serbilis-center-* (saved in a browser)
 //
 //   node scripts/offices/build.mjs
 //
@@ -245,13 +246,39 @@ for (const pm of kml.matchAll(/<Placemark>([\s\S]*?)<\/Placemark>/g)) {
   });
 }
 
+// ---------- PSA ----------
+// psa-crs.json: the PSA Civil Registry System (CRS) outlet pages on psa.gov.ph/directory/census-serbilis-center-*
+// (Metro Manila, Luzon, Visayas, Mindanao), saved from the pages in a browser. Each entry is: outlet name,
+// head of office (left out), phone lines, address.
+for (const text of Object.values(JSON.parse(read('psa-crs.json')))) {
+  for (const entry of text.split(/\n?\t/).slice(1)) {
+    const lines = [];
+    for (const l of entry.split('\n').map((x) => x.trim())) {
+      if (/^PSA (CENTRAL|FIELD) OFFICES/.test(l)) break;
+      if (l) lines.push(l);
+    }
+    if (lines.length < 3) continue;
+    const phoneLines = lines.filter((l) => /^(Telephone|Mobile|Tel|Fax)/i.test(l));
+    const address = lines.slice(2).filter((l) => !phoneLines.includes(l)).at(-1) ?? '';
+    const phones = phoneLines.flatMap((l) => l.replace(/(Telephone|Mobile Number|Fax)\s*:/gi, '|').split('|')).map(clean).filter(Boolean);
+    offices.push({
+      agency: 'psa',
+      name: /^PSA\b/i.test(lines[0]) ? titleCase(lines[0]) : `PSA ${titleCase(lines[0])}`,
+      type: 'crs-outlet',
+      address: clean(address),
+      phones,
+      emails: [],
+    });
+  }
+}
+
 // ---------- places, ids, checks ----------
 const ids = new Set();
 const unplaced = [];
 for (const o of offices) {
   o.place = placeOf(o.address) ?? placeOf(o.name);
   if (!o.place) unplaced.push(`${o.agency}: ${o.name} | ${o.address}`);
-  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI) /, '')}`);
+  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA) /, '')}`);
   while (ids.has(id)) id += '-2';
   ids.add(id);
   o.id = id;

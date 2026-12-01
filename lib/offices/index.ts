@@ -7,7 +7,7 @@ export { dialable } from './format.ts';
 
 export const OFFICES_CHECKED_ON = '2026-11-30';
 
-export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'nbi';
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'nbi';
 export type Office = {
   id: string;
   agency: AgencySlug;
@@ -118,6 +118,24 @@ export const AGENCIES: Agency[] = [
     },
   },
   {
+    slug: 'psa',
+    name: 'PSA',
+    checkedOn: '2026-12-01',
+    source: { name: 'PSA: Civil Registry System (CRS) outlets directory', url: 'https://psa.gov.ph/directory/census-serbilis-center-metro-manila' },
+    guides: ['psa-birth-certificate'],
+    calculators: [],
+    en: {
+      short: 'PSA CRS outlets',
+      plural: 'PSA Civil Registry System (CRS) outlets',
+      services: 'PSA Civil Registry System outlets, for walk-in requests of PSA civil registry documents such as birth certificates. You can also order online through PSA Serbilis and have it delivered.',
+    },
+    fil: {
+      short: 'Mga PSA CRS outlet',
+      plural: 'mga PSA Civil Registry System (CRS) outlet',
+      services: 'Mga Civil Registry System outlet ng PSA, para sa walk-in na pag-request ng mga civil registry document ng PSA gaya ng birth certificate. Puwede ring mag-order online sa PSA Serbilis at ipadeliver.',
+    },
+  },
+  {
     slug: 'nbi',
     name: 'NBI',
     checkedOn: '2026-12-01',
@@ -171,6 +189,7 @@ export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
   'branch-office': { en: 'Branch office', fil: 'Branch office' },
   'consular-office': { en: 'Consular office (passport)', fil: 'Consular office (passport)' },
   rdo: { en: 'Revenue District Office', fil: 'Revenue District Office' },
+  'crs-outlet': { en: 'CRS outlet', fil: 'CRS outlet' },
   'nbi-clearance-center': { en: 'Clearance center', fil: 'Clearance center' },
   'nbi-district-office': { en: 'District office', fil: 'District office' },
   office: { en: 'Office', fil: 'Opisina' },

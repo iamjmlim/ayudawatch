@@ -26,6 +26,11 @@ export function SiteFooter({ locale }: { locale: Locale }) {
             </Link>
           </li>
           <li>
+            <Link href={`/${locale}/deadlines`} className="inline-flex min-h-11 items-center hover:underline">
+              {locale === 'fil' ? 'Mga deadline' : 'Deadlines'}
+            </Link>
+          </li>
+          <li>
             <Link href={`/${locale}/life-events`} className="inline-flex min-h-11 items-center hover:underline">
               {LIFE_COPY[locale].nav}
             </Link>

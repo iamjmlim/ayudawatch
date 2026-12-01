@@ -180,19 +180,19 @@ function lifeEventItem(slug: string): Evergreen | undefined {
 }
 
 /** The office finder for one agency (or all agencies). */
-function officesItem(agency?: 'sss' | 'philhealth' | 'dfa' | 'bir' | 'nbi'): Evergreen {
+function officesItem(agency?: 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'nbi'): Evergreen {
   const link = `${SITE_URL}/${LANG}/offices${agency ? `/${agency}` : ''}`;
-  const name = agency ? { sss: 'SSS', philhealth: 'PhilHealth', dfa: 'DFA', bir: 'BIR', nbi: 'NBI' }[agency] : '';
+  const name = agency ? { sss: 'SSS', philhealth: 'PhilHealth', dfa: 'DFA', bir: 'BIR', psa: 'PSA', nbi: 'NBI' }[agency] : '';
   const lines =
     LANG === 'fil'
       ? [
-          agency ? `HANAPIN ANG PINAKAMALAPIT NA ${name} OFFICE` : 'HANAPIN ANG PINAKAMALAPIT NA OPISINA NG SSS, PHILHEALTH, DFA, BIR AT NBI',
+          agency ? `HANAPIN ANG PINAKAMALAPIT NA ${name} OFFICE` : 'HANAPIN ANG PINAKAMALAPIT NA OPISINA NG SSS, PHILHEALTH, DFA, BIR, PSA AT NBI',
           'Address, numero ng telepono, email at direksiyon ng bawat opisina, mula sa opisyal na listahan ng ahensya. Hanapin ayon sa lungsod o probinsya mo.',
           `Hanapin dito: ${link}`,
           'Hindi ito website ng gobyerno. Tumawag o mag-email muna bago pumunta.',
         ]
       : [
-          agency ? `FIND THE NEAREST ${name} OFFICE` : 'FIND THE NEAREST SSS, PHILHEALTH, DFA, BIR AND NBI OFFICES',
+          agency ? `FIND THE NEAREST ${name} OFFICE` : 'FIND THE NEAREST SSS, PHILHEALTH, DFA, BIR, PSA AND NBI OFFICES',
           'Addresses, phone numbers, emails and directions for every office, from each agency’s official list. Search by your city or province.',
           `Find yours: ${link}`,
           'Not a government website. Call or email the office before you go.',

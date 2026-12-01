@@ -11438,6 +11438,823 @@
    "emails": [],
    "place": "batanes",
    "id": "nbi-batanes-satellite-office"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Complex - Central Outlet",
+   "type": "crs-outlet",
+   "address": "CRS Bldg., PSA complex, East Avenue, Quezon City",
+   "phones": [
+    "(02) 8461-0500 loc. 212 & 211"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "psa-complex-central-outlet"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Caloocan City",
+   "type": "crs-outlet",
+   "address": "Kai Mall Caloocan,Camarin Road, Barangay 174, Caloocan 1400",
+   "phones": [],
+   "emails": [],
+   "place": "caloocan",
+   "id": "psa-caloocan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Makati City",
+   "type": "crs-outlet",
+   "address": "5F Ayala Malls Circuit, Hippodromo St., Brgy. Carmona, Makati City",
+   "phones": [
+    "(02) 7007-2831"
+   ],
+   "emails": [],
+   "place": "makati",
+   "id": "psa-makati-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Pasig City",
+   "type": "crs-outlet",
+   "address": "Pasig City Hall, Caruncho Ave., Brgy. San Nicolas, Pasig City",
+   "phones": [
+    "(02) 7002-7321"
+   ],
+   "emails": [],
+   "place": "pasig",
+   "id": "psa-pasig-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Muntinlupa City",
+   "type": "crs-outlet",
+   "address": "4/F Ayala South Park (beside Timezone), National Road, Alabang, Muntinlupa City",
+   "phones": [
+    "(02) 8851-6302, (02) 8851-6299"
+   ],
+   "emails": [],
+   "place": "muntinlupa",
+   "id": "psa-muntinlupa-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Parañaque City",
+   "type": "crs-outlet",
+   "address": "Ayala Mall, Manila Bay Diosdado Macapagal Blvd. cor Aseana Ave. Parañaque City, 1701 Metro Manila",
+   "phones": [
+    "0956-045-0353"
+   ],
+   "emails": [],
+   "place": "paranaque",
+   "id": "psa-paranaque-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Valenzuela City",
+   "type": "crs-outlet",
+   "address": "3/F Comelec building, 6 CJ Santos St., Barangay Malinta, Valenzuela City 1400",
+   "phones": [
+    "(02) 8372-0133"
+   ],
+   "emails": [],
+   "place": "valenzuela",
+   "id": "psa-valenzuela-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Baguio City",
+   "type": "crs-outlet",
+   "address": "1st flr. CTLL Bldg., 141 Abanao Extension, Baguio City",
+   "phones": [
+    "(074) 244-0845"
+   ],
+   "emails": [],
+   "place": "benguet",
+   "id": "psa-baguio-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Bangued",
+   "type": "crs-outlet",
+   "address": "PSA DZPA Bldg. Rizal St., Corner Zone 6, Bangued, Abra",
+   "phones": [
+    "(074) 614 0640"
+   ],
+   "emails": [],
+   "place": "abra",
+   "id": "psa-bangued"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tabuk City",
+   "type": "crs-outlet",
+   "address": "GLIMZ Building, Purok 4, Balinag St., Bulanao Centro, Tabuk City, Kalinga",
+   "phones": [
+    "(074) 273 8531"
+   ],
+   "emails": [],
+   "place": "kalinga",
+   "id": "psa-tabuk-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA San Fernando, La Union",
+   "type": "crs-outlet",
+   "address": "PSA RSSO1 Parammata Bldg C, Sitio 5, Brgy Biday, San Fernando City, La Union",
+   "phones": [
+    "(072) 610-6307"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "psa-san-fernando-la-union"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Vigan",
+   "type": "crs-outlet",
+   "address": "2/F UNP Town Center, Tamag, Vigan City",
+   "phones": [
+    "(077) 604-0770 / 0945-744-9361"
+   ],
+   "emails": [],
+   "place": "ilocos-sur",
+   "id": "psa-vigan"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Calasiao",
+   "type": "crs-outlet",
+   "address": "2/F MB Bldg., Nalsian Road, cor. De Venecia St. Calasiao, Pangasinan",
+   "phones": [
+    "(075) 632-5833 / (075) 517-4438 / (075) 633-8075 / (075) 649-5273"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "psa-calasiao"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Rosales",
+   "type": "crs-outlet",
+   "address": "Government Center, Brgy. Carmay East, Rosales, Pangasinan",
+   "phones": [
+    "(075) 632-1896"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "psa-rosales"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA San Nicolas",
+   "type": "crs-outlet",
+   "address": "I.T Park Annex, Valdez Center, Brgy. 1 San Francisco, San Nicolas, Ilocos Norte.",
+   "phones": [
+    "(077) 784-6882"
+   ],
+   "emails": [],
+   "place": "ilocos-norte",
+   "id": "psa-san-nicolas"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tuguegarao City",
+   "type": "crs-outlet",
+   "address": "Dalan na Pappabalo, Regional Center, Carig Sur, Tuguegarao City, Cagayan",
+   "phones": [
+    "(078) 304-8366 / 304-0256"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "psa-tuguegarao-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Bayombong",
+   "type": "crs-outlet",
+   "address": "BRGajes Building, National Road, District IV, Bayombong, Nueva Vizcaya",
+   "phones": [
+    "(078) 392 1397/ 0917-1052-887 / 09778430186"
+   ],
+   "emails": [],
+   "place": "nueva-vizcaya",
+   "id": "psa-bayombong"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Ilagan City",
+   "type": "crs-outlet",
+   "address": "Pilapil St. San Vicente, City of Ilagan, Isabela",
+   "phones": [
+    "(078) 307-0322"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "psa-ilagan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Diffun",
+   "type": "crs-outlet",
+   "address": "MGT Building, National Highway, Purok 3 Cajel, Diffun, Quirino Province",
+   "phones": [
+    "(078) 692-5562 (078) 264-0113"
+   ],
+   "emails": [],
+   "place": "quirino",
+   "id": "psa-diffun"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA San Fernando City, Pampanga",
+   "type": "crs-outlet",
+   "address": "PSA RSSO 3 Bldg., Diosdado Macapagal Government Center, Brgy Maimpis, City of San Fernando, Pampanga",
+   "phones": [
+    "(045) 282-0658 / (045) 455-2552 / 0969-019-4394"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "psa-san-fernando-city-pampanga"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Cabanatuan City",
+   "type": "crs-outlet",
+   "address": "G/F NE Pacific Mall, H. Concepcion, Maharlika Highway, Cabanatuan City",
+   "phones": [
+    "(044) 940-1382"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "psa-cabanatuan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Olongapo City",
+   "type": "crs-outlet",
+   "address": "#47 Gordon Avenue, Brgy. Asinan, Olongapo City, Zambales",
+   "phones": [
+    "(047) 305-6144 / 09237396622"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "psa-olongapo-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Lipa City",
+   "type": "crs-outlet",
+   "address": "Ground Floor Bldg. C Fiesta World Mall, Marauoy, Lipa City, Batangas",
+   "phones": [
+    "(043) 312-4815 / (043) 756-0412 local 107",
+    "0997-268-2221"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "psa-lipa-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA San Pablo City",
+   "type": "crs-outlet",
+   "address": "Chen Building, Maharlika Highway cor Narra St., Brgy 1-B, San Pablo City, Laguna",
+   "phones": [
+    "(049) 258 0429"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "psa-san-pablo-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Trece Martires City",
+   "type": "crs-outlet",
+   "address": "Ground Floor, Boochico Holdings Inc. (BHI) Bldg, Governor's Drive, Brgy. San Agustin, Trece Martires City, Cavite",
+   "phones": [
+    "(046) 686-2705"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "psa-trece-martires-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Lucena City",
+   "type": "crs-outlet",
+   "address": "3/F Pacific Mall, Landco Business Park, M.L. Tagarao St., Lucena City, Quezon 4301",
+   "phones": [
+    "(042) 373-6832 / 0925-511-7373"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "psa-lucena-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Calapan City",
+   "type": "crs-outlet",
+   "address": "G/F Emerald Bldg., Along Jose Rizal St., Brgy. Camilmil, Calapan City, Oriental Mindoro 5200 (beside Institute of Computer Arts & Technology and near Puregold)",
+   "phones": [
+    "(043) 288-9744 / (043) 470-0598"
+   ],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "psa-calapan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Mamburao",
+   "type": "crs-outlet",
+   "address": "Caringal Building, Barangay Payompon, Mamburao, Occidental Mindoro",
+   "phones": [
+    "(043) 458-2319"
+   ],
+   "emails": [],
+   "place": "occidental-mindoro",
+   "id": "psa-mamburao"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Puerto Princesa City",
+   "type": "crs-outlet",
+   "address": "Gogarcia Bldg. Malvar St. Brgy. San Pedro, Puerto Princesa City, Palawan",
+   "phones": [
+    "(048) 553-2829"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "psa-puerto-princesa-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Legazpi City",
+   "type": "crs-outlet",
+   "address": "PSA V Office Building, Regional Government Site Center, Rawis, Legazpi City, 4500",
+   "phones": [
+    "(052) 201-9548",
+    "0919-336-2484"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "psa-legazpi-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Naga City",
+   "type": "crs-outlet",
+   "address": "ALDP Commercial Complex, Roxas Avenue, Diversion Road, Triangulo, Naga City",
+   "phones": [
+    "(054) 631-3087"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "psa-naga-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tarlac City",
+   "type": "crs-outlet",
+   "address": "FP Corpuz Bldg. Mc Arthur Highway, Sto Cristo Tarlac City",
+   "phones": [
+    "(045) 925-0694 / (045) 982-2936"
+   ],
+   "emails": [],
+   "place": "tarlac",
+   "id": "psa-tarlac-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Baler",
+   "type": "crs-outlet",
+   "address": "Psa Aurora Compound, JS Center, Brgy. Pingit, Baler, Aurora",
+   "phones": [
+    "(042) 724-1950 / (042) 724-1994"
+   ],
+   "emails": [],
+   "place": "aurora",
+   "id": "psa-baler"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Malolos City",
+   "type": "crs-outlet",
+   "address": "3rd floor Vista Mall Malolos, Longos, Malolos City, Bulacan",
+   "phones": [
+    "(044) 795-3087 / 0995-139-2743"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "psa-malolos-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Antipolo",
+   "type": "crs-outlet",
+   "address": "Antipolo Triangle Mall - G/F Unit Nos. 4-5, Sen. Lorenzo Sumulong Memorial Circle, Brgy. San Jose, Antipolo City",
+   "phones": [
+    "(02) 696-6366"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "psa-antipolo"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Odiongan",
+   "type": "crs-outlet",
+   "address": "1st floor KADBAYAN MPC Commercial Complex, General Luna St. Dapawan, Odiongan, Romblon",
+   "phones": [],
+   "emails": [],
+   "place": "romblon",
+   "id": "psa-odiongan"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Masbate",
+   "type": "crs-outlet",
+   "address": "2/F Ten 7 Bldg., Mabini St., Brgy. Kalipay, Masbate City",
+   "phones": [
+    "(056) 582-6789"
+   ],
+   "emails": [],
+   "place": "masbate",
+   "id": "psa-masbate"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Virac",
+   "type": "crs-outlet",
+   "address": "G/F B.L Jastrid Bldg. Cavinitan, Virac, Catanduanes",
+   "phones": [
+    "(052) 741-7135 / 0920-9681179"
+   ],
+   "emails": [],
+   "place": "catanduanes",
+   "id": "psa-virac"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Iloilo City",
+   "type": "crs-outlet",
+   "address": "J. Villanueva Bldg., Iznart St., Iloilo City 5000 (infront of Amigo Hotel)",
+   "phones": [
+    "(033) 335-0907 / (033) 500-3053",
+    "0919-364-4094"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "psa-iloilo-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Bacolod City",
+   "type": "crs-outlet",
+   "address": "G/F East Two Corp Center Bldg, Circumferential Rd. cor. Diola St, Brgy. Villamonte, Bacolod City, Negros Occidental",
+   "phones": [
+    "(034) 708-1323 / (034) 435-0574"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "psa-bacolod-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Kalibo",
+   "type": "crs-outlet",
+   "address": "G/F Redepermavic Bldg., Brgy. Estancia, Capitol Site, Kalibo, Aklan 5600",
+   "phones": [
+    "(036) 500-5309 / (036) 636-1386"
+   ],
+   "emails": [],
+   "place": "aklan",
+   "id": "psa-kalibo"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Dumaguete City",
+   "type": "crs-outlet",
+   "address": "Purple Building, Valencia Road, Bagacay, Dumaguete City, Negros Oriental 6200 (near SSS)",
+   "phones": [
+    "(035) 422-4372 / (035) 422-4374"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "psa-dumaguete-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Cebu City",
+   "type": "crs-outlet",
+   "address": "PSA RSSO 7 Gaisano Capital South Building, Colon Street Cebu City, Cebu",
+   "phones": [
+    "(032) 412-6794 / 256-0592"
+   ],
+   "emails": [],
+   "place": "cebu",
+   "id": "psa-cebu-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tacloban City",
+   "type": "crs-outlet",
+   "address": "2nd floor Gaisano Capital Real Lot 387 Real Street, Barangay 52 Tacloban City 6500 Leyte",
+   "phones": [
+    "(053) 888-2770"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "psa-tacloban-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Catbalogan City",
+   "type": "crs-outlet",
+   "address": "San Francisco Street corner Taft Avenue (in front of Samar National High School), Brgy. 7, Catbalogan City, Samar",
+   "phones": [],
+   "emails": [],
+   "place": "samar",
+   "id": "psa-catbalogan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Catarman",
+   "type": "crs-outlet",
+   "address": "GF RSL II Building, corner Bonifacio St. Catarman, Northern Samar",
+   "phones": [
+    "(055) 500-4469"
+   ],
+   "emails": [],
+   "place": "northern-samar",
+   "id": "psa-catarman"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Antique",
+   "type": "crs-outlet",
+   "address": "AML Bldg. 3, Batanyan Rd., San Jose, Antique",
+   "phones": [
+    "(036) 540-2648 / (036) 641-1330"
+   ],
+   "emails": [],
+   "place": "antique",
+   "id": "psa-antique"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Roxas City",
+   "type": "crs-outlet",
+   "address": "G/F Sitio Uno Residence Condominium, Sacred heart of Jesus Avenua, Pueblo de Panay, Lawa-an, Roxas City, Capiz",
+   "phones": [],
+   "emails": [],
+   "place": "capiz",
+   "id": "psa-roxas-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tagbilaran",
+   "type": "crs-outlet",
+   "address": "2/F Uptown IT Hub, JLU Centre Bloc, Rajah Sikatuna Avenue, Tagbilaran City, Bohol",
+   "phones": [
+    "(038) 427-4361 / (038) 417-2072"
+   ],
+   "emails": [],
+   "place": "bohol",
+   "id": "psa-tagbilaran"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Maasin City",
+   "type": "crs-outlet",
+   "address": "Ground Floor, Saint Joseph College Building, E. Cabrera Street, Barangay Tunga-Tunga, Maasin City, Southern Leyte",
+   "phones": [
+    "(053) 570-6334 / (053) 802-6260"
+   ],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "psa-maasin-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Borongan",
+   "type": "crs-outlet",
+   "address": "MVS Building, 135 G. Abogado St., Purok D1 (Poblacion), Borongan City, Eastern Samar",
+   "phones": [
+    "(055) 560-2259 / (055) 855-6513"
+   ],
+   "emails": [],
+   "place": "eastern-samar",
+   "id": "psa-borongan"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Zamboanga City",
+   "type": "crs-outlet",
+   "address": "Dagdag Bldg., San Jose Road, Baliwasan, Zamboanga City 7000",
+   "phones": [
+    "(062) 957-4636 local 103"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "psa-zamboanga-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Dipolog City",
+   "type": "crs-outlet",
+   "address": "A4M Building Arellano Ext Miputak, Dipolog City Zamboanga Del Norte",
+   "phones": [
+    "(065) 212-4853"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-norte",
+   "id": "psa-dipolog-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Cagayan de Oro City",
+   "type": "crs-outlet",
+   "address": "Ground Floor, Limketkai Module-2 BPO and Cyberpark Bldg., Rosario Crescent, Limketkai Center, Barangay 31, Cagayan de Oro City, 9000",
+   "phones": [
+    "(088) 291-1672"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "psa-cagayan-de-oro-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Ozamiz City",
+   "type": "crs-outlet",
+   "address": "GF Gaisano Capital Southwing Mall, Rizal Ave. corner 15 De Noviembre St. Ozamiz City. Misamis Occidental 7200",
+   "phones": [
+    "(088) 564-0233"
+   ],
+   "emails": [],
+   "place": "misamis-occidental",
+   "id": "psa-ozamiz-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Iligan City",
+   "type": "crs-outlet",
+   "address": "G/F Barnuevo Bldg., Badelles St. Extension., Palao, Iligan City, Lanao del Norte",
+   "phones": [
+    "(063) 221-3275"
+   ],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "psa-iligan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Davao City",
+   "type": "crs-outlet",
+   "address": "G/F ANGO Building, Cabaguio Ave., Davao City 8000",
+   "phones": [
+    "(082) 224-1140 / (082) 221-3593"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "psa-davao-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA General Santos City",
+   "type": "crs-outlet",
+   "address": "EJ Yomon Bldg., Santiago Blvd., Lagao, General Santos City",
+   "phones": [
+    "(083) 552-2502"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "psa-general-santos-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Cotabato City",
+   "type": "crs-outlet",
+   "address": "G/F Mega Supreme Holdings Corp.Bldg. N.D. Avenue corner Doña Theresa St., Poblacion 4, Cotabato City, 9600",
+   "phones": [
+    "(064) 557-1541"
+   ],
+   "emails": [],
+   "place": "maguindanao",
+   "id": "psa-cotabato-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Butuan City",
+   "type": "crs-outlet",
+   "address": "Farmacia Freeman Bldg., J.C. Aquino Avenue, Butuan City, Agusan del Norte 8600 (fronting Almont Hotel's Inland Resort)",
+   "phones": [
+    "(085) 8187946 / (085) 225 5219"
+   ],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "psa-butuan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Surigao City",
+   "type": "crs-outlet",
+   "address": "G/F Yuipco Bldg., Navarro St., Surigao City, Surigao del Norte",
+   "phones": [],
+   "emails": [],
+   "place": "surigao-del-norte",
+   "id": "psa-surigao-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tandag City",
+   "type": "crs-outlet",
+   "address": "JTP Bldg. Capitol Road, Brgy. Telaje, Tandag City",
+   "phones": [
+    "(086) 311 - 2208"
+   ],
+   "emails": [],
+   "place": "surigao-del-sur",
+   "id": "psa-tandag-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Pagadian City",
+   "type": "crs-outlet",
+   "address": "3/F (C3) City Commercial Center Building, Rizal Ave. Santiago District, Pagadian City, Zamboanga del Sur",
+   "phones": [
+    "(062) 947-0370"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "psa-pagadian-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Malaybalay City",
+   "type": "crs-outlet",
+   "address": "PSA Bukidnon Prov'l Office G/F Ramos Bldg., Purok 2, Bgry. Casisang, Malaybalay City, Bukidnon",
+   "phones": [],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "psa-malaybalay-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Tagum",
+   "type": "crs-outlet",
+   "address": "Ango Realty Corp. Bldg., 1085 Osmeña St., City of Tagum, Davao del Norte",
+   "phones": [
+    "(084) 655-9605"
+   ],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "psa-tagum"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Digos City",
+   "type": "crs-outlet",
+   "address": "2nd floor, Digos City Business Center, Rizal Avenue, Barangay Zone Ill, Digos City, Davao del Sur",
+   "phones": [
+    "(082) 272-4567 / (082) 308-2048"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "psa-digos-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Kidapawan City",
+   "type": "crs-outlet",
+   "address": "Dizon J&A Bldg. Datu Icdang St.Corner Quirino Drive, Poblacion, Kidapawan City, Cotabato",
+   "phones": [
+    "(064) 572-6429 / (064) 572-7835"
+   ],
+   "emails": [],
+   "place": "cotabato",
+   "id": "psa-kidapawan-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Koronadal City",
+   "type": "crs-outlet",
+   "address": "Koronadal City CRS Outlet Philippine Statistics Authority XII JYSL Annex Building, Balmores St., Brgy. Zone II, Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 5207-842"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "psa-koronadal-city"
+  },
+  {
+   "agency": "psa",
+   "name": "PSA Bongao",
+   "type": "crs-outlet",
+   "address": "Motorpool, Simandagit, Bongao, Tawi-tawi",
+   "phones": [],
+   "emails": [],
+   "place": "tawi-tawi",
+   "id": "psa-bongao"
   }
  ]
 }
