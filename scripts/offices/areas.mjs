@@ -9,7 +9,7 @@ export const NCR = [
   ['makati', 'Makati', ['MAKATI']],
   ['malabon', 'Malabon', ['MALABON']],
   ['mandaluyong', 'Mandaluyong', ['MANDALUYONG']],
-  ['marikina', 'Marikina', ['MARIKINA CITY', 'MARIKINA 18', 'METRO EAST, MARIKINA']],
+  ['marikina', 'Marikina', ['MARIKINA CITY', 'MARIKINA 18', 'METRO EAST, MARIKINA', 'MARIKINA, 1800']],
   ['muntinlupa', 'Muntinlupa', ['MUNTINLUPA', 'ALABANG']],
   ['navotas', 'Navotas', ['NAVOTAS']],
   ['paranaque', 'Parañaque', ['PARANAQUE', 'PARAÑAQUE']],
@@ -53,7 +53,7 @@ export const PROVINCES = [
 
 // Cities and towns whose addresses often leave out the province.
 export const CITY_TO_PROVINCE = {
-  TABUK: 'kalinga', CAMOTES: 'cebu', 'NEGROS OCC': 'negros-occidental', HIMAMAYLAN: 'negros-occidental', 'LA CARLOTA': 'negros-occidental', CADIZ: 'negros-occidental', ZAMBANGA: 'zamboanga-del-sur', SAMBOANGA: 'zamboanga-del-sur', 'ZAMBO. CITY': 'zamboanga-del-sur', 'ZAMBO. DEL NORTE': 'zamboanga-del-norte', 'ZAMBO. DEL SUR': 'zamboanga-del-sur', BANSALAN: 'davao-del-sur', 'NORTH COTABATO': 'cotabato', CABADBARAN: 'agusan-del-norte', SIARGAO: 'surigao-del-norte', 'SUBIC BAY FREEPORT': 'zambales', BAYAWAN: 'negros-oriental', 'CITY OF SAMAL': 'davao-del-norte',
+  TABUK: 'kalinga', CAMOTES: 'cebu', 'NEGROS OCC': 'negros-occidental', HIMAMAYLAN: 'negros-occidental', 'SAGAY CITY': 'negros-occidental', BONGAO: 'tawi-tawi', 'LA CARLOTA': 'negros-occidental', CADIZ: 'negros-occidental', ZAMBANGA: 'zamboanga-del-sur', SAMBOANGA: 'zamboanga-del-sur', 'ZAMBO. CITY': 'zamboanga-del-sur', 'ZAMBO. DEL NORTE': 'zamboanga-del-norte', 'ZAMBO. DEL SUR': 'zamboanga-del-sur', BANSALAN: 'davao-del-sur', 'NORTH COTABATO': 'cotabato', CABADBARAN: 'agusan-del-norte', SIARGAO: 'surigao-del-norte', 'SUBIC BAY FREEPORT': 'zambales', BAYAWAN: 'negros-oriental', 'CITY OF SAMAL': 'davao-del-norte',
   BAGUIO: 'benguet', 'LA TRINIDAD': 'benguet', BUTUAN: 'agusan-del-norte', 'CEBU CITY': 'cebu', MANDAUE: 'cebu', 'LAPU-LAPU': 'cebu',
   'LAPU LAPU': 'cebu', TALISAY: 'cebu', DANAO: 'cebu', TOLEDO: 'cebu', BOGO: 'cebu', 'DAVAO CITY': 'davao-del-sur', TORIL: 'davao-del-sur',
   DIGOS: 'davao-del-sur', 'CAGAYAN DE ORO': 'misamis-oriental', GINGOOG: 'misamis-oriental', 'ILOILO CITY': 'iloilo',

@@ -7,6 +7,7 @@
 //   psa-crs.json               PSA CRS outlet pages, psa.gov.ph/directory/census-serbilis-center-* (saved in a browser)
 //   lto.json                   LTO regional directory tables, https://lto.gov.ph/directory/ (saved in a browser)
 //   gsis.json                  https://www.gsis.gov.ph/contact-gsis/, "List of All GSIS Branches and Extension Offices" (as of June 16, 2025)
+//   pagibig.json               https://www.pagibigfund.gov.ph/branches.html (the branch locator's store list, saved in a browser)
 //   dswd.json                  https://www.dswd.gov.ph/directory-fo/ (DSWD Field Offices, read in a browser)
 //
 //   node scripts/offices/build.mjs
@@ -323,13 +324,37 @@ for (const r of JSON.parse(read('dswd.json'))) {
   });
 }
 
+// ---------- Pag-IBIG ----------
+// pagibig.json: every store in the Pag-IBIG branch locator. Overseas offices and an internal technical
+// support office are left out. The locator gives coordinates, used for the map link.
+const PAGIBIG_TYPE = (n) =>
+  /CHQ/.test(n) ? 'head-office'
+  : /Business Hub|JELP|Housing/i.test(n) ? 'pagibig-business-hub'
+  : /Service Desk/i.test(n) ? 'service-desk'
+  : /Member Services Office|\bMSO\b/i.test(n) ? 'member-services-office'
+  : /OSSCO/.test(n) ? 'pagibig-ossco'
+  : /Branch|Ayala Malls/i.test(n) ? 'branch'
+  : 'office';
+for (const r of JSON.parse(read('pagibig.json'))) {
+  if (r.r === 'OVERSEAS' || /Technical and Administrative Support/i.test(r.n)) continue;
+  offices.push({
+    agency: 'pagibig',
+    name: `Pag-IBIG ${r.n.replace(/^Pag-IBIG\s+/i, '')}`,
+    type: PAGIBIG_TYPE(r.n),
+    address: clean(r.a),
+    phones: r.p ? [clean(r.p)] : [],
+    emails: r.e ? [{ email: r.e }] : [],
+    ...(r.y && r.x ? { map: `https://www.google.com/maps/search/?api=1&query=${r.y},${r.x}` } : {}),
+  });
+}
+
 // ---------- places, ids, checks ----------
 const ids = new Set();
 const unplaced = [];
 for (const o of offices) {
   o.place = placeOf(o.address) ?? placeOf(o.name);
   if (!o.place) unplaced.push(`${o.agency}: ${o.name} | ${o.address}`);
-  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA|LTO|GSIS|DSWD) /, '')}`);
+  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA|LTO|GSIS|DSWD|Pag-IBIG) /, '')}`);
   while (ids.has(id)) id += '-2';
   ids.add(id);
   o.id = id;

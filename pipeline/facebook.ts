@@ -180,9 +180,9 @@ function lifeEventItem(slug: string): Evergreen | undefined {
 }
 
 /** The office finder for one agency (or all agencies). */
-function officesItem(agency?: 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi' | 'gsis' | 'dswd'): Evergreen {
+function officesItem(agency?: 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi' | 'gsis' | 'dswd' | 'pagibig'): Evergreen {
   const link = `${SITE_URL}/${LANG}/offices${agency ? `/${agency}` : ''}`;
-  const name = agency ? { sss: 'SSS', philhealth: 'PhilHealth', dfa: 'DFA', bir: 'BIR', psa: 'PSA', lto: 'LTO', nbi: 'NBI', gsis: 'GSIS', dswd: 'DSWD' }[agency] : '';
+  const name = agency ? { sss: 'SSS', philhealth: 'PhilHealth', dfa: 'DFA', bir: 'BIR', psa: 'PSA', lto: 'LTO', nbi: 'NBI', gsis: 'GSIS', dswd: 'DSWD', pagibig: 'Pag-IBIG' }[agency] : '';
   const lines =
     LANG === 'fil'
       ? [

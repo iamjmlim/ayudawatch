@@ -7,7 +7,7 @@ export { dialable } from './format.ts';
 
 export const OFFICES_CHECKED_ON = '2026-11-30';
 
-export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi' | 'gsis' | 'dswd';
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi' | 'gsis' | 'dswd' | 'pagibig';
 export type Office = {
   id: string;
   agency: AgencySlug;
@@ -215,6 +215,26 @@ export const AGENCIES: Agency[] = [
       note: 'Inulit ng directory ng DSWD ang numero ng ibang opisina sa Caraga, kaya hindi ito isinama.',
     },
   },
+  {
+    slug: 'pagibig',
+    name: 'Pag-IBIG',
+    checkedOn: '2026-12-02',
+    source: { name: 'Pag-IBIG Fund: Branch locator', url: 'https://www.pagibigfund.gov.ph/branches.html' },
+    guides: ['pagibig-registration', 'pagibig-housing-loan', 'pagibig-multi-purpose-loan', 'pagibig-mp2'],
+    calculators: ['pagibig-housing-loan', 'pagibig-mp2'],
+    en: {
+      short: 'Pag-IBIG branches',
+      plural: 'Pag-IBIG branches and service offices',
+      services: 'Membership, savings, MP2, housing and cash loans. The list includes full branches, member services offices, service desks and business hubs; smaller offices may not offer every service, so call ahead. Many transactions can also be done on Virtual Pag-IBIG.',
+      note: 'Many offices share the Pag-IBIG hotline, (02) 8-422-3000. Mall branches are open Tuesday to Saturday; housing business centers Monday to Friday.',
+    },
+    fil: {
+      short: 'Mga sangay ng Pag-IBIG',
+      plural: 'mga sangay at service office ng Pag-IBIG',
+      services: 'Membership, ipon, MP2, housing at cash loan. Kasama sa listahan ang mga buong sangay, member services office, service desk at business hub; baka hindi lahat ng serbisyo ay mayroon sa maliliit na opisina, kaya tumawag muna. Marami ring transaksyon ang puwedeng gawin sa Virtual Pag-IBIG.',
+      note: 'Marami sa mga opisina ang gumagamit ng hotline ng Pag-IBIG, (02) 8-422-3000. Bukas Martes hanggang Sabado ang mall branches; Lunes hanggang Biyernes ang housing business centers.',
+    },
+  },
 ];
 
 export const getAgency = (slug: string) => AGENCIES.find((a) => a.slug === slug);
@@ -255,6 +275,10 @@ export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
   'lto-licensing': { en: 'Licensing office', fil: 'Licensing office' },
   'gsis-office': { en: 'Branch or extension office', fil: 'Sangay o extension office' },
   'dswd-field-office': { en: 'Regional field office', fil: 'Regional field office' },
+  'member-services-office': { en: 'Member services office', fil: 'Member services office' },
+  'pagibig-business-hub': { en: 'Business hub (housing)', fil: 'Business hub (housing)' },
+  'pagibig-ossco': { en: 'OSSCO', fil: 'OSSCO' },
+  'head-office': { en: 'Head office', fil: 'Punong tanggapan' },
   'nbi-clearance-center': { en: 'Clearance center', fil: 'Clearance center' },
   'nbi-district-office': { en: 'District office', fil: 'District office' },
   office: { en: 'Office', fil: 'Opisina' },
