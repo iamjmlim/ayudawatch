@@ -224,6 +224,10 @@ const guideBySlug = (slug: string) => {
   const g = GUIDES.find((x) => x.slug === slug);
   return g && guideItem(g);
 };
+const calcBySlug = (slug: string) => {
+  const c = CALCULATORS.find((x) => x.slug === slug);
+  return c && calculatorItem(c);
+};
 
 // ---------- one-time seasonal posts ----------
 // Extra evergreen posts on set dates (Philippine time), on top of the weekly one.
@@ -265,6 +269,14 @@ const SPECIAL_POSTS: { key: string; date: string; hour: number; item: () => Ever
   { key: 'special:2026-12-26:sss-number', date: '2026-12-26', hour: 12, item: () => guideBySlug('sss-number-registration') },
   { key: 'special:2026-12-27:philhealth-reg', date: '2026-12-27', hour: 12, item: () => guideBySlug('philhealth-registration') },
   { key: 'special:2026-12-28:pagibig-reg', date: '2026-12-28', hour: 12, item: () => guideBySlug('pagibig-registration') },
+  // New tools, guides and office finders from the Dec 2 batch (noon, one a day; none on New Year's Day).
+  { key: 'special:2026-12-29:housing-loan-calc', date: '2026-12-29', hour: 12, item: () => calcBySlug('pagibig-housing-loan') },
+  { key: 'special:2026-12-30:minimum-wage', date: '2026-12-30', hour: 12, item: () => guideBySlug('minimum-wage') },
+  { key: 'special:2026-12-31:yakap', date: '2026-12-31', hour: 12, item: () => guideBySlug('philhealth-yakap') },
+  { key: 'special:2027-01-02:salary-loan-calc', date: '2027-01-02', hour: 12, item: () => calcBySlug('sss-salary-loan') },
+  { key: 'special:2027-01-03:pagibig-offices', date: '2027-01-03', hour: 12, item: () => officesItem('pagibig') },
+  { key: 'special:2027-01-04:gsis-offices', date: '2027-01-04', hour: 12, item: () => officesItem('gsis') },
+  { key: 'special:2027-01-05:dswd-offices', date: '2027-01-05', hour: 12, item: () => officesItem('dswd') },
 ];
 
 type SpecialState = { posted?: string[]; last_posted_at?: string; last_post_id?: string };
