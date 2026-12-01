@@ -15,6 +15,7 @@ import { owwaBenefitsGuide } from './owwa-benefits.ts';
 import { sssOfwGuide } from './sss-ofw.ts';
 import { seniorCitizenBenefitsGuide } from './senior-citizen-benefits.ts';
 import { pwdIdBenefitsGuide } from './pwd-id-benefits.ts';
+import { soloParentGuide } from './solo-parent.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -67,6 +68,7 @@ export const GUIDES: Guide[] = [
   sssOfwGuide,
   seniorCitizenBenefitsGuide,
   pwdIdBenefitsGuide,
+  soloParentGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

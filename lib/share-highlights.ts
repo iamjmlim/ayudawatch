@@ -115,6 +115,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '20%', label: 'PWD discount, no VAT' }, facts: ['Medicines, fares, restaurants, hospitals', 'Apply at your PDAO or social welfare office', 'Express lanes everywhere'] },
     fil: { big: { value: '20%', label: 'discount ng PWD, walang VAT' }, facts: ['Gamot, pamasahe, restawran, ospital', 'Mag-apply sa PDAO o social welfare office', 'Express lane kahit saan'] },
   },
+  'solo-parent': {
+    en: { big: { value: '₱1,000', label: 'monthly subsidy for solo parents earning minimum wage or below' }, facts: ['Free Solo Parent ID, valid 1 year', '10% off baby needs until age 6', '7 days paid parental leave'] },
+    fil: { big: { value: '₱1,000', label: 'buwanang subsidy sa solo parent na minimum wage pababa' }, facts: ['Libreng Solo Parent ID, valid 1 taon', '10% discount sa gamit ng bata hanggang 6 taon', '7 araw na parental leave na may bayad'] },
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },
