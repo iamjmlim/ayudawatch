@@ -15,15 +15,17 @@ import { SssUpcoming } from '@/components/deadlines/sss-upcoming';
 // - BIR individual returns: BIR Tax Reminder calendar (https://www.bir.gov.ph/Tax-Reminder), 2026 entries;
 //   the 2027 calendar was not posted yet.
 // - 13th month pay: the site's 13th month guide (DOLE Labor Advisory No. 21, s. 2026).
-// PhilHealth and Pag-IBIG are not listed: no current official page stating their deadlines was found.
+// - PhilHealth self-paying members: PhilHealth Circular PC2026-0011 (Coverage of Self-Paying Members under the UHC Act),
+//   section V.B.12-16 and V.C (read 2026-12-01).
+// Pag-IBIG is not listed: no current official page stating its deadline was found.
 
 const CHECKED = '2026-12-01';
 
 const COPY = {
   en: {
     nav: 'Deadlines',
-    title: 'Payment and filing deadlines: SSS, BIR and 13th month pay',
-    description: 'When to pay SSS contributions as a self-employed member or OFW, when individuals file BIR income tax returns, and the 13th month pay deadline, from the official sources.',
+    title: 'Payment and filing deadlines: SSS, PhilHealth, BIR and 13th month pay',
+    description: 'When to pay SSS contributions as a self-employed member or OFW, the PhilHealth deadline for self-paying members, when individuals file BIR income tax returns, and the 13th month pay deadline, from the official sources.',
     intro: 'Deadlines for individuals, from each agency’s own pages. Bookmark this page: it shows the next SSS due dates every time you open it.',
     sss: 'SSS contributions (self-employed)',
     sssText: 'Pay monthly or quarterly using a Payment Reference Number (PRN) from My.SSS. The deadline is the last day of the month after the month you are paying for. If that falls on a Saturday, Sunday or a national holiday, you can pay on the next working day.',
@@ -34,6 +36,14 @@ const COPY = {
       ['October to December', 'January 31 of the following year'],
     ],
     ofwNote: 'If the deadline falls on a weekend or a Philippine holiday, you can pay on the next working day.',
+    ph: 'PhilHealth premiums (self-paying members)',
+    phText: 'Self-paying members (such as self-earning individuals, professionals and overseas Filipinos other than sea-based workers) can pay for any number of months, but all premiums for the year must be paid by December 31 of that year.',
+    phRows: [
+      ['All premiums for the year', 'December 31 of the same year'],
+      ['Grace period, no interest', 'Until January 31 of the following year'],
+      ['After the grace period', 'Interest, compounded monthly, of up to 1.5%, counted from December 31'],
+    ],
+    phNote: 'Pay with your Statement of Premium Account (SPA) at a PhilHealth office (LHIO), an accredited collecting agent, or the PhilHealth Member Portal. From January 1, 2027, the SPA is strictly required. Unpaid premiums do not stop you from using PhilHealth benefits, but you must still pay them with interest.',
     bir: 'BIR income tax returns (individuals)',
     birRows: [
       ['Annual income tax return (BIR Forms 1700, 1701, 1701-MS, 1701A)', 'April 15, for the previous year'],
@@ -45,7 +55,7 @@ const COPY = {
     thirteenth: '13th month pay',
     thirteenthText: 'For 2026, employers must pay 13th month pay on or before December 24, 2026.',
     thirteenthLink: 'How 13th month pay is computed',
-    others: 'PhilHealth and Pag-IBIG deadlines are not listed yet: we have not found a current official page stating them.',
+    others: 'Pag-IBIG deadlines are not listed yet: we have not found a current official page stating them.',
     checked: 'Checked against the official pages on December 1, 2026',
     sources: 'Official sources',
     happen: 'Payment for',
@@ -53,8 +63,8 @@ const COPY = {
   },
   fil: {
     nav: 'Mga deadline',
-    title: 'Mga deadline sa pagbabayad at pag-file: SSS, BIR at 13th month pay',
-    description: 'Kailan magbabayad ng hulog sa SSS bilang self-employed o OFW, kailan magfa-file ng income tax return sa BIR, at ang deadline ng 13th month pay, mula sa mga opisyal na source.',
+    title: 'Mga deadline sa pagbabayad at pag-file: SSS, PhilHealth, BIR at 13th month pay',
+    description: 'Kailan magbabayad ng hulog sa SSS bilang self-employed o OFW, ang deadline ng PhilHealth para sa self-paying member, kailan magfa-file ng income tax return sa BIR, at ang deadline ng 13th month pay, mula sa mga opisyal na source.',
     intro: 'Mga deadline para sa indibidwal, mula sa sariling pahina ng bawat ahensya. I-bookmark ang pahinang ito: ipinapakita nito ang susunod na deadline sa SSS tuwing bubuksan mo.',
     sss: 'Hulog sa SSS (self-employed)',
     sssText: 'Magbayad buwan-buwan o kada quarter gamit ang Payment Reference Number (PRN) mula sa My.SSS. Ang deadline ay ang huling araw ng buwan pagkatapos ng buwang binabayaran mo. Kapag tumapat ito sa Sabado, Linggo o national holiday, puwedeng magbayad sa susunod na working day.',
@@ -65,6 +75,14 @@ const COPY = {
       ['Oktubre hanggang Disyembre', 'Enero 31 ng susunod na taon'],
     ],
     ofwNote: 'Kapag tumapat sa weekend o holiday sa Pilipinas ang deadline, puwedeng magbayad sa susunod na working day.',
+    ph: 'Premium sa PhilHealth (self-paying member)',
+    phText: 'Ang mga self-paying member (gaya ng self-earning, propesyonal at overseas Filipino maliban sa sea-based) ay puwedeng magbayad ng kahit ilang buwan, pero dapat bayad na ang lahat ng premium ng taon bago o sa Disyembre 31 ng taong iyon.',
+    phRows: [
+      ['Lahat ng premium ng taon', 'Disyembre 31 ng parehong taon'],
+      ['Grace period, walang interes', 'Hanggang Enero 31 ng susunod na taon'],
+      ['Pagkatapos ng grace period', 'Interes na compounded buwan-buwan, hanggang 1.5%, mula Disyembre 31'],
+    ],
+    phNote: 'Magbayad gamit ang Statement of Premium Account (SPA) sa opisina ng PhilHealth (LHIO), accredited collecting agent, o sa PhilHealth Member Portal. Mula Enero 1, 2027, mahigpit nang hinihingi ang SPA. Hindi ka mapipigilang gumamit ng benepisyo ng PhilHealth kahit may hindi nabayarang premium, pero kailangan mo pa rin itong bayaran kasama ang interes.',
     bir: 'Income tax return sa BIR (indibidwal)',
     birRows: [
       ['Annual income tax return (BIR Form 1700, 1701, 1701-MS, 1701A)', 'Abril 15, para sa nakaraang taon'],
@@ -76,7 +94,7 @@ const COPY = {
     thirteenth: '13th month pay',
     thirteenthText: 'Para sa 2026, dapat ibigay ng employer ang 13th month pay sa o bago ang Disyembre 24, 2026.',
     thirteenthLink: 'Paano kinukuwenta ang 13th month pay',
-    others: 'Hindi pa nakalista ang deadline ng PhilHealth at Pag-IBIG: wala pa kaming nakitang kasalukuyang opisyal na pahina na nagsasabi nito.',
+    others: 'Hindi pa nakalista ang deadline ng Pag-IBIG: wala pa kaming nakitang kasalukuyang opisyal na pahina na nagsasabi nito.',
     checked: 'Sinuri laban sa mga opisyal na pahina noong Disyembre 1, 2026',
     sources: 'Mga opisyal na source',
     happen: 'Bayad para sa',
@@ -87,6 +105,7 @@ const COPY = {
 const SOURCES = [
   { name: 'SSS: Self-employed members', url: 'https://www.sss.gov.ph/self-employed/' },
   { name: 'SSS: OFW members', url: 'https://www.sss.gov.ph/ofw-member/' },
+  { name: 'PhilHealth Circular: Coverage of Self-Paying Members under the UHC Act (2026)', url: 'https://www.philhealth.gov.ph/circulars/2026/PC2026-0011.pdf' },
   { name: 'BIR: Tax Reminder calendar', url: 'https://www.bir.gov.ph/Tax-Reminder' },
 ];
 
@@ -162,6 +181,11 @@ async function Body({ params }: { params: Params }) {
       <h2 className={h2}>{c.ofw}</h2>
       <Table head={[c.happen, c.due]} rows={c.ofwRows} />
       <p className="mt-2 text-sm text-muted-foreground">{c.ofwNote}</p>
+
+      <h2 className={h2}>{c.ph}</h2>
+      <p className="mt-2 leading-relaxed text-pretty">{c.phText}</p>
+      <Table head={[c.happen, c.due]} rows={c.phRows} />
+      <p className="mt-2 text-sm text-muted-foreground">{c.phNote}</p>
 
       <h2 className={h2}>{c.bir}</h2>
       <Table head={[lang === 'fil' ? 'Return' : 'Return', c.due]} rows={c.birRows} />
