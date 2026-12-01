@@ -200,6 +200,26 @@ function officesItem(agency?: 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lt
   return { key: `page:offices${agency ? `-${agency}` : ''}`, message: lines.join('\n\n'), link };
 }
 
+/** The deadlines page (SSS, PhilHealth, BIR, 13th month pay). */
+function deadlinesItem(): Evergreen {
+  const link = `${SITE_URL}/${LANG}/deadlines`;
+  const lines =
+    LANG === 'fil'
+      ? [
+          'KAILAN ANG DEADLINE MO? SSS, PhilHealth, BIR at 13th month pay',
+          'Self-employed sa SSS: huling araw ng buwan pagkatapos ng buwang binabayaran. PhilHealth self-paying: lahat ng premium ng taon bago mag-Disyembre 31. Annual ITR sa BIR: Abril 15. Lahat mula sa opisyal na pahina ng ahensya.',
+          `Tingnan ang susunod mong deadline: ${link}`,
+          'Hindi ito website ng gobyerno. Laging kumpirmahin sa opisyal na ahensya.',
+        ]
+      : [
+          'WHEN IS YOUR DEADLINE? SSS, PhilHealth, BIR and 13th month pay',
+          'SSS self-employed: the last day of the month after the month you pay for. PhilHealth self-paying: all premiums for the year by December 31. BIR annual ITR: April 15. All from the agencies’ own pages.',
+          `See your next deadline: ${link}`,
+          'Not a government website. Always confirm with the official agency.',
+        ];
+  return { key: 'page:deadlines', message: lines.join('\n\n'), link };
+}
+
 const guideBySlug = (slug: string) => {
   const g = GUIDES.find((x) => x.slug === slug);
   return g && guideItem(g);
@@ -231,6 +251,14 @@ const SPECIAL_POSTS: { key: string; date: string; hour: number; item: () => Ever
   { key: 'special:2026-12-10:license', date: '2026-12-10', hour: 12, item: () => guideBySlug('drivers-license') },
   { key: 'special:2026-12-11:sss-offices', date: '2026-12-11', hour: 12, item: () => officesItem('sss') },
   { key: 'special:2026-12-12:lost-job', date: '2026-12-12', hour: 12, item: () => lifeEventItem('lost-my-job') },
+  // Second wave: deadlines page, aid guides and the new office lists (noon, one a day).
+  { key: 'special:2026-12-13:deadlines', date: '2026-12-13', hour: 12, item: () => deadlinesItem() },
+  { key: 'special:2026-12-14:aics', date: '2026-12-14', hour: 12, item: () => guideBySlug('dswd-aics') },
+  { key: 'special:2026-12-15:bir-offices', date: '2026-12-15', hour: 12, item: () => officesItem('bir') },
+  { key: 'special:2026-12-16:4ps', date: '2026-12-16', hour: 12, item: () => guideBySlug('4ps-pantawid') },
+  { key: 'special:2026-12-17:lto-offices', date: '2026-12-17', hour: 12, item: () => officesItem('lto') },
+  { key: 'special:2026-12-18:tupad', date: '2026-12-18', hour: 12, item: () => guideBySlug('dole-tupad') },
+  { key: 'special:2026-12-19:psa-offices', date: '2026-12-19', hour: 12, item: () => officesItem('psa') },
 ];
 
 type SpecialState = { posted?: string[]; last_posted_at?: string; last_post_id?: string };
