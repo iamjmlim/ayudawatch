@@ -39,6 +39,9 @@ import { thirteenthMonthPay } from './thirteenth-month-pay.ts';
 import { leaveBenefitsGuide } from './leave-benefits.ts';
 import { sssPensionLoanGuide } from './sss-pension-loan.ts';
 import { gsisMplFlexGuide } from './gsis-mpl-flex.ts';
+import { collegeFreeTuitionGuide } from './college-free-tuition.ts';
+import { psaMarriageCenomarGuide } from './psa-marriage-cenomar.ts';
+import { dtiBusinessNameGuide } from './dti-business-name.ts';
 import type { Guide } from './types.ts';
 
 export type { Guide, GuideSection, GuideText } from './types.ts';
@@ -85,6 +88,9 @@ export const GUIDES: Guide[] = [
   leaveBenefitsGuide,
   sssPensionLoanGuide,
   gsisMplFlexGuide,
+  collegeFreeTuitionGuide,
+  psaMarriageCenomarGuide,
+  dtiBusinessNameGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {

@@ -152,6 +152,18 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: {"big":{"value":"14x","label":"your basic monthly salary, the most you can borrow"},"facts":["Pick a term of 1 to 15 years","Pays off your old GSIS loans","Apply on GSIS Touch"]},
     fil: {"big":{"value":"14x","label":"ng buwanang basic salary, pinakamalaking mahihiram"},"facts":["Pumili ng 1 hanggang 15 taong termino","Binabayaran ang lumang GSIS loan","Mag-apply sa GSIS Touch"]},
   },
+  'college-free-tuition': {
+    en: {"big":{"value":"₱0","label":"tuition in state and local colleges"},"facts":["TES: ₱20,000 a year (₱27,000 private)","Tulong Dunong: ₱7,500 a semester","First undergraduate degree only"]},
+    fil: {"big":{"value":"₱0","label":"tuition sa state at local colleges"},"facts":["TES: ₱20,000 kada taon (₱27,000 pribado)","Tulong Dunong: ₱7,500 kada semestre","Para sa unang undergraduate degree"]},
+  },
+  'psa-marriage-cenomar': {
+    en: {"big":{"value":"₱330","label":"PSA marriage certificate, delivered"},"facts":["CENOMAR: ₱430 delivered","₱130 viewable online","3 to 4 working days in Metro Manila"]},
+    fil: {"big":{"value":"₱330","label":"PSA marriage certificate, ide-deliver"},"facts":["CENOMAR: ₱430 ide-deliver","₱130 kung viewable online","3 hanggang 4 na working days sa Metro Manila"]},
+  },
+  'dti-business-name': {
+    en: {"big":{"value":"₱200","label":"DTI business name fee for a barangay scope"},"facts":["₱500 city, ₱1,000 regional, ₱2,000 national","Plus ₱30 documentary stamp tax","Valid for 5 years"]},
+    fil: {"big":{"value":"₱200","label":"bayad sa DTI business name, saklaw na barangay"},"facts":["₱500 lungsod, ₱1,000 rehiyon, ₱2,000 buong bansa","Dagdag na ₱30 documentary stamp tax","5 taon ang bisa"]},
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },
