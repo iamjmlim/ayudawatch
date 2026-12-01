@@ -2,7 +2,7 @@ import { Suspense } from 'react';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { Calculator, ExternalLink, MapPin, ShieldCheck } from 'lucide-react';
+import { Calculator, ChevronRight, ExternalLink, MapPin, ShieldCheck } from 'lucide-react';
 import { CALCULATORS } from '@/lib/calculators';
 import { AGENCIES } from '@/lib/offices';
 import { OFFICE_COPY } from '@/lib/offices/copy';
@@ -11,6 +11,9 @@ import { getDictionary, isLocale, type Locale } from '@/lib/i18n';
 import { GUIDES, getGuide } from '@/lib/guides';
 import { GuideSection } from '@/components/site/guide-section';
 import { breadcrumbs, graph } from '@/lib/structured-data';
+import { LIFE_EVENTS } from '@/lib/life-events';
+
+const RELATED = { en: 'Related guides and tools', fil: 'Kaugnay na gabay at tool' };
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -61,6 +64,21 @@ async function GuideBody({ params }: { params: Params }) {
   // Guides for an agency in the office finder (SSS, PhilHealth, and the DFA passport guide) point to its offices.
   const officeAgency = AGENCIES.find((a) => guide.slug.startsWith(`${a.slug}-`) || a.guides.includes(guide.slug));
 
+  // Related links: life events that point here, then other guides and calculators on the same topic.
+  const related = [
+    ...LIFE_EVENTS.filter((e) => e.en.steps.some((st) => st.links.some((l) => l.kind === 'guide' && l.slug === guide.slug))).map((e) => ({
+      href: `/${lang}/life-events/${e.slug}`,
+      title: e[lang].title,
+    })),
+    ...GUIDES.filter((g) => g.category === guide.category && g.slug !== guide.slug)
+      .slice(0, 5)
+      .map((g) => ({ href: `/${lang}/guides/${g.slug}`, title: g[lang].title })),
+    ...CALCULATORS.filter((c) => c.category === guide.category && c.slug !== calc?.slug).map((c) => ({
+      href: `/${lang}/calculators/${c.slug}`,
+      title: c[lang].title,
+    })),
+  ];
+
   const jsonLd = graph(
     {
     '@type': 'Article',
@@ -69,6 +87,8 @@ async function GuideBody({ params }: { params: Params }) {
     inLanguage: lang === 'fil' ? 'fil' : 'en',
     dateModified: guide.checkedOn,
     mainEntityOfPage: `${SITE_URL}/${lang}/guides/${slug}`,
+    image: `${SITE_URL}/${lang}/guides/${slug}/opengraph-image`,
+    author: { '@type': 'Organization', name: 'AyudaWatch', url: SITE_URL },
     publisher: { '@type': 'Organization', name: 'AyudaWatch', url: SITE_URL },
     citation: guide.sources.map((s) => s.url),
     },
@@ -136,6 +156,24 @@ async function GuideBody({ params }: { params: Params }) {
           <MapPin className="size-5 shrink-0" aria-hidden />
           {OFFICE_COPY[lang].findNearest(officeAgency[lang].short)} →
         </Link>
+      )}
+
+      {related.length > 0 && (
+        <section aria-labelledby="related-heading" className="mt-12">
+          <h2 id="related-heading" className="border-b border-border pb-2 text-sm font-semibold tracking-wide text-muted-foreground uppercase">
+            {RELATED[lang]}
+          </h2>
+          <ul className="divide-y divide-border">
+            {related.map((r) => (
+              <li key={r.href}>
+                <Link href={r.href} className="group flex min-h-12 items-center gap-3 py-3 font-medium text-primary">
+                  <span className="min-w-0 flex-1 underline decoration-primary/0 underline-offset-4 group-hover:decoration-primary">{r.title}</span>
+                  <ChevronRight className="size-4 shrink-0" aria-hidden />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       <p className="mt-12 border-t border-border pt-4 text-sm leading-relaxed text-muted-foreground">{t.guideNotice}</p>
