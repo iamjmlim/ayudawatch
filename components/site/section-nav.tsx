@@ -24,7 +24,7 @@ export function SectionNav({ items, label }: { items: Item[]; label: string }) {
   }, [current]);
 
   return (
-    <nav aria-label={label} className="relative mx-auto max-w-5xl">
+    <nav aria-label={label} className="relative min-w-0 flex-1">
       <ul className="-mb-px flex gap-5 overflow-x-auto px-4 pb-px text-sm [mask-image:linear-gradient(to_right,black_calc(100%-3rem),transparent)] [scrollbar-width:none] sm:px-6 sm:[mask-image:none] [&::-webkit-scrollbar]:hidden">
         {items.map((item) => {
           const active = item.href === current;

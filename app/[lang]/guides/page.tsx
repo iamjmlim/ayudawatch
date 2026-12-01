@@ -6,7 +6,7 @@ import { hreflang } from '@/lib/seo';
 import { CATEGORY_SLUGS, getDictionary, isLocale } from '@/lib/i18n';
 import { GUIDES } from '@/lib/guides';
 import { Calculator, ListChecks } from 'lucide-react';
-import { LinkCard } from '@/components/site/link-card';
+import { GuideFinder } from '@/components/site/guide-finder';
 
 // Secondary actions styled as outlined pill buttons so they read as clickable on touch screens.
 const pill =
@@ -48,20 +48,16 @@ async function GuidesBody({ params }: { params: Params }) {
         </Link>
       </p>
 
-      {groups.map(({ c, guides }) => (
-        <section key={c} className="mt-10" aria-labelledby={`g-${c}`}>
-          <h2 id={`g-${c}`} className="border-b border-border pb-2 text-sm font-semibold tracking-wide text-muted-foreground uppercase">
-            {t.categories[c]}
-          </h2>
-          <ul className="mt-4 grid gap-3">
-            {guides.map((g) => (
-              <li key={g.slug}>
-                <LinkCard href={`/${lang}/guides/${g.slug}`} title={g[lang].title} description={g[lang].description} />
-              </li>
-            ))}
-          </ul>
-        </section>
-      ))}
+      <GuideFinder
+        label={lang === 'fil' ? 'Maghanap ng gabay' : 'Search the guides'}
+        empty={lang === 'fil' ? 'Walang gabay na tugma sa hinanap mo.' : 'No guide matches your search.'}
+        topicsLabel={lang === 'fil' ? 'Mga paksa' : 'Topics'}
+        groups={groups.map(({ c, guides }) => ({
+          id: c,
+          heading: t.categories[c],
+          items: guides.map((g) => ({ href: `/${lang}/guides/${g.slug}`, title: g[lang].title, description: g[lang].description })),
+        }))}
+      />
     </div>
   );
 }

@@ -43,7 +43,7 @@ async function Body({ params }: { params: Params }) {
         ))}
       </ul>
 
-      <h2 className="mt-12 font-serif text-2xl font-semibold">{lang === 'fil' ? 'Mga contribution table' : 'Contribution tables'}</h2>
+      <h2 id="contribution-tables" className="mt-12 scroll-mt-20 font-serif text-2xl font-semibold">{lang === 'fil' ? 'Mga contribution table' : 'Contribution tables'}</h2>
       <ul className="mt-4 grid gap-3">
         {TABLES.map((tb) => (
           <li key={tb.slug}>
