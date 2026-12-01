@@ -2,6 +2,8 @@
 //   sss.json                   SSS 2026 Citizen's Charter, Branch Directory (parse-sss-charter.mjs)
 //   philhealth-directory.html  https://www.philhealth.gov.ph/about_us/directory/
 //   dfa.json                   https://consular.dfa.gov.ph/directory-co/ (read in a browser; the site blocks scripts)
+//   bir-rdo.json               https://www.bir.gov.ph/contactus, Regional/District Offices (saved from the page in a browser)
+//   nbi.kml                    NBI Clearance Map on https://nbi.gov.ph/clearance-office-locator/
 //
 //   node scripts/offices/build.mjs
 //
@@ -68,7 +70,7 @@ function placeOf(address) {
     const i = lastIndex(a, wordRe(k));
     if (i >= 0 && (!best || i > best.i)) best = { i, slug: s };
   }
-  if (best) return best.slug;
+  // A Metro Manila match wins unless a province name comes later in the address (e.g. "Sampaloc, San Rafael, Bulacan").
   for (const [s, name] of [...PROVINCES].sort((x, y) => y[1].length - x[1].length)) {
     const key = name.toUpperCase();
     const re = wordRe(key);
@@ -189,13 +191,67 @@ for (const r of JSON.parse(read('dfa.json'))) {
   });
 }
 
+// ---------- BIR ----------
+// bir-rdo.json: the "Regional/District Offices" directory on https://www.bir.gov.ph/contactus, one entry per
+// revenue region (text as shown on the page). Staff names are left out; only office details are kept.
+const PHONE = /\(?\+?\d{0,3}\)?\s*\(?0?\d{1,4}\)?[\s-]*\d{3,4}[\s-]*\d{2,4}(?:[\s-]*\d{2})?/g;
+for (const text of Object.values(JSON.parse(read('bir-rdo.json')))) {
+  const body = text.slice(text.search(/REVENUE DISTRICT OFFICES/i));
+  for (const part of body.split(/(?=Revenue District Office No\.)/i).slice(1)) {
+    const lines = part.split('\n').map((l) => l.trim()).filter(Boolean);
+    const m = lines[0].match(/Revenue District Office No\.\s*([\dA-Z]+)\s*[-–]?\s*(.*)$/i);
+    if (!m) continue;
+    const address = clean(part.match(/Office Address\s*:?\s*([^\n]+)/i)?.[1] ?? '');
+    const reg = [...part.matchAll(/([\w.\-]+@bir\.gov\.ph)/gi)].map((x) => x[1].toLowerCase()).find((e) => /css/.test(e));
+    const phones = [];
+    for (const l of lines) {
+      if (/@|Office Address|Area of Jurisdiction/i.test(l)) continue;
+      for (const n of l.match(PHONE) ?? []) {
+        const num = clean(n);
+        if (num.replace(/\D/g, '').length >= 7 && !phones.includes(num)) phones.push(num);
+      }
+    }
+    const ji = part.search(/Area of Jurisdiction/i);
+    const covers = ji >= 0 ? clean(part.slice(ji).replace(/Area of Jurisdiction\s*:?/i, '')).replace(/^[-–]\s*/, '') : '';
+    offices.push({
+      agency: 'bir',
+      name: `BIR RDO ${m[1]}, ${clean(m[2])}`,
+      type: 'rdo',
+      address,
+      phones: phones.slice(0, 4),
+      emails: reg ? [{ email: reg, label: 'taxpayer registration' }] : [],
+      ...(covers ? { covers } : {}),
+    });
+  }
+}
+
+// ---------- NBI ----------
+// nbi.kml: the NBI Clearance Map embedded on https://nbi.gov.ph/clearance-office-locator/ (Google My Maps
+// export). Only sites marked as clearance locations are kept. The map lists no phone numbers.
+const kml = read('nbi.kml');
+const xml = (s) => s.replace(/&amp;/g, '&').replace(/&apos;|&#39;/g, '’').replace(/&quot;/g, '"').trim();
+for (const pm of kml.matchAll(/<Placemark>([\s\S]*?)<\/Placemark>/g)) {
+  const p = pm[1];
+  const field = (n) => xml(p.match(new RegExp(`<Data name="${n}">\\s*<value>([\\s\\S]*?)</value>`))?.[1] ?? '');
+  if (!/^yes$/i.test(field('Clearance_Location'))) continue;
+  const name = xml(p.match(/<name>([\s\S]*?)<\/name>/)?.[1] ?? '');
+  offices.push({
+    agency: 'nbi',
+    name: /^NBI\b/i.test(name) ? name : `NBI ${name}`,
+    type: /district/i.test(field('Office_Type')) ? 'nbi-district-office' : 'nbi-clearance-center',
+    address: clean(field('Address')),
+    phones: [],
+    emails: [],
+  });
+}
+
 // ---------- places, ids, checks ----------
 const ids = new Set();
 const unplaced = [];
 for (const o of offices) {
   o.place = placeOf(o.address) ?? placeOf(o.name);
   if (!o.place) unplaced.push(`${o.agency}: ${o.name} | ${o.address}`);
-  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA) /, '')}`);
+  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI) /, '')}`);
   while (ids.has(id)) id += '-2';
   ids.add(id);
   o.id = id;

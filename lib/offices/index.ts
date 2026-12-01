@@ -7,7 +7,7 @@ export { dialable } from './format.ts';
 
 export const OFFICES_CHECKED_ON = '2026-11-30';
 
-export type AgencySlug = 'sss' | 'philhealth' | 'dfa';
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'nbi';
 export type Office = {
   id: string;
   agency: AgencySlug;
@@ -17,6 +17,7 @@ export type Office = {
   phones: string[];
   emails: { email: string; label?: string }[];
   hours?: string[];
+  covers?: string; // area of jurisdiction (BIR RDOs)
   map?: string;
   place: string;
 };
@@ -29,6 +30,7 @@ type AgencyText = { short: string; plural: string; services: string; note?: stri
 export type Agency = {
   slug: AgencySlug;
   name: string;
+  checkedOn?: string; // when this agency's list was read, if not OFFICES_CHECKED_ON
   source: { name: string; url: string };
   hotline?: string;
   guides: string[]; // guide slugs worth linking from this agency's pages
@@ -95,6 +97,46 @@ export const AGENCIES: Agency[] = [
       services: 'Pag-apply at pag-release ng passport, at authentication ng mga dokumento. Maraming opisina ang may hiwalay na email para sa passport at authentication.',
     },
   },
+  {
+    slug: 'bir',
+    name: 'BIR',
+    checkedOn: '2026-12-01',
+    source: { name: 'BIR: Regional/District Offices directory', url: 'https://www.bir.gov.ph/contactus' },
+    guides: ['tin-registration'],
+    calculators: ['take-home-pay'],
+    en: {
+      short: 'BIR offices (RDOs)',
+      plural: 'BIR Revenue District Offices (RDOs)',
+      services: 'TIN registration, TIN cards, registration updates and tax concerns. You are registered with the RDO that covers where you live or work; each office’s area is listed below.',
+      note: 'The email shown is the one the BIR lists for taxpayer registration matters.',
+    },
+    fil: {
+      short: 'Mga opisina ng BIR (RDO)',
+      plural: 'mga BIR Revenue District Office (RDO)',
+      services: 'Pagpaparehistro ng TIN, TIN card, pag-update ng rehistro at mga usapin sa buwis. Nakarehistro ka sa RDO na sakop ang tinitirhan o pinagtatrabahuhan mo; nakalista sa ibaba ang sakop ng bawat opisina.',
+      note: 'Ang email na nakalagay ay ang inilista ng BIR para sa mga usapin sa taxpayer registration.',
+    },
+  },
+  {
+    slug: 'nbi',
+    name: 'NBI',
+    checkedOn: '2026-12-01',
+    source: { name: 'NBI: Clearance Office Locator', url: 'https://nbi.gov.ph/clearance-office-locator/' },
+    guides: ['nbi-clearance'],
+    calculators: [],
+    en: {
+      short: 'NBI clearance centers',
+      plural: 'NBI clearance centers',
+      services: 'NBI clearance processing. Apply and pay online at clearance.nbi.gov.ph first, then choose one of these sites for your appointment.',
+      note: 'The NBI map lists addresses only, not phone numbers.',
+    },
+    fil: {
+      short: 'Mga NBI clearance center',
+      plural: 'mga NBI clearance center',
+      services: 'Pagproseso ng NBI clearance. Mag-apply at magbayad muna online sa clearance.nbi.gov.ph, saka pumili ng isa sa mga lugar na ito para sa appointment mo.',
+      note: 'Address lang ang nakalista sa mapa ng NBI, walang numero ng telepono.',
+    },
+  },
 ];
 
 export const getAgency = (slug: string) => AGENCIES.find((a) => a.slug === slug);
@@ -128,6 +170,9 @@ export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
   'one-stop-center': { en: 'One-stop processing center', fil: 'One-stop processing center' },
   'branch-office': { en: 'Branch office', fil: 'Branch office' },
   'consular-office': { en: 'Consular office (passport)', fil: 'Consular office (passport)' },
+  rdo: { en: 'Revenue District Office', fil: 'Revenue District Office' },
+  'nbi-clearance-center': { en: 'Clearance center', fil: 'Clearance center' },
+  'nbi-district-office': { en: 'District office', fil: 'District office' },
   office: { en: 'Office', fil: 'Opisina' },
 };
 

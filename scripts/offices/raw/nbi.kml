@@ -1,0 +1,2794 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>NBI Clearance Map</name>
+    <description/>
+    <Style id="icon-1899-01579B-labelson">
+      <IconStyle>
+        <color>ff9b5701</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-A52714-labelson">
+      <IconStyle>
+        <color>ff1427a5</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Style id="icon-1899-F9A825-labelson">
+      <IconStyle>
+        <color>ff25a8f9</color>
+        <scale>1</scale>
+        <Icon>
+          <href>https://www.gstatic.com/mapspro/images/stock/503-wht-blank_maps.png</href>
+        </Icon>
+        <hotSpot x="32" xunits="pixels" y="64" yunits="insetPixels"/>
+      </IconStyle>
+    </Style>
+    <Folder>
+      <name>Clearance_Sites.csv</name>
+      <Placemark>
+        <name>NBI Clearance Center</name>
+        <address>U.N. Avenue, Ermita, Manila</address>
+        <description><![CDATA[Address: U.N. Avenue, Ermita, Manila<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>U.N. Avenue, Ermita, Manila</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Quezon City Hall</name>
+        <address>Makatarungan St., Diliman, Quezon City</address>
+        <description><![CDATA[Address: Makatarungan St., Diliman, Quezon City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Makatarungan St., Diliman, Quezon City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Montalban Rizal</name>
+        <address>Ground Floor, Municipal Hall, Rodriguez, Rizal</address>
+        <description><![CDATA[Address: Ground Floor, Municipal Hall, Rodriguez, Rizal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ground Floor, Municipal Hall, Rodriguez, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ayala Mall-Muntinlupa City</name>
+        <address>4th Floor South Park, Ayala Mall, Alabang, Muntinlupa City</address>
+        <description><![CDATA[Address: 4th Floor South Park, Ayala Mall, Alabang, Muntinlupa City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>4th Floor South Park, Ayala Mall, Alabang, Muntinlupa City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mandaluyong City Hall</name>
+        <address>Shaw Central Mall, Mandaluyong City</address>
+        <description><![CDATA[Address: Shaw Central Mall, Mandaluyong City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Shaw Central Mall, Mandaluyong City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Las Piñas City</name>
+        <address>SM Center Las Piñas, Las Piñas City</address>
+        <description><![CDATA[Address: SM Center Las Piñas, Las Piñas City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>SM Center Las Piñas, Las Piñas City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Place Ermita</name>
+        <address>Basement 1, Ermita, Manila</address>
+        <description><![CDATA[Address: Basement 1, Ermita, Manila<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Basement 1, Ermita, Manila</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Otis</name>
+        <address>Level 2, Guanzon St., Paco, Manila</address>
+        <description><![CDATA[Address: Level 2, Guanzon St., Paco, Manila<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Level 2, Guanzon St., Paco, Manila</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Galleria</name>
+        <address>Basement 1, Ortigas Ave., Quezon City</address>
+        <description><![CDATA[Address: Basement 1, Ortigas Ave., Quezon City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Basement 1, Ortigas Ave., Quezon City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Metro East</name>
+        <address>Level 4, Marcos Highway, Pasig City</address>
+        <description><![CDATA[Address: Level 4, Marcos Highway, Pasig City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Level 4, Marcos Highway, Pasig City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Cainta</name>
+        <address>Level 2, Junction, Cainta, Rizal</address>
+        <description><![CDATA[Address: Level 2, Junction, Cainta, Rizal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Level 2, Junction, Cainta, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Novaliches</name>
+        <address>Brgy. Pasong Putik, Quirino Highway corner Maligaya, Quezon City</address>
+        <description><![CDATA[Address: Brgy. Pasong Putik, Quirino Highway corner Maligaya, Quezon City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Pasong Putik, Quirino Highway corner Maligaya, Quezon City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>LRT-North Mall</name>
+        <address>Caloocan Mall Building, Rizal Ave. Extension, Caloocan City</address>
+        <description><![CDATA[Address: Caloocan Mall Building, Rizal Ave. Extension, Caloocan City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Caloocan Mall Building, Rizal Ave. Extension, Caloocan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Marikina Riverbanks</name>
+        <address>84 A. Bonifacio Ave., Marikina City</address>
+        <description><![CDATA[Address: 84 A. Bonifacio Ave., Marikina City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>84 A. Bonifacio Ave., Marikina City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ali Mall Araneta Center</name>
+        <address>Ali Mall, Araneta Center, Cubao, Quezon City</address>
+        <description><![CDATA[Address: Ali Mall, Araneta Center, Cubao, Quezon City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ali Mall, Araneta Center, Cubao, Quezon City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>POEA</name>
+        <address>Blas F. Ople Building, EDSA corner Ortigas Ave., Mandaluyong City</address>
+        <description><![CDATA[Address: Blas F. Ople Building, EDSA corner Ortigas Ave., Mandaluyong City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Blas F. Ople Building, EDSA corner Ortigas Ave., Mandaluyong City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Valenzuela Town Center</name>
+        <address>Valenzuela Town Center, Valenzuela City</address>
+        <description><![CDATA[Address: Valenzuela Town Center, Valenzuela City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Valenzuela Town Center, Valenzuela City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Choice Market Ortigas</name>
+        <address>Ortigas Ave. Extension, Rosario, Pasig City</address>
+        <description><![CDATA[Address: Ortigas Ave. Extension, Rosario, Pasig City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ortigas Ave. Extension, Rosario, Pasig City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Duty Free Fiesta Mall</name>
+        <address>Ninoy Aquino Avenue, Parañaque City</address>
+        <description><![CDATA[Address: Ninoy Aquino Avenue, Parañaque City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ninoy Aquino Avenue, Parañaque City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Double Dragon Pasay</name>
+        <address>DoubleDragon Plaza, EDSA Extension corner Macapagal Ave., Pasay City</address>
+        <description><![CDATA[Address: DoubleDragon Plaza, EDSA Extension corner Macapagal Ave., Pasay City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>DoubleDragon Plaza, EDSA Extension corner Macapagal Ave., Pasay City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Juan City</name>
+        <address>Presidential Action Center Building, Pinaglabanan St., San Juan City</address>
+        <description><![CDATA[Address: Presidential Action Center Building, Pinaglabanan St., San Juan City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Presidential Action Center Building, Pinaglabanan St., San Juan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CAR-Baguio</name>
+        <address>Upper Session Road, Baguio City</address>
+        <description><![CDATA[Address: Upper Session Road, Baguio City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Upper Session Road, Baguio City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>IRO-La Union</name>
+        <address>Aguila Road, Sevilla Norte, San Fernando City, La Union</address>
+        <description><![CDATA[Address: Aguila Road, Sevilla Norte, San Fernando City, La Union<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Aguila Road, Sevilla Norte, San Fernando City, La Union</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Agoo La Union</name>
+        <address>Municipal Hall, Brgy. Sta. Barbara, Agoo, La Union</address>
+        <description><![CDATA[Address: Municipal Hall, Brgy. Sta. Barbara, Agoo, La Union<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Municipal Hall, Brgy. Sta. Barbara, Agoo, La Union</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dagupan District Office</name>
+        <address>A.B. Fernandez West, Dagupan City</address>
+        <description><![CDATA[Address: A.B. Fernandez West, Dagupan City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>A.B. Fernandez West, Dagupan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CB Mall Urdaneta</name>
+        <address>McArthur Highway, Nancayasan, Urdaneta City, Pangasinan</address>
+        <description><![CDATA[Address: McArthur Highway, Nancayasan, Urdaneta City, Pangasinan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>McArthur Highway, Nancayasan, Urdaneta City, Pangasinan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Laoag District Office</name>
+        <address>Brgy. 10, P. Gomez St., Laoag City</address>
+        <description><![CDATA[Address: Brgy. 10, P. Gomez St., Laoag City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. 10, P. Gomez St., Laoag City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Alaminos District Office</name>
+        <address>Alaminos City, Pangasinan</address>
+        <description><![CDATA[Address: Alaminos City, Pangasinan<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Alaminos City, Pangasinan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Vigan District Office</name>
+        <address>Govanes Dike, Bantay, Ilocos Sur</address>
+        <description><![CDATA[Address: Govanes Dike, Bantay, Ilocos Sur<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Govanes Dike, Bantay, Ilocos Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>La Paz Abra Satellite</name>
+        <address>Abra Government Center, Mudeng, La Paz, Abra</address>
+        <description><![CDATA[Address: Abra Government Center, Mudeng, La Paz, Abra<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Abra Government Center, Mudeng, La Paz, Abra</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tagudin Ilocos Sur</name>
+        <address>Rizal District, Tagudin, Ilocos Sur</address>
+        <description><![CDATA[Address: Rizal District, Tagudin, Ilocos Sur<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Rizal District, Tagudin, Ilocos Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Cagayan Valley Regional Office</name>
+        <address>Government Center, Carig Sur, Tuguegarao City</address>
+        <description><![CDATA[Address: Government Center, Carig Sur, Tuguegarao City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Government Center, Carig Sur, Tuguegarao City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bayombong District Office</name>
+        <address>Capitol Compound, Bayombong, Nueva Vizcaya</address>
+        <description><![CDATA[Address: Capitol Compound, Bayombong, Nueva Vizcaya<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Compound, Bayombong, Nueva Vizcaya</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Isabela District Office</name>
+        <address>National Highway, Brgy. Osmeña, Ilagan City, Isabela</address>
+        <description><![CDATA[Address: National Highway, Brgy. Osmeña, Ilagan City, Isabela<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>National Highway, Brgy. Osmeña, Ilagan City, Isabela</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Santiago Commercial Center</name>
+        <address>78 National Highway, Santiago City, Isabela</address>
+        <description><![CDATA[Address: 78 National Highway, Santiago City, Isabela<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>78 National Highway, Santiago City, Isabela</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tabuk City Kalinga</name>
+        <address>People’s Gymnasium, Tabuk City, Kalinga</address>
+        <description><![CDATA[Address: People’s Gymnasium, Tabuk City, Kalinga<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>People’s Gymnasium, Tabuk City, Kalinga</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Talavera Meganorth Cauayan</name>
+        <address>107 Rizal Ave., District III, Cauayan City, Isabela</address>
+        <description><![CDATA[Address: 107 Rizal Ave., District III, Cauayan City, Isabela<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>107 Rizal Ave., District III, Cauayan City, Isabela</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Central Luzon Regional Office</name>
+        <address>Capitol Compound, City of San Fernando, Pampanga</address>
+        <description><![CDATA[Address: Capitol Compound, City of San Fernando, Pampanga<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Compound, City of San Fernando, Pampanga</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mexico Pampanga</name>
+        <address>Global Construct City, Panipuan, Mexico, Pampanga</address>
+        <description><![CDATA[Address: Global Construct City, Panipuan, Mexico, Pampanga<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Global Construct City, Panipuan, Mexico, Pampanga</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Angeles City Pampanga</name>
+        <address>Robinson’s Place, MacArthur Highway, Balibago, Angeles City</address>
+        <description><![CDATA[Address: Robinson’s Place, MacArthur Highway, Balibago, Angeles City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Robinson’s Place, MacArthur Highway, Balibago, Angeles City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Clark</name>
+        <address>Clark Freeport Zone, Pampanga</address>
+        <description><![CDATA[Address: Clark Freeport Zone, Pampanga<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Clark Freeport Zone, Pampanga</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bulacan District Office</name>
+        <address>Capitol Compound, Guinhawa, Malolos City, Bulacan</address>
+        <description><![CDATA[Address: Capitol Compound, Guinhawa, Malolos City, Bulacan<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Compound, Guinhawa, Malolos City, Bulacan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>One San Ildefonso Bulacan</name>
+        <address>Cagayan Valley Road, Poblacion, San Ildefonso, Bulacan</address>
+        <description><![CDATA[Address: Cagayan Valley Road, Poblacion, San Ildefonso, Bulacan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Cagayan Valley Road, Poblacion, San Ildefonso, Bulacan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Rafael Bulacan</name>
+        <address>Municipal Hall, Maharlika Highway, Sampaloc, San Rafael, Bulacan</address>
+        <description><![CDATA[Address: Municipal Hall, Maharlika Highway, Sampaloc, San Rafael, Bulacan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Municipal Hall, Maharlika Highway, Sampaloc, San Rafael, Bulacan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Meycauayan Bulacan</name>
+        <address>Government Center, Sitio Gulod, Brgy. Camalig, Meycauayan City</address>
+        <description><![CDATA[Address: Government Center, Sitio Gulod, Brgy. Camalig, Meycauayan City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Government Center, Sitio Gulod, Brgy. Camalig, Meycauayan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Marilao Municipal Hall</name>
+        <address>Sandico St., Poblacion 1, Marilao, Bulacan</address>
+        <description><![CDATA[Address: Sandico St., Poblacion 1, Marilao, Bulacan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Sandico St., Poblacion 1, Marilao, Bulacan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Jose del Monte Bulacan</name>
+        <address>Starmall, City of San Jose del Monte, Bulacan</address>
+        <description><![CDATA[Address: Starmall, City of San Jose del Monte, Bulacan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Starmall, City of San Jose del Monte, Bulacan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Cabanatuan District Office</name>
+        <address>Llanera St., Old Provincial Capitol Compound, Cabanatuan City</address>
+        <description><![CDATA[Address: Llanera St., Old Provincial Capitol Compound, Cabanatuan City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Llanera St., Old Provincial Capitol Compound, Cabanatuan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Palayan City</name>
+        <address>Palayan Business Hub, Brgy. Singalat, Palayan City, Nueva Ecija</address>
+        <description><![CDATA[Address: Palayan Business Hub, Brgy. Singalat, Palayan City, Nueva Ecija<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Palayan Business Hub, Brgy. Singalat, Palayan City, Nueva Ecija</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Olongapo District Office</name>
+        <address>17 Kentucky Lane, Upper Kalaklan, Olongapo City</address>
+        <description><![CDATA[Address: 17 Kentucky Lane, Upper Kalaklan, Olongapo City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>17 Kentucky Lane, Upper Kalaklan, Olongapo City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Iba Zambales</name>
+        <address>Livelihood Building, Zone 4, Iba, Zambales</address>
+        <description><![CDATA[Address: Livelihood Building, Zone 4, Iba, Zambales<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Livelihood Building, Zone 4, Iba, Zambales</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tarlac District Office</name>
+        <address>Brgy. Macabulos Drive, San Roque, Tarlac City</address>
+        <description><![CDATA[Address: Brgy. Macabulos Drive, San Roque, Tarlac City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Macabulos Drive, San Roque, Tarlac City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Megamart Paniqui</name>
+        <address>2F Megamart Mall, Burgos St., Paniqui, Tarlac</address>
+        <description><![CDATA[Address: 2F Megamart Mall, Burgos St., Paniqui, Tarlac<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>2F Megamart Mall, Burgos St., Paniqui, Tarlac</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Capas Tarlac</name>
+        <address>Municipal Hall, Sto. Domingo II, Capas, Tarlac</address>
+        <description><![CDATA[Address: Municipal Hall, Sto. Domingo II, Capas, Tarlac<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Municipal Hall, Sto. Domingo II, Capas, Tarlac</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bataan District Office</name>
+        <address>Bataan Command Center, Brgy. Doña Francisca, Orani, Bataan</address>
+        <description><![CDATA[Address: Bataan Command Center, Brgy. Doña Francisca, Orani, Bataan<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Bataan Command Center, Brgy. Doña Francisca, Orani, Bataan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Balanga Bataan</name>
+        <address>Provincial Capitol Compound, Balanga City, Bataan</address>
+        <description><![CDATA[Address: Provincial Capitol Compound, Balanga City, Bataan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capitol Compound, Balanga City, Bataan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>AFAB Mariveles</name>
+        <address>AFAB Administration Building, Freeport Area of Bataan, Mariveles</address>
+        <description><![CDATA[Address: AFAB Administration Building, Freeport Area of Bataan, Mariveles<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>AFAB Administration Building, Freeport Area of Bataan, Mariveles</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sto. Tomas Batangas</name>
+        <address>Sierra Makiling Building, Maharlika Highway, Sto. Tomas, Batangas</address>
+        <description><![CDATA[Address: Sierra Makiling Building, Maharlika Highway, Sto. Tomas, Batangas<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Sierra Makiling Building, Maharlika Highway, Sto. Tomas, Batangas</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Batangas City District Office</name>
+        <address>Anaprel Building, Brgy. Kumintang Ibaba, Batangas City</address>
+        <description><![CDATA[Address: Anaprel Building, Brgy. Kumintang Ibaba, Batangas City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Anaprel Building, Brgy. Kumintang Ibaba, Batangas City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bauan Batangas</name>
+        <address>Bauan Plaza, JP Rizal St., Bauan, Batangas</address>
+        <description><![CDATA[Address: Bauan Plaza, JP Rizal St., Bauan, Batangas<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Bauan Plaza, JP Rizal St., Bauan, Batangas</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Balayan Batangas</name>
+        <address>Public Market, Daballelos St., Balayan, Batangas</address>
+        <description><![CDATA[Address: Public Market, Daballelos St., Balayan, Batangas<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Public Market, Daballelos St., Balayan, Batangas</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Cavite District Office</name>
+        <address>Mahogany Ave. Complex, JP Rizal St., Tagaytay City</address>
+        <description><![CDATA[Address: Mahogany Ave. Complex, JP Rizal St., Tagaytay City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Mahogany Ave. Complex, JP Rizal St., Tagaytay City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s General Trias</name>
+        <address>Robinsons Place, General Trias City, Cavite</address>
+        <description><![CDATA[Address: Robinsons Place, General Trias City, Cavite<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Robinsons Place, General Trias City, Cavite</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Bacoor</name>
+        <address>SM Bacoor, Government Service Express, Bacoor City</address>
+        <description><![CDATA[Address: SM Bacoor, Government Service Express, Bacoor City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>SM Bacoor, Government Service Express, Bacoor City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Dasmariñas</name>
+        <address>Robinsons Pala-Pala, Dasmariñas City, Cavite</address>
+        <description><![CDATA[Address: Robinsons Pala-Pala, Dasmariñas City, Cavite<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Robinsons Pala-Pala, Dasmariñas City, Cavite</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bacoor Cavite</name>
+        <address>Bacoor Government Center, Molino Blvd., Bacoor City</address>
+        <description><![CDATA[Address: Bacoor Government Center, Molino Blvd., Bacoor City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Bacoor Government Center, Molino Blvd., Bacoor City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CityMall Imus</name>
+        <address>Emilio Aguinaldo Highway, Imus City, Cavite</address>
+        <description><![CDATA[Address: Emilio Aguinaldo Highway, Imus City, Cavite<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Emilio Aguinaldo Highway, Imus City, Cavite</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kawit Cavite</name>
+        <address>Mana Town Center, Centennial Road, Kawit, Cavite</address>
+        <description><![CDATA[Address: Mana Town Center, Centennial Road, Kawit, Cavite<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Mana Town Center, Centennial Road, Kawit, Cavite</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Lucena District Office</name>
+        <address>Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City</address>
+        <description><![CDATA[Address: Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mauban Quezon</name>
+        <address>Brgy. Rizaliana, Mauban, Quezon</address>
+        <description><![CDATA[Address: Brgy. Rizaliana, Mauban, Quezon<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Rizaliana, Mauban, Quezon</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sta. Rosa Laguna District Office</name>
+        <address>Rizal Blvd., Brgy. Tagapo, Sta. Rosa City, Laguna</address>
+        <description><![CDATA[Address: Rizal Blvd., Brgy. Tagapo, Sta. Rosa City, Laguna<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Rizal Blvd., Brgy. Tagapo, Sta. Rosa City, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Lianas Calamba</name>
+        <address>Liana’s Supermarket, Parian, Calamba City, Laguna</address>
+        <description><![CDATA[Address: Liana’s Supermarket, Parian, Calamba City, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Liana’s Supermarket, Parian, Calamba City, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Calamba Laguna</name>
+        <address>3rd Floor Mercado de Calamba, Calamba City, Laguna</address>
+        <description><![CDATA[Address: 3rd Floor Mercado de Calamba, Calamba City, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>3rd Floor Mercado de Calamba, Calamba City, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Victory Mall Sta. Rosa</name>
+        <address>Victory Central Mall, Brgy. Balibago, Sta. Rosa City, Laguna</address>
+        <description><![CDATA[Address: Victory Central Mall, Brgy. Balibago, Sta. Rosa City, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Victory Central Mall, Brgy. Balibago, Sta. Rosa City, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Metro Central Mall Sta. Cruz</name>
+        <address>Metro Central Mall, Sta. Cruz, Laguna</address>
+        <description><![CDATA[Address: Metro Central Mall, Sta. Cruz, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Metro Central Mall, Sta. Cruz, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Pablo Laguna</name>
+        <address>San Pablo Shopping Mall, San Pablo City, Laguna</address>
+        <description><![CDATA[Address: San Pablo Shopping Mall, San Pablo City, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>San Pablo Shopping Mall, San Pablo City, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CLA Central Mall Pagsanjan</name>
+        <address>Brgy. Biñan, Pagsanjan, Laguna</address>
+        <description><![CDATA[Address: Brgy. Biñan, Pagsanjan, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Biñan, Pagsanjan, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Siniloan Laguna</name>
+        <address>Multi-purpose Building, Siniloan, Laguna</address>
+        <description><![CDATA[Address: Multi-purpose Building, Siniloan, Laguna<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Multi-purpose Building, Siniloan, Laguna</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Rizal District Office</name>
+        <address>Taytay Capital Tiangge, Taytay, Rizal</address>
+        <description><![CDATA[Address: Taytay Capital Tiangge, Taytay, Rizal<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Taytay Capital Tiangge, Taytay, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Pililla Rizal</name>
+        <address>Multi-purpose Building, Pililla, Rizal</address>
+        <description><![CDATA[Address: Multi-purpose Building, Pililla, Rizal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Multi-purpose Building, Pililla, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Baras Rizal</name>
+        <address>JP Rizal St., Baras, Rizal</address>
+        <description><![CDATA[Address: JP Rizal St., Baras, Rizal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>JP Rizal St., Baras, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tanay Rizal</name>
+        <address>Plaza Aldea Town Center, Tanay, Rizal</address>
+        <description><![CDATA[Address: Plaza Aldea Town Center, Tanay, Rizal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Plaza Aldea Town Center, Tanay, Rizal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>MIMAROPA Calapan</name>
+        <address>Sitio Cuadro Aguas, Calapan City, Oriental Mindoro</address>
+        <description><![CDATA[Address: Sitio Cuadro Aguas, Calapan City, Oriental Mindoro<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Sitio Cuadro Aguas, Calapan City, Oriental Mindoro</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Lubang Occidental Mindoro</name>
+        <address>Old Municipal Hall, Lubang, Occidental Mindoro</address>
+        <description><![CDATA[Address: Old Municipal Hall, Lubang, Occidental Mindoro<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Old Municipal Hall, Lubang, Occidental Mindoro</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Agustin Romblon</name>
+        <address>Agricultural Training Center, San Agustin, Romblon</address>
+        <description><![CDATA[Address: Agricultural Training Center, San Agustin, Romblon<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Agricultural Training Center, San Agustin, Romblon</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Puerto Princesa District Office</name>
+        <address>Taft St., Brgy. Liwanag, Puerto Princesa City</address>
+        <description><![CDATA[Address: Taft St., Brgy. Liwanag, Puerto Princesa City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Taft St., Brgy. Liwanag, Puerto Princesa City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Legazpi BRO</name>
+        <address>Quezon Avenue, Legazpi City</address>
+        <description><![CDATA[Address: Quezon Avenue, Legazpi City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Quezon Avenue, Legazpi City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Masbate City</name>
+        <address>Masbate City Hall, Masbate City</address>
+        <description><![CDATA[Address: Masbate City Hall, Masbate City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Masbate City Hall, Masbate City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>City Mall Sorsogon</name>
+        <address>Rizal St., Sorsogon City</address>
+        <description><![CDATA[Address: Rizal St., Sorsogon City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Rizal St., Sorsogon City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Jose Camarines Sur</name>
+        <address>Brgy. Boclod, San Jose, Camarines Sur</address>
+        <description><![CDATA[Address: Brgy. Boclod, San Jose, Camarines Sur<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Boclod, San Jose, Camarines Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Naga District Office</name>
+        <address>Maria Cristina St., Naga City</address>
+        <description><![CDATA[Address: Maria Cristina St., Naga City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Maria Cristina St., Naga City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Daet Camarines Norte</name>
+        <address>Provincial Capitol, Daet, Camarines Norte</address>
+        <description><![CDATA[Address: Provincial Capitol, Daet, Camarines Norte<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capitol, Daet, Camarines Norte</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Iriga City</name>
+        <address>Brgy. San Francisco, Iriga City</address>
+        <description><![CDATA[Address: Brgy. San Francisco, Iriga City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. San Francisco, Iriga City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Western Visayas Regional Office</name>
+        <address>Duran St., Fort San Pedro, Iloilo City</address>
+        <description><![CDATA[Address: Duran St., Fort San Pedro, Iloilo City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Duran St., Fort San Pedro, Iloilo City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>GT Town Center Pavia</name>
+        <address>GT Town Center, Pavia, Iloilo</address>
+        <description><![CDATA[Address: GT Town Center, Pavia, Iloilo<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>GT Town Center, Pavia, Iloilo</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Passi Iloilo</name>
+        <address>Brgy. Sablogon, Passi City, Iloilo</address>
+        <description><![CDATA[Address: Brgy. Sablogon, Passi City, Iloilo<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Sablogon, Passi City, Iloilo</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CityMall Kalibo</name>
+        <address>Kalibo, Aklan</address>
+        <description><![CDATA[Address: Kalibo, Aklan<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Kalibo, Aklan</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bacolod District Office</name>
+        <address>General Aguinaldo St., Bacolod City</address>
+        <description><![CDATA[Address: General Aguinaldo St., Bacolod City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>General Aguinaldo St., Bacolod City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sagay Negros Occidental</name>
+        <address>Multi-Purpose Building, Sagay City</address>
+        <description><![CDATA[Address: Multi-Purpose Building, Sagay City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Multi-Purpose Building, Sagay City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>GT Bacolod 888 Mall</name>
+        <address>888 Chinatown Square, Bacolod City</address>
+        <description><![CDATA[Address: 888 Chinatown Square, Bacolod City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>888 Chinatown Square, Bacolod City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Roxas City Capiz District Office</name>
+        <address>Pueblo de Panay, Roxas City</address>
+        <description><![CDATA[Address: Pueblo de Panay, Roxas City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Pueblo de Panay, Roxas City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Antique District Office</name>
+        <address>San Jose de Buenavista, Antique</address>
+        <description><![CDATA[Address: San Jose de Buenavista, Antique<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>San Jose de Buenavista, Antique</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Central Visayas Regional Office</name>
+        <address>Escario St., Cebu City</address>
+        <description><![CDATA[Address: Escario St., Cebu City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Escario St., Cebu City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Naga Cebu</name>
+        <address>City Hall, Naga City, Cebu</address>
+        <description><![CDATA[Address: City Hall, Naga City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>City Hall, Naga City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Barili Cebu</name>
+        <address>Poblacion, Barili, Cebu</address>
+        <description><![CDATA[Address: Poblacion, Barili, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Poblacion, Barili, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Cebu</name>
+        <address>SM North Reclamation, Cebu City</address>
+        <description><![CDATA[Address: SM North Reclamation, Cebu City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>SM North Reclamation, Cebu City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Metro Gaisano Carcar</name>
+        <address>Carcar City, Cebu</address>
+        <description><![CDATA[Address: Carcar City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Carcar City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson Galleria Cebu</name>
+        <address>Robinson Galleria, Cebu City</address>
+        <description><![CDATA[Address: Robinson Galleria, Cebu City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Robinson Galleria, Cebu City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Talisay Cebu</name>
+        <address>Poblacion, Talisay City, Cebu</address>
+        <description><![CDATA[Address: Poblacion, Talisay City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Poblacion, Talisay City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Toledo City Cebu</name>
+        <address>ARDC Building, Toledo City, Cebu</address>
+        <description><![CDATA[Address: ARDC Building, Toledo City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>ARDC Building, Toledo City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ayala Center Cebu</name>
+        <address>Ayala Center, Cebu City</address>
+        <description><![CDATA[Address: Ayala Center, Cebu City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ayala Center, Cebu City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mandaue District Office</name>
+        <address>Mandaue Cultural and Sports Center, Mandaue City</address>
+        <description><![CDATA[Address: Mandaue Cultural and Sports Center, Mandaue City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Mandaue Cultural and Sports Center, Mandaue City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Parkmall Mandaue</name>
+        <address>Parkmall, Mandaue City, Cebu</address>
+        <description><![CDATA[Address: Parkmall, Mandaue City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Parkmall, Mandaue City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bogo Cebu</name>
+        <address>Bogo City Hall, Cebu</address>
+        <description><![CDATA[Address: Bogo City Hall, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Bogo City Hall, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Central Mall Lapu-Lapu</name>
+        <address>Lapu-Lapu City, Cebu</address>
+        <description><![CDATA[Address: Lapu-Lapu City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Lapu-Lapu City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Insular Square Cebu</name>
+        <address>Insular Square, Cebu City</address>
+        <description><![CDATA[Address: Insular Square, Cebu City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Insular Square, Cebu City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sands Danao</name>
+        <address>SANDS Gateway Arcade, Danao City, Cebu</address>
+        <description><![CDATA[Address: SANDS Gateway Arcade, Danao City, Cebu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>SANDS Gateway Arcade, Danao City, Cebu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dumaguete District Office</name>
+        <address>Capitol Area, Dumaguete City</address>
+        <description><![CDATA[Address: Capitol Area, Dumaguete City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Area, Dumaguete City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bayawan City</name>
+        <address>New Government Center, Bayawan City</address>
+        <description><![CDATA[Address: New Government Center, Bayawan City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>New Government Center, Bayawan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Ayungon Negros Oriental</name>
+        <address>Ayungon Gymnasium, Ayungon, Negros Oriental</address>
+        <description><![CDATA[Address: Ayungon Gymnasium, Ayungon, Negros Oriental<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ayungon Gymnasium, Ayungon, Negros Oriental</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tagbilaran District Office</name>
+        <address>New Capitol Site, Tagbilaran City, Bohol</address>
+        <description><![CDATA[Address: New Capitol Site, Tagbilaran City, Bohol<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>New Capitol Site, Tagbilaran City, Bohol</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Miguel Bohol</name>
+        <address>Poblacion, San Miguel, Bohol</address>
+        <description><![CDATA[Address: Poblacion, San Miguel, Bohol<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Poblacion, San Miguel, Bohol</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Eastern Visayas Regional Office</name>
+        <address>NBI Building, Tacloban City</address>
+        <description><![CDATA[Address: NBI Building, Tacloban City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>NBI Building, Tacloban City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Tacloban</name>
+        <address>DOLE Compound, Tacloban City</address>
+        <description><![CDATA[Address: DOLE Compound, Tacloban City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>DOLE Compound, Tacloban City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sogod Southern Leyte</name>
+        <address>Brgy. Zone 1, Sogod, Southern Leyte</address>
+        <description><![CDATA[Address: Brgy. Zone 1, Sogod, Southern Leyte<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Brgy. Zone 1, Sogod, Southern Leyte</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Maasin Southern Leyte</name>
+        <address>Maasin City Wharf Building, Maasin City</address>
+        <description><![CDATA[Address: Maasin City Wharf Building, Maasin City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Maasin City Wharf Building, Maasin City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Robinson’s Ormoc</name>
+        <address>Robinsons Mall, Ormoc City</address>
+        <description><![CDATA[Address: Robinsons Mall, Ormoc City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Robinsons Mall, Ormoc City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Samar District Office</name>
+        <address>Capitol Site, Catbalogan City</address>
+        <description><![CDATA[Address: Capitol Site, Catbalogan City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Site, Catbalogan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Calbayog City</name>
+        <address>Government Center, Calbayog City</address>
+        <description><![CDATA[Address: Government Center, Calbayog City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Government Center, Calbayog City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Balangkayan Eastern Samar</name>
+        <address>Municipal Hall, Balangkayan, Eastern Samar</address>
+        <description><![CDATA[Address: Municipal Hall, Balangkayan, Eastern Samar<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Municipal Hall, Balangkayan, Eastern Samar</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Western Mindanao Regional Office</name>
+        <address>Corcuera St., Zamboanga City</address>
+        <description><![CDATA[Address: Corcuera St., Zamboanga City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Corcuera St., Zamboanga City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Jolo Sulu</name>
+        <address>Bangkal, Patikul, Sulu</address>
+        <description><![CDATA[Address: Bangkal, Patikul, Sulu<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Bangkal, Patikul, Sulu</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Zamboanga Sibugay District Office</name>
+        <address>Capitol Building, Ipil, Zamboanga Sibugay</address>
+        <description><![CDATA[Address: Capitol Building, Ipil, Zamboanga Sibugay<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Building, Ipil, Zamboanga Sibugay</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Dipolog District Office</name>
+        <address>Quezon Ave., Dipolog City</address>
+        <description><![CDATA[Address: Quezon Ave., Dipolog City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Quezon Ave., Dipolog City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Pagadian District Office</name>
+        <address>Capitol Compound, Pagadian City</address>
+        <description><![CDATA[Address: Capitol Compound, Pagadian City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Compound, Pagadian City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Northeastern Mindanao Regional Office</name>
+        <address>Capitol Compound, Cagayan de Oro City</address>
+        <description><![CDATA[Address: Capitol Compound, Cagayan de Oro City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Capitol Compound, Cagayan de Oro City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CityMall Iponan</name>
+        <address>CityMall Iponan, Cagayan de Oro City</address>
+        <description><![CDATA[Address: CityMall Iponan, Cagayan de Oro City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>CityMall Iponan, Cagayan de Oro City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Cagayan de Oro</name>
+        <address>Cagayan de Oro City</address>
+        <description><![CDATA[Address: Cagayan de Oro City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Cagayan de Oro City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Gingoog City</name>
+        <address>City Hall, Gingoog City</address>
+        <description><![CDATA[Address: City Hall, Gingoog City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>City Hall, Gingoog City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Iligan District Office</name>
+        <address>Badelles St., Iligan City</address>
+        <description><![CDATA[Address: Badelles St., Iligan City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Badelles St., Iligan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kapatagan Lanao del Norte</name>
+        <address>Poblacion, Kapatagan, Lanao del Norte</address>
+        <description><![CDATA[Address: Poblacion, Kapatagan, Lanao del Norte<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Poblacion, Kapatagan, Lanao del Norte</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kauswagan Lanao del Norte</name>
+        <address>Municipal Hall, Kauswagan, Lanao del Norte</address>
+        <description><![CDATA[Address: Municipal Hall, Kauswagan, Lanao del Norte<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Municipal Hall, Kauswagan, Lanao del Norte</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bukidnon District Office</name>
+        <address>Provincial Government of Bukidnon</address>
+        <description><![CDATA[Address: Provincial Government of Bukidnon<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Government of Bukidnon</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Southeastern Mindanao Regional Office</name>
+        <address>JP Laurel Ave., Davao City</address>
+        <description><![CDATA[Address: JP Laurel Ave., Davao City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>JP Laurel Ave., Davao City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Bansalan Davao</name>
+        <address>Public Mall, Bansalan, Davao del Sur</address>
+        <description><![CDATA[Address: Public Mall, Bansalan, Davao del Sur<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Public Mall, Bansalan, Davao del Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Mati Davao</name>
+        <address>Nazareno St., Mati City, Davao Oriental</address>
+        <description><![CDATA[Address: Nazareno St., Mati City, Davao Oriental<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Nazareno St., Mati City, Davao Oriental</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Davao</name>
+        <address>Gaisano Mall, Davao City</address>
+        <description><![CDATA[Address: Gaisano Mall, Davao City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Gaisano Mall, Davao City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Sulop Davao del Sur</name>
+        <address>Public Market, Sulop, Davao del Sur</address>
+        <description><![CDATA[Address: Public Market, Sulop, Davao del Sur<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Public Market, Sulop, Davao del Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Samal Island</name>
+        <address>Babak, Island Garden City of Samal</address>
+        <description><![CDATA[Address: Babak, Island Garden City of Samal<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Babak, Island Garden City of Samal</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kapalong Davao del Norte</name>
+        <address>LGU Compound, Kapalong, Davao del Norte</address>
+        <description><![CDATA[Address: LGU Compound, Kapalong, Davao del Norte<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>LGU Compound, Kapalong, Davao del Norte</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tagum District Office</name>
+        <address>National Highway, Tagum City</address>
+        <description><![CDATA[Address: National Highway, Tagum City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>National Highway, Tagum City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CEMRO Koronadal</name>
+        <address>Ace Centerpoint, Koronadal City</address>
+        <description><![CDATA[Address: Ace Centerpoint, Koronadal City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Ace Centerpoint, Koronadal City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Isulan Sultan Kudarat</name>
+        <address>Provincial Capitol Gym, Isulan, Sultan Kudarat</address>
+        <description><![CDATA[Address: Provincial Capitol Gym, Isulan, Sultan Kudarat<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capitol Gym, Isulan, Sultan Kudarat</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>OSSCO Koronadal</name>
+        <address>Koronadal City Hall, Koronadal City</address>
+        <description><![CDATA[Address: Koronadal City Hall, Koronadal City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Koronadal City Hall, Koronadal City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Kidapawan District Office</name>
+        <address>Kidapawan City, Cotabato</address>
+        <description><![CDATA[Address: Kidapawan City, Cotabato<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Kidapawan City, Cotabato</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Saranggani District Office</name>
+        <address>General Santos City</address>
+        <description><![CDATA[Address: General Santos City<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>General Santos City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>BARMM Cotabato Regional Office</name>
+        <address>Governor Gutierrez Ave., Cotabato City</address>
+        <description><![CDATA[Address: Governor Gutierrez Ave., Cotabato City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Governor Gutierrez Ave., Cotabato City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>CARAGA Butuan</name>
+        <address>Guingona Subdivision, Butuan City</address>
+        <description><![CDATA[Address: Guingona Subdivision, Butuan City<br>Clearance_Location: Yes<br>Office_Type: Regional Office]]></description>
+        <styleUrl>#icon-1899-A52714-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Guingona Subdivision, Butuan City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Regional Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>San Jose Dinagat Islands</name>
+        <address>Provincial Capitol, San Jose, Dinagat Islands</address>
+        <description><![CDATA[Address: Provincial Capitol, San Jose, Dinagat Islands<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capitol, San Jose, Dinagat Islands</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Tandag Surigao del Sur</name>
+        <address>Provincial Capitol Complex, Tandag City</address>
+        <description><![CDATA[Address: Provincial Capitol Complex, Tandag City<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capitol Complex, Tandag City</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Agusan del Sur District Office</name>
+        <address>Provincial Government Center, Prosperidad, Agusan del Sur</address>
+        <description><![CDATA[Address: Provincial Government Center, Prosperidad, Agusan del Sur<br>Clearance_Location: Yes<br>Office_Type: District Office]]></description>
+        <styleUrl>#icon-1899-01579B-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Government Center, Prosperidad, Agusan del Sur</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>District Office</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+      <Placemark>
+        <name>Batanes Satellite Office</name>
+        <address>Provincial Capital Complex in Basco, Batanes</address>
+        <description><![CDATA[Address: Provincial Capital Complex in Basco, Batanes<br>Clearance_Location: Yes<br>Office_Type: Clearance Center]]></description>
+        <styleUrl>#icon-1899-F9A825-labelson</styleUrl>
+        <ExtendedData>
+          <Data name="Address">
+            <value>Provincial Capital Complex in Basco, Batanes</value>
+          </Data>
+          <Data name="Clearance_Location">
+            <value>Yes</value>
+          </Data>
+          <Data name="Office_Type">
+            <value>Clearance Center</value>
+          </Data>
+        </ExtendedData>
+      </Placemark>
+    </Folder>
+  </Document>
+</kml>

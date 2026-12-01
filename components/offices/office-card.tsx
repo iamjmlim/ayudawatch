@@ -1,10 +1,10 @@
-import { Clock, ExternalLink, Mail, MapPin, Navigation, Phone } from 'lucide-react';
+import { Clock, ExternalLink, Mail, Map, MapPin, Navigation, Phone } from 'lucide-react';
 import type { Locale } from '@/lib/i18n';
 import { TYPE_NAMES, directionsUrl, dialable, type Office } from '@/lib/offices';
 
 const T = {
-  en: { directions: 'Directions', hours: 'Hours', call: 'Call' },
-  fil: { directions: 'Direksiyon', hours: 'Oras', call: 'Tawagan' },
+  en: { directions: 'Directions', hours: 'Hours', call: 'Call', covers: 'Covers' },
+  fil: { directions: 'Direksiyon', hours: 'Oras', call: 'Tawagan', covers: 'Sakop' },
 };
 
 // One office: name, type, address, hours, tap-to-call numbers, emails and a directions link.
@@ -23,6 +23,16 @@ export function OfficeCard({ office: o, locale, headingLevel = 'h3' }: { office:
         <MapPin className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />
         <span>{o.address}</span>
       </p>
+
+      {o.covers && (
+        <p className="mt-1.5 flex gap-2 text-sm leading-relaxed">
+          <Map className="mt-0.5 size-4 shrink-0 text-primary" aria-hidden />
+          <span>
+            <span className="font-medium">{t.covers}: </span>
+            {o.covers}
+          </span>
+        </p>
+      )}
 
       {o.hours && o.hours.length > 0 && (
         <p className="mt-1.5 flex gap-2 text-sm leading-relaxed">

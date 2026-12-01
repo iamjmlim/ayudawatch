@@ -131,6 +131,11 @@
    "group": "Luzon"
   },
   {
+   "slug": "batanes",
+   "name": "Batanes",
+   "group": "Luzon"
+  },
+  {
    "slug": "batangas",
    "name": "Batangas",
    "group": "Luzon"
@@ -228,6 +233,11 @@
   {
    "slug": "davao-oriental",
    "name": "Davao Oriental",
+   "group": "Mindanao"
+  },
+  {
+   "slug": "dinagat-islands",
+   "name": "Dinagat Islands",
    "group": "Mindanao"
   },
   {
@@ -336,6 +346,11 @@
    "group": "Visayas"
   },
   {
+   "slug": "northern-samar",
+   "name": "Northern Samar",
+   "group": "Visayas"
+  },
+  {
    "slug": "nueva-ecija",
    "name": "Nueva Ecija",
    "group": "Luzon"
@@ -373,6 +388,11 @@
   {
    "slug": "quezon",
    "name": "Quezon",
+   "group": "Luzon"
+  },
+  {
+   "slug": "quirino",
+   "name": "Quirino",
    "group": "Luzon"
   },
   {
@@ -4202,7 +4222,7 @@
    "address": "Ground Floor, Lingkod Pinoy Center, Robinsons Place Dasmariñas, Emilio Aguinaldo Highway, Sampaloc 1, Dasmariñas City, Cavite",
    "phones": [],
    "emails": [],
-   "place": "manila",
+   "place": "cavite",
    "id": "philhealth-robinsons-place-dasmarinas-city-cavite"
   },
   {
@@ -6796,7 +6816,7 @@
     "Mondays – Fridays 8:00 A.M. to 5:00 P.M."
    ],
    "map": "https://maps.app.goo.gl/Jv8om634qyVsLGze8",
-   "place": "manila",
+   "place": "cavite",
    "id": "dfa-consular-office-dasmarinas"
   },
   {
@@ -7334,6 +7354,4090 @@
    "map": "https://maps.app.goo.gl/cxJeHWZFJNVJzVed7",
    "place": "agusan-del-norte",
    "id": "dfa-consular-office-butuan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 1, Ilocos Norte",
+   "type": "rdo",
+   "address": "A. Castro Avenue, Brgy. 7B, Laoag City",
+   "phones": [
+    "(077) 300-13-14",
+    "(077) 300-96-22"
+   ],
+   "emails": [
+    {
+     "email": "rdo_1css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Ilocos Norte.",
+   "place": "ilocos-norte",
+   "id": "bir-rdo-1-ilocos-norte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 2, Ilocos Sur",
+   "type": "rdo",
+   "address": "Quirino Boulevard, Zone 5, Bantay, Ilocos Sur",
+   "phones": [
+    "(077) 644-0574",
+    "(077) 644-5737",
+    "(077) 722-1655",
+    "(077) 722-16-56"
+   ],
+   "emails": [
+    {
+     "email": "rdo_2css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Ilocos Sur.",
+   "place": "ilocos-sur",
+   "id": "bir-rdo-2-ilocos-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 3, La Union",
+   "type": "rdo",
+   "address": "2nd Floor, Manna Mall, Pagdaraoan, City of San Fernando, La Union",
+   "phones": [
+    "(072) 607-1819",
+    "(072) 607-1664",
+    "(072) 607-4256",
+    "(072) 607-4218"
+   ],
+   "emails": [
+    {
+     "email": "rdo_3css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of La Union.",
+   "place": "la-union",
+   "id": "bir-rdo-3-la-union"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 4, Central Pangasinan",
+   "type": "rdo",
+   "address": "Ground Floor BIR Building, MacArthur Highway, San Miguel, Calasiao, Pangasinan",
+   "phones": [
+    "(075) 522-81-18",
+    "(075) 529-52-19"
+   ],
+   "emails": [
+    {
+     "email": "rdo_4css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 14 Municipalities: Dagupan City, San Carlos City, Alcala, Basista, Bautista, Bayambang, Calasiao, Laoac, Malasiqui, Manaoag, Mangaldan, Mapandan, San Fabian, San Jacinto, Santa Barbara, and Urbiztondo.",
+   "place": "pangasinan",
+   "id": "bir-rdo-4-central-pangasinan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 5, West Pangasinan",
+   "type": "rdo",
+   "address": "BIR Building, Barangay Palamis St, Alaminos City",
+   "phones": [
+    "(075)632-44-28",
+    "(075) 632-44-93",
+    "(075) 632-43-73",
+    "(075) 632-44-92"
+   ],
+   "emails": [
+    {
+     "email": "rdo_5css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 15 Municipalities: Alaminos City, Agno, Aguilar, Anda, Bani, Binmaley, Bolinao, Bugallon, Burgos, Dasol, Infanta, Labrador, Lingayen, Mabini, Mangatarem, and Sual.",
+   "place": "pangasinan",
+   "id": "bir-rdo-5-west-pangasinan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 6, East Pangasinan",
+   "type": "rdo",
+   "address": "BIR Bldg., McArthur Highway, Brgy. Anonas, Urdaneta City Pangasinan 2428",
+   "phones": [
+    "(075) 600-38-78",
+    "(075) 600-38-77",
+    "(075) 600-38-80"
+   ],
+   "emails": [
+    {
+     "email": "rdo_6css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 15 Municipalities: Urdaneta City, Asingan, Balungao, Binalonan, Natividad, Pozorubbio, Rosales, San Manuel, San Nicolas, San Quintin, Sison, Sta. Maria, Sto. Tomas, Tayug, Umingan, and Villasis.",
+   "place": "pangasinan",
+   "id": "bir-rdo-6-east-pangasinan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 7, Abra",
+   "type": "rdo",
+   "address": "1st and 2nd Floors Judge Ramon B. Berjamin, Sr. Building, La Zala corner Penarubbia Streets, Zone 4, Bangued, Abra",
+   "phones": [
+    "(074) 617-2791",
+    "(074) 617-2784"
+   ],
+   "emails": [
+    {
+     "email": "rdo_7css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Abra.",
+   "place": "abra",
+   "id": "bir-rdo-7-abra"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 8, Baguio City",
+   "type": "rdo",
+   "address": "69 Leonard Wood Road, Baguio City",
+   "phones": [
+    "(074) 443-58-50",
+    "(074) 304-14-99",
+    "(074) 442-2328",
+    "(074) 619-9433"
+   ],
+   "emails": [
+    {
+     "email": "rdo_8css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Baguio City.",
+   "place": "benguet",
+   "id": "bir-rdo-8-baguio-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 9, Benguet",
+   "type": "rdo",
+   "address": "JC-061-1 Moises Lubos Building, Km. 5, Central Pico, La Trinidad Benguet",
+   "phones": [
+    "(074) 442-30-61",
+    "(074)422-10-42"
+   ],
+   "emails": [
+    {
+     "email": "rdo_9css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 13 Municipalities: Atok, Bakun, Bokod, Buguias, Itogon, Kabayan, Kapangan, Kibungan, La Trinidad, Mankayan, Sablan, Tuba, and Tublay.",
+   "place": "benguet",
+   "id": "bir-rdo-9-benguet"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 10, Mountain Province",
+   "type": "rdo",
+   "address": "3rd Floor Bontoc Municipal Capitol, Poblacion, Bontoc, Mt. Province",
+   "phones": [
+    "074-604-03-96"
+   ],
+   "emails": [
+    {
+     "email": "rdo_10css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Mountain Province.",
+   "place": "mountain-province",
+   "id": "bir-rdo-10-mountain-province"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 11, Kalinga and Apayao",
+   "type": "rdo",
+   "address": "BIR Bldg. Hilltop, Bulanao, Tabuk City",
+   "phones": [
+    "0999-994-5433",
+    "0920-227-4523"
+   ],
+   "emails": [
+    {
+     "email": "rdo_11css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Kalinga and Apayao (with sub-office in Apayao).",
+   "place": "kalinga",
+   "id": "bir-rdo-11-kalinga-and-apayao"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 12, Ifugao",
+   "type": "rdo",
+   "address": "2nd Floor, JDT Building, Inguiling Drive, Lagawe, Ifugao",
+   "phones": [
+    "0966-2571747"
+   ],
+   "emails": [
+    {
+     "email": "rdo_12css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Ifugao",
+   "place": "ifugao",
+   "id": "bir-rdo-12-ifugao"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 13, Cagayan and Batanes",
+   "type": "rdo",
+   "address": "BIR Regional Office Building, No. 11 Pagayaya Road, Govt. Center Carig Sur, Tuguegarao City",
+   "phones": [
+    "(078) 377-00-28",
+    "(078) 377-15-05"
+   ],
+   "emails": [
+    {
+     "email": "rdo_13css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Cagayan and Batanes.",
+   "place": "cagayan",
+   "id": "bir-rdo-13-cagayan-and-batanes"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 14, Nueva Vizcaya",
+   "type": "rdo",
+   "address": "BIR Building, Capitol Compound, Bayombong, Nueva Viscaya",
+   "phones": [
+    "(078) 392-17-89"
+   ],
+   "emails": [
+    {
+     "email": "rdo_14css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Nueva Vizcaya.",
+   "place": "nueva-vizcaya",
+   "id": "bir-rdo-14-nueva-vizcaya"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 15, Isabela",
+   "type": "rdo",
+   "address": "BIR Building, Barangay Magsaysay, Naguilian, Isabela",
+   "phones": [
+    "(078) 652-5675",
+    "(078) 652-5673",
+    "078-652-5673"
+   ],
+   "emails": [
+    {
+     "email": "rdo_15css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Isabela.",
+   "place": "isabela",
+   "id": "bir-rdo-15-isabela"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 16, Quirino",
+   "type": "rdo",
+   "address": "BIR Building, Brgy. Marcos, Cabarroguis, Quirino",
+   "phones": [
+    "0917-819-7192"
+   ],
+   "emails": [
+    {
+     "email": "rdo_16css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Quirino.",
+   "place": "quirino",
+   "id": "bir-rdo-16-quirino"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 17A, South Tarlac",
+   "type": "rdo",
+   "address": "BIR Building, Macabulos Drive, San Roque, Tarlac City",
+   "phones": [
+    "(045) 982-24-28",
+    "(045) 982-13-49",
+    "(045) 982-1349",
+    "(045) 491-8925"
+   ],
+   "emails": [
+    {
+     "email": "rdo_17acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 6 Municipalities: Tarlac City, Bamban, Capas, Concepcion, La Paz, San Jose, and Victoria.",
+   "place": "tarlac",
+   "id": "bir-rdo-17a-south-tarlac"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 17B, North Tarlac",
+   "type": "rdo",
+   "address": "2nd Floor Level Magic Star Mall, M.H. Del Pilar Street., Brgy. Poblacion Norte, Paniqui, Tarlac",
+   "phones": [
+    "(045) 491-56-97",
+    "(045) 925-7298"
+   ],
+   "emails": [
+    {
+     "email": "rdo_17bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 11 Municipalities: Anao, Camiling, Gerona, Mayantoc, Moncada, Paniqui, Pura, Ramos, San Clemente, San Manuel, and Sta. Ignacia.",
+   "place": "tarlac",
+   "id": "bir-rdo-17b-north-tarlac"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 18, Zambales",
+   "type": "rdo",
+   "address": "3rd Floor, YBC Building, Rizal Avenue, East Tapinac, Olongapo City",
+   "phones": [
+    "(047) 222-68-63",
+    "(047) 222-68-65"
+   ],
+   "emails": [
+    {
+     "email": "rdo_18css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Zambales",
+   "place": "zambales",
+   "id": "bir-rdo-18-zambales"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 19, Subic Bay Freeport Zone",
+   "type": "rdo",
+   "address": "BIR Bldg., Burgos St cor. Samson Rd, Subic Bay Freeport Zone",
+   "phones": [
+    "(047) 252-37-47",
+    "(047) 252-37-27",
+    "(047) 252-3747",
+    "(047) 252-3267"
+   ],
+   "emails": [
+    {
+     "email": "rdo_19css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the Subic Bay Freeport Zone.",
+   "place": "zambales",
+   "id": "bir-rdo-19-subic-bay-freeport-zone"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 20, Bataan",
+   "type": "rdo",
+   "address": "3rd Flr, Galeria Victoria, JP Rizal, Poblacion, Balanga City, Bataan",
+   "phones": [
+    "(047)633-5915",
+    "(047) 237-2697",
+    "(047) 237-0800",
+    "(047) 633-5915"
+   ],
+   "emails": [
+    {
+     "email": "rdo_20css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Bataan.",
+   "place": "bataan",
+   "id": "bir-rdo-20-bataan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 21A, North Pampanga",
+   "type": "rdo",
+   "address": "RDO 21A Building, BIR Complex, Mc Arthur Highway, Sindalan, City of San Fernado, Pampanga",
+   "phones": [
+    "(045) 598-2847",
+    "(045) 598-2835",
+    "(045) 598-2842",
+    "(045) 5982851"
+   ],
+   "emails": [
+    {
+     "email": "rdo_21acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 3 Municipalities: Angeles City, Mabalacat City, Arayat, Magalang and Porac.",
+   "place": "pampanga",
+   "id": "bir-rdo-21a-north-pampanga"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 21B, South Pampanga",
+   "type": "rdo",
+   "address": "RDO 21B Building, BIR Complex Sindalan, City San Fernando, Pampanga",
+   "phones": [
+    "(045) 598-2866",
+    "(045) 598-2854",
+    "(045) 598-2861",
+    "(045) 598-2868"
+   ],
+   "emails": [
+    {
+     "email": "rdo_21bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 16 Municipalities: San Fernando City, Apalit, Bacolor, Candaba, Floridablanca, Guagua, Lubao, Macabebe, Masantol, Mexico, Minalin, San Luis, San Simon, Sasmuan, Sta. Ana, Sta. Rita, and Sto. Tomas.",
+   "place": "pampanga",
+   "id": "bir-rdo-21b-south-pampanga"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 21C, Clark Freeport and Special Economic Zone",
+   "type": "rdo",
+   "address": "3/F Stotsenberg Medical Center Bldg., Emilio jacinto cor Ninoy Aquino Ave., Clark Freeport Zone, Pampanga",
+   "phones": [
+    "(045) 599-8468",
+    "(045) 599-8466",
+    "(045) 599-8467",
+    "(045) 599-8465"
+   ],
+   "emails": [
+    {
+     "email": "rdo_21ccss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Covers the lands occupied by the Clark military reservations and its contiguous extensions, located within the territorial jurisdiction of Angeles City, municipalities of Mabalacat and Porac, Province of Pampanga, and the municipalities of Capas and Bamban, Province of Tarlac.",
+   "place": "pampanga",
+   "id": "bir-rdo-21c-clark-freeport-and-special-economic-zone"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 22, Aurora",
+   "type": "rdo",
+   "address": "Burgos Ext., Barangay Suklayin, Baler Aurrora",
+   "phones": [
+    "(042) 724-01-74"
+   ],
+   "emails": [
+    {
+     "email": "rdo_22css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Aurora.",
+   "place": "aurora",
+   "id": "bir-rdo-22-aurora"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 23A, North Nueva Ecija",
+   "type": "rdo",
+   "address": "Maestrang Kikay, Talavera Population, Nueva Ecija",
+   "phones": [
+    "044) 486-9981",
+    "(044) 486-9981",
+    "(044) 486-9982"
+   ],
+   "emails": [
+    {
+     "email": "rdo_23acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 15 Municipalities: Muñoz City, San Jose City, Aliaga, Carranglan, Cuyapo, Guimba, Licab, Llanera, Lupao, Nampicuan, Pantabangan, Quezon, Rizal, Sto.Domingo, Talavera, Talugtug, and Zaragoza.",
+   "place": "nueva-ecija",
+   "id": "bir-rdo-23a-north-nueva-ecija"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 23B, South Nueva Ecija",
+   "type": "rdo",
+   "address": "Maharlika Highway, Sumacab Sur, Cabanatuan City, Nueva Ecija",
+   "phones": [
+    "(044) 464-78-96",
+    "(044) 600-07-47",
+    "(044)951-50-09",
+    "(044) 4647-78-59"
+   ],
+   "emails": [
+    {
+     "email": "rdo_23bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 3 Cities and 12 Municipalities: Cabanatuan City, Gapan City, Palayan City, Bongabon, Cabiao, Gabaldon, General Natividad, General Tinio, Jaen, Laur, Peñaranda, San Antonio, San Isidro, San Leonardo and Sta. Rosa.",
+   "place": "nueva-ecija",
+   "id": "bir-rdo-23b-south-nueva-ecija"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 24, Valenzuela City",
+   "type": "rdo",
+   "address": "ARCA North Center Annex I Bldg. # 286, Brgy. McArthur Highway, Karuhatan, Valenzuela City",
+   "phones": [
+    "(02) 8291-89-07",
+    "0962-5674941",
+    "(02) 8292-14-70",
+    "(02) 8292-14-86"
+   ],
+   "emails": [
+    {
+     "email": "rdo_24css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Valenzuela City.",
+   "place": "valenzuela",
+   "id": "bir-rdo-24-valenzuela-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 25A, West Bulacan",
+   "type": "rdo",
+   "address": "Balagtas Bypass Road, Barangay Tiaong, Guiguinto, Bulacan",
+   "phones": [
+    "(044) 670-16-12",
+    "(044) 670-24-02"
+   ],
+   "emails": [
+    {
+     "email": "rdo_25acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised 1 City and 12 Municipalities: Malolos City, Balagtas, Baliuag, Bocaue, Bulacan, Bustos, Calumpit, Guiguinto, Hagonoy, Pandi, Paombong, Plaridel, and Pulilan.",
+   "place": "bulacan",
+   "id": "bir-rdo-25a-west-bulacan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 25B, East Bulacan",
+   "type": "rdo",
+   "address": "Balagtas Bypass Road, Barangay Tiaong, Guiguinto, Bulacan",
+   "phones": [
+    "(044) 641-5698",
+    "(044) 641-0449",
+    "(044)641-1352",
+    "(044)641-2931"
+   ],
+   "emails": [
+    {
+     "email": "rdo_25bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 9 Municipalities: Meycauayan City, San Jose del Monte City, Angat, Doña Remedios Trinidad, Marilao, Norzagaray, Obando, San Ildefonso, San Miguel, San Rafael and Santa Maria.",
+   "place": "bulacan",
+   "id": "bir-rdo-25b-east-bulacan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 26, Malabon City and Navotas City",
+   "type": "rdo",
+   "address": "5th Floor Fishermall- Malabon, C4 Road, Longos, Malabon City, Malabon",
+   "phones": [
+    "(02) 8285-18-25",
+    "(02) 8285-18-78",
+    "(02) 8285-18-32",
+    "(02) 8470-94-26"
+   ],
+   "emails": [
+    {
+     "email": "rdo_26css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Malabon City and Navotas City.",
+   "place": "malabon",
+   "id": "bir-rdo-26-malabon-city-and-navotas-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 27, Caloocan City",
+   "type": "rdo",
+   "address": "BIR Regional Office No. 140 EDSA, Barrio Calaanan, Caloocan City, Metro Manila",
+   "phones": [
+    "(02) 8364-72-32",
+    "8364-28-69",
+    "8367-42-13",
+    "(02) 8367-39-41"
+   ],
+   "emails": [
+    {
+     "email": "rdo_27css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Caloocan City.",
+   "place": "caloocan",
+   "id": "bir-rdo-27-caloocan-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 29, Tondo-San Nicolas",
+   "type": "rdo",
+   "address": "15th & 16th Floors, 1439 Century Peak Tower, M. Adriatico St. cor. Sta. Monica St., Brgy. 669, Ermita, Manila 1000",
+   "phones": [
+    "0917-1709024",
+    "0961-8427313",
+    "(02)8567-42-87",
+    "0927-647-0098"
+   ],
+   "emails": [
+    {
+     "email": "rdo_29css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 1-20; Barangays 25-26; Barangays 28-112; Barangays 116-205; Barangays 213-218; Barangays 221-222; Barangays 227-248; Barangays 268-276 and Barangays 281-286.",
+   "place": "manila",
+   "id": "bir-rdo-29-tondo-san-nicolas"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 30, Binondo",
+   "type": "rdo",
+   "address": "16th & 17th Floors, Century Peak Tower, Adriatico St. corner Sta. Monica St., Barangay 669 Zone 72, Ermita, Manila",
+   "phones": [
+    "(02) 8567-42-68",
+    "(02) 8567-42-67",
+    "8-567-4268",
+    "09560620-135"
+   ],
+   "emails": [
+    {
+     "email": "rdo_30css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 287-296.",
+   "place": "manila",
+   "id": "bir-rdo-30-binondo"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 31, Sta. Cruz",
+   "type": "rdo",
+   "address": "18th & 19th Floors, Century Peak Tower, Adriatico St. corner Sta. Monica St., Barangay 669 Zone 72, Ermita, Manila",
+   "phones": [
+    "(02) 8518-06-58",
+    "(02) 8518-06-59",
+    "(02) 8518-06-53"
+   ],
+   "emails": [
+    {
+     "email": "rdo_31css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 206-212; Barangays 219-220; Barangays 223-226; Barangays 249-267; Barangays 297-305 and Barangays 310-382.",
+   "place": "manila",
+   "id": "bir-rdo-31-sta-cruz"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 32, Quiapo-Sampaloc-San Miguel-Sta. Mesa",
+   "type": "rdo",
+   "address": "19th & 20th Floors, Century Peak Tower, Adriatico St. corner Sta. Monica St., Barangay 669 Zone 72, Ermita, Manila",
+   "phones": [
+    "(02) 8518-08-14",
+    "(02) 8567-41-51",
+    "8158-0814",
+    "09613780616"
+   ],
+   "emails": [
+    {
+     "email": "rdo_32css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 306-309 and Barangays 383-648.",
+   "place": "manila",
+   "id": "bir-rdo-32-quiapo-sampaloc-san-miguel-sta-mesa"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 33, Intramuros-Ermita-Malate",
+   "type": "rdo",
+   "address": "11th & 12th Century Peak Tower, Adriatico St. corner Sta. Monica St., Brgy. 669 Zone 72, Ermita, Manila",
+   "phones": [
+    "(02) 8567-39-70",
+    "(02) 8567-42-60",
+    "8567-3609",
+    "8567-3969"
+   ],
+   "emails": [
+    {
+     "email": "rdo_33css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 649-660; Barangays 666-670; Barangays 675-676 and Barangays 688-730.",
+   "place": "manila",
+   "id": "bir-rdo-33-intramuros-ermita-malate"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 34, Paco-Pandacan-Sta. Ana-San Andres",
+   "type": "rdo",
+   "address": "21st and 22nd Floors, Century Peak Tower, Adriatico St. corner Sta. Monica St., Barangay 669 Zone 72, Ermita, Manila",
+   "phones": [
+    "(02) 8518-09-10",
+    "(02) 8567-41-50",
+    "(02) 8518-0910",
+    "(02) 8518-0907"
+   ],
+   "emails": [
+    {
+     "email": "rdo_34css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays 661-664, Barangays 671-687 and Barangays 731-905.",
+   "place": "manila",
+   "id": "bir-rdo-34-paco-pandacan-sta-ana-san-andres"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 36, Palawan",
+   "type": "rdo",
+   "address": "FD Bldg. Cor. H. Mendoza cor. Carandang St. Brgy. Manggahan, Puerto Puerto Princesa City, Palawan",
+   "phones": [
+    "0919-280-6567",
+    "0995-180-1822",
+    "0927-608-8900",
+    "0921-841-6447"
+   ],
+   "emails": [
+    {
+     "email": "rdo_36css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of the entire island province of Palawan.",
+   "place": "palawan",
+   "id": "bir-rdo-36-palawan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 28, Novaliches",
+   "type": "rdo",
+   "address": "G/F to 5th Floor BDI Building, Lot 35, Blk 167 Commonwealth Ave. Brgy. North Fairview, Quezon City, Zip Code No. 1121",
+   "phones": [
+    "(02) 8929-7380",
+    "0945-1075095",
+    "0927-7733208",
+    "0945-1075112"
+   ],
+   "emails": [
+    {
+     "email": "rdo_28css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Bagbag, Bagong Silangan, Batasan Hills, Capri, Commowealth, Culiat, Fairview, Greater Lagro, Gulod, Holy Spirit, Kaligayahan, Matandang Balara, Nagkaisang Nayon, New Era, North Fairview, Novaliches Proper, Paong Putik Proper, Pasong Tamo, Payatas, San Agustin, San Bartolome, Sta. Lucia, Sta. Monica, Sauyo, Talipapa and Tandang Sora.",
+   "place": "quezon-city",
+   "id": "bir-rdo-28-novaliches"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 38, North Quezon City",
+   "type": "rdo",
+   "address": "5th Floor (Roof Deck) Fisher Mall, Fernando Poe, Jr. Ave. cor. Quezon Ave., Brgy. Sta. Cruz, Quezon City, Zip Code No. 1104",
+   "phones": [
+    "(02)8928-2367",
+    "(02)8929-0264",
+    "(02)8928-1551",
+    "(02)8927-6204"
+   ],
+   "emails": [
+    {
+     "email": "rdo_38css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Alicia, Apolonio Samson, Baesa, Bagong Pag-asa, Bahay Toro, Balingasa, Balong Bato, Bungad, Damar, Damayan, Del Monte, Katipunan, Lourdes, Maharlika, Manresa, Mariblo, Masambong, N.S. Amoranto, Nayong Kanluran, Paang Bundok, Pagibig sa Nayon, Paltok, Paraiso, Phil-Am, Project 6, Ramon Magsaysay, Salvacion, San Antonio, San Isidro Labrador, San Jose, Sangandaan, Sienna, St. Peter, Sta. Cruz, Sta. Teresita, Sto. Cristo, Sto. Domingo, Talayan, Unang Sigaw, Vasra, Veterans Village, and West Triangle.",
+   "place": "quezon-city",
+   "id": "bir-rdo-38-north-quezon-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 39, South Quezon City",
+   "type": "rdo",
+   "address": "4th to 7th Floor, 1424 Coher Center Bldg., Quezon Avenue, Q.C.",
+   "phones": [
+    "(02) 8373-3762",
+    "(02) 8372-75-86",
+    "(02) 8372-75-89",
+    "(02) 8372-75-87"
+   ],
+   "emails": [
+    {
+     "email": "rdo_39css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Botocan, Central, Damayang Lagi, Don Manuel, Dona Aurora, Dona Imelda, Dona Josefa, Kalusugan, Kamuning, Kristong Hari, Krus na Ligas, Laging Handa, Loyola Heights, Malaya, Mariana, Obrero, Old Capitol Site, Paligsahan, Pansol, Pinyahan, Roxas, Sacred Heart, San Isidro, San Vicente, Santol, Sikatuna, South Triangle, Sto. Nino, Tatalon, Teachers Village East, Teachers Village West, UP Campus and UP Village.",
+   "place": "quezon-city",
+   "id": "bir-rdo-39-south-quezon-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 40, Cubao",
+   "type": "rdo",
+   "address": "5th Floor (Roof Deck) Fisher Mall, Fernando Poe, Jr. Ave. cor. Quezon Ave., Brgy. Sta. Cruz, Quezon City, Zip Code No. 1104",
+   "phones": [
+    "(02)8863-40-74",
+    "(02) 8863-41-38",
+    "(02) 8863-40-89",
+    "(02) 8863-40-77"
+   ],
+   "emails": [
+    {
+     "email": "rdo_40css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Amihan, Bagong Lipunan ng Crame, Bagumbayan, Bagumbuhay, Bayanihan, Blue Ridge A, Blue Ridge B, Camp Aguinaldo, Claro (Quirino 3-B), Dioquino Zobel, Duyan-Duyan, E. Rodriguez, East Kamias, Escopa I to IV, Horseshoe, Immaculate Conception, Kaunlaran, Libis, Mangga, Marilag, Masagana, Milagrosa, Pinagkaisahan, Quirion 2-A, 2-B, 2-C and 3-A, San Martin de Porres, San Roque, Silangan, Socorro, St. Ignatius, Tagumpay, Ugong Norte, Valencia, Villa Maria Clara, West Kamias and White Plains.",
+   "place": "quezon-city",
+   "id": "bir-rdo-40-cubao"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 41, Mandaluyong City",
+   "type": "rdo",
+   "address": "2nd Floor, Shaw Center Mall, Shaw Blvd. cor. Nueve de Pebrero, Brgy. Addition Hills, Mandaluyong City, Metro Manila, 1550",
+   "phones": [
+    "(02) 8531-51-99",
+    "(02)8532-5317",
+    "8531-0337",
+    "8531-0663"
+   ],
+   "emails": [
+    {
+     "email": "rdo_41css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Mandaluyong City.",
+   "place": "mandaluyong",
+   "id": "bir-rdo-41-mandaluyong-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 42, San Juan City",
+   "type": "rdo",
+   "address": "9th Floor, GH Tower, Greenhills Shopping Center, San Juan City",
+   "phones": [
+    "(02) 8635-41-13",
+    "(02) 8634-06-43",
+    "02-7756-4230"
+   ],
+   "emails": [
+    {
+     "email": "rdo_42css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of San Juan City.",
+   "place": "san-juan",
+   "id": "bir-rdo-42-san-juan-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 43, Pasig City",
+   "type": "rdo",
+   "address": "Unit 504 & 506, 5th Floor, Estancia East Wing Building, Meralco Avenue, capitol Commons, Pasig City",
+   "phones": [
+    "02-8898-4500",
+    "0976-321-2712"
+   ],
+   "emails": [
+    {
+     "email": "rdo_43css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Pasig City.",
+   "place": "pasig",
+   "id": "bir-rdo-43-pasig-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 45, North Rizal and Marikina City",
+   "type": "rdo",
+   "address": "2nd and 3rd Floor, Xentro Mall Building 2, Sumulong Highway, Barangay Mambugan, Antipolo City",
+   "phones": [
+    "(02) 8247-5180"
+   ],
+   "emails": [
+    {
+     "email": "rdo_45css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Marikina City and the municipalities of Antipolo, Rodriguez (formerly Montalban), San Mateo and Teresa in Rizal Province.",
+   "place": "rizal",
+   "id": "bir-rdo-45-north-rizal-and-marikina-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 46, South Rizal",
+   "type": "rdo",
+   "address": "3rd Floor Sta. Lucia Business Center, Marcos Highway corner Felix Avenue, Cainta, Rizal",
+   "phones": [
+    "(02)8-555-13-46",
+    "(02) 8-555-17-39",
+    "(02)8-555-14-83",
+    "(02) 8-523-23-78"
+   ],
+   "emails": [
+    {
+     "email": "rdo_46css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 10 Municipalities: Angono, Baras, Binangonan, Cainta, Cardona, Jala-jala, Morong, Pilillia, Tanay and Taytay in Rizal Province.",
+   "place": "rizal",
+   "id": "bir-rdo-46-south-rizal"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 47, East Makati City",
+   "type": "rdo",
+   "address": "28th Floor, Exportbank Plaza cor. Chino Roces and Sen. Gil Puyat Avenue, Makati City",
+   "phones": [
+    "(02) 5-310-55-94",
+    "(02)8-524-08-41",
+    "+63 960 5663115",
+    "+63 955 3711013"
+   ],
+   "emails": [
+    {
+     "email": "rdo_47css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangay San Lorenzo including Legazpi Village.",
+   "place": "makati",
+   "id": "bir-rdo-47-east-makati-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 48, West Makati City",
+   "type": "rdo",
+   "address": "34th Floor, Exportbank Plaza cor. Chino Roces and Sen. Gil Puyat Avenue, Makati City",
+   "phones": [
+    "(02) 5-310-55-99",
+    "(02) 8-556-6351",
+    "0960-9284177",
+    "0915-2245596"
+   ],
+   "emails": [
+    {
+     "email": "rdo_48css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Bangkal, Magallanes, Palanan, Pio del Pilar and San Isidro.",
+   "place": "makati",
+   "id": "bir-rdo-48-west-makati-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 49, North Makati City",
+   "type": "rdo",
+   "address": "31st Floor, Exportbank Plaza cor. Chino Roces and Sen. Gil Puyat Avenue, Makati City",
+   "phones": [
+    "(02) 5-310-55-92",
+    "(02) 8-556-63-50"
+   ],
+   "emails": [
+    {
+     "email": "rdo_49css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Bel-Air I-4, (execpt Salcedo Village), Carmona, Guadalupe Viejo, Kasilawan, La Paz, Olympia, Poblacion (including Palm Village and San Miguel Village), San Antonio, Singkamas, Sta. Cruz, Tejeros and Valenzuela.",
+   "place": "makati",
+   "id": "bir-rdo-49-north-makati-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 50, South Makati City",
+   "type": "rdo",
+   "address": "30th Floor, Exportbank Plaza cor. Chino Roces and Sen. Gil Puyat Avenue, Makati City",
+   "phones": [
+    "(02) 5-310-55-90",
+    "(02) 8-556-62-05"
+   ],
+   "emails": [
+    {
+     "email": "rdo_50css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Salcedo Village and Barangays Dasmarinas, Forbes Park, Guadalupe Nuevo, Pinagkaisahan, and Urdaneta.",
+   "place": "makati",
+   "id": "bir-rdo-50-south-makati-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 44, Taguig City and Pateros",
+   "type": "rdo",
+   "address": "2nd Floor One Campus Place, Tower A, Campus Ave., Mckinley Hill, Brgy. Pinagsama, Taguig City",
+   "phones": [
+    "(02) 8856-58-00",
+    "(02)8856-09-58",
+    "(02) 8856-5800"
+   ],
+   "emails": [
+    {
+     "email": "rdo_44css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Taguig City and the Municipality of Pateros.",
+   "place": "taguig",
+   "id": "bir-rdo-44-taguig-city-and-pateros"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 51, Pasay City",
+   "type": "rdo",
+   "address": "17th Floor Trium Square Building, Sen. Gil J. Puyat Avenue corner Leveriza St., Brgy. 37, Pasay City",
+   "phones": [
+    "(02)8556-8149",
+    "(02) 8556-8150",
+    "(02) 8556-8151",
+    "(02) 8556-8152"
+   ],
+   "emails": [
+    {
+     "email": "rdo_51css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Pasay City.",
+   "place": "pasay",
+   "id": "bir-rdo-51-pasay-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 52, Parañaque City",
+   "type": "rdo",
+   "address": "BIR Building, Dr. A. Santos Avenue corner Schilling St. Brgy. San Dionisio, Parañaque City",
+   "phones": [
+    "(02) 8829-4411",
+    "(02) 8829-21-35",
+    "(02) 8846-00-18",
+    "(02) 8829-88-44"
+   ],
+   "emails": [
+    {
+     "email": "rdo_52css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Parañaque City.",
+   "place": "paranaque",
+   "id": "bir-rdo-52-paranaque-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 53A, Las Piñas City",
+   "type": "rdo",
+   "address": "9th Floor One Townsquare Place, Alabang-Zapote Road, Almanza Uno, Las Piñas City",
+   "phones": [
+    "(02) 8860-9710"
+   ],
+   "emails": [
+    {
+     "email": "rdo_53acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Las Piñas City.",
+   "place": "las-pinas",
+   "id": "bir-rdo-53a-las-pinas-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 53B, Muntinlupa City",
+   "type": "rdo",
+   "address": "12th Floor, One Trium Tower, 6324 Filinvest Avenue, Palm District, Filinvest City, Alabang, Muntinlupa City",
+   "phones": [
+    "(02) 8556-01-76",
+    "(02) 8856-1223",
+    "(02)8856-03-54",
+    "(02) 8856-4096"
+   ],
+   "emails": [
+    {
+     "email": "rdo_53bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Muntinlupa City.",
+   "place": "muntinlupa",
+   "id": "bir-rdo-53b-muntinlupa-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 35, Romblon",
+   "type": "rdo",
+   "address": "2 / f, Fernandez Building, Brgy. Tabing Dagat, Odiongan, Romblon (Island District)",
+   "phones": [
+    "(042) 567-21-91",
+    "(042) 567-21-90"
+   ],
+   "emails": [
+    {
+     "email": "rdo_35css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Romblon.",
+   "place": "romblon",
+   "id": "bir-rdo-35-romblon"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 37, Occidental Mindoro",
+   "type": "rdo",
+   "address": "Zapeda Building Liboro ST., Brgy Poblacion IV, San Jose, Occidental Mindoro (Island District)",
+   "phones": [
+    "(043) 732-16-78"
+   ],
+   "emails": [
+    {
+     "email": "rdo_37css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Occidental Mindoro.",
+   "place": "occidental-mindoro",
+   "id": "bir-rdo-37-occidental-mindoro"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 54A, East Cavite",
+   "type": "rdo",
+   "address": "Indang Road, Barangay Luciano, Trece Martires, Cavite City",
+   "phones": [
+    "0968-6267989",
+    "0969-5152175",
+    "0968-7039930",
+    "0968-7039931"
+   ],
+   "emails": [
+    {
+     "email": "rdo_54acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 4 Cities and 8 Municipalities: Dasmariñas City, Imus City, Tagaytay City, Trece Martires City, Alfonso, Amadeo, Carmona, Gen. Mariano Alvarez, Gen. Aguinaldo, Indang, Mendez, and Silang.",
+   "place": "cavite",
+   "id": "bir-rdo-54a-east-cavite"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 54B, West Cavite",
+   "type": "rdo",
+   "address": "Ground Floor, Local Mall, Centennial Road, Magdalo Potol, Kawit, Cavite",
+   "phones": [
+    "(046) 434-09-12",
+    "(046) 434-09-17",
+    "(046) 458-45-54",
+    "(046) 458-42-36"
+   ],
+   "emails": [
+    {
+     "email": "rdo_54bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 3 Cities and 8 Municipalities: Bacoor City, Cavite City, Gen. Trias City, Kawit, Magallanes, Maragondon, Naic, Noveleta, Rosario, Tanza, and Ternate.",
+   "place": "cavite",
+   "id": "bir-rdo-54b-west-cavite"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 58, West Batangas",
+   "type": "rdo",
+   "address": "BIR Building, Hilltop Road, Brgy. Kumintang Ibaba, Batangas City, batangas",
+   "phones": [
+    "(043) 487-0621",
+    "(043)-487-0616",
+    "0956-486-4516",
+    "0956-486-4515"
+   ],
+   "emails": [
+    {
+     "email": "rdo_58css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 14 Municipalities: Batangas City, Balayan, Bauan, Calaca, Calatagan, Lemery, Lian, Lobo, Mabini, Nasugbu, San Luis, San Pacual, Taal, Tingloy, and Tuy.",
+   "place": "batangas",
+   "id": "bir-rdo-58-west-batangas"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 59, East Batangas",
+   "type": "rdo",
+   "address": "BIR Building, Barangay Marawoy, Lipa City",
+   "phones": [
+    "(043) 756-38-06",
+    "(043) 756-24-54",
+    "(043) 333-94-43",
+    "(043) 757-26-57"
+   ],
+   "emails": [
+    {
+     "email": "rdo_59css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 17 Municipalities: Lipa City, Tanauan City, Agoncillo, Alitagtag, Balete, Cuenca, Ibaan, Laurel, Malvar, Mataas na Kahoy, Padre Garcia, Rosario, San Jose, San Juan, San Nicolas, Sta. Teresita, Sto. Tomas, Talisay, and Taysan.",
+   "place": "batangas",
+   "id": "bir-rdo-59-east-batangas"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 63, Oriental Mindoro",
+   "type": "rdo",
+   "address": "Dolce Casa Tawiran Calapan City",
+   "phones": [
+    "(043) 288-61-14",
+    "(043) 288-60-03",
+    "(043) 288-60-44"
+   ],
+   "emails": [
+    {
+     "email": "rdo_63css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Oriental Mindoro.",
+   "place": "oriental-mindoro",
+   "id": "bir-rdo-63-oriental-mindoro"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 55, East Laguna",
+   "type": "rdo",
+   "address": "BIR Regional Office Building Barangay San Nicolas Maharlika Hi-way, San Pablo City",
+   "phones": [
+    "(049) 562-09-18",
+    "(049) 559-16-05"
+   ],
+   "emails": [
+    {
+     "email": "rdo_55css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 18 Municipalities: San Pablo City, Alaminos, Cavinti, Famy, Kalayaan, Liliw, Luisiana, Lumban, Mabitac, Magdalena, Majayjay, Nagcarlan, Paete, Pagsanjan, Pakil, Pangil, Rizal, Siniloan and Sta. Maria.",
+   "place": "laguna",
+   "id": "bir-rdo-55-east-laguna"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 56, Central Laguna",
+   "type": "rdo",
+   "address": "RP Bldg. cor. M.H. del Pilar cor J.P. Rizal, Brgy 6, Calamba City",
+   "phones": [
+    "(049) 545-14-24"
+   ],
+   "emails": [
+    {
+     "email": "rdo_56css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 6 Municipalities: Calamba City, Bay, Calauan, Los Baños, Pila, Sta. Cruz, and Victoria.",
+   "place": "laguna",
+   "id": "bir-rdo-56-central-laguna"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 57, West Laguna",
+   "type": "rdo",
+   "address": "2nd Floor Umbria Commercial Center, National Road, Tulay Bato, Brgy. San Antonio, Binan City",
+   "phones": [
+    "(049) 511-97-97",
+    "(049) 511-90-10"
+   ],
+   "emails": [
+    {
+     "email": "rdo_57css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 4 Cities: Biñan, Cabuyao, San Pedro, and Sta. Rosa.",
+   "place": "laguna",
+   "id": "bir-rdo-57-west-laguna"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 60, North Quezon",
+   "type": "rdo",
+   "address": "LGCTI, Ilayang Dupay, Lucena City",
+   "phones": [
+    "(042) 710-32-68",
+    "(042) 373-78-07"
+   ],
+   "emails": [
+    {
+     "email": "rdo_60css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 17 Municipalities: Lucena City, Tayabas City, Burdeos, Candelaria, Dolores, General Nakar, Infanta, Jumalig, Lucban, Mauban, Pagbilao, Panukulan, Patnanungan, Polillo, Real, Sampaloc, San Antonio, Sariaya, and Tiaong.",
+   "place": "quezon",
+   "id": "bir-rdo-60-north-quezon"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 61, South Quezon",
+   "type": "rdo",
+   "address": "Bayanihan Bank, Inc. Bldg. Brgy. Mabini, Gumaca, Quezon",
+   "phones": [
+    "(042) 317-7730",
+    "(042) 317-7645",
+    "(042) 317-6513",
+    "0930-370-4524"
+   ],
+   "emails": [
+    {
+     "email": "rdo_61css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 22 Municipalities: Agdangan, Alabat, Atimonan, Buenavista, Calauag, Catanuan, Gen. Luna, Guinayangan, Gumaca, Lopez, Macalelon, Mulanay, Padre Burgos, Perez, Pitogo, Plaridel, Quezon, San Andres, San Francisco, San Narciso, Tagkawayan, and Unisan.",
+   "place": "quezon",
+   "id": "bir-rdo-61-south-quezon"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 62, Marinduque",
+   "type": "rdo",
+   "address": "Queen Marla Building, Brgy. Malusak, Boac, Marinduque",
+   "phones": [
+    "(042) 704-01-89",
+    "0999-795-468",
+    "(042)704-01-56"
+   ],
+   "emails": [
+    {
+     "email": "rdo_62css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Marinduque.",
+   "place": "marinduque",
+   "id": "bir-rdo-62-marinduque"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 64, Camarines Norte",
+   "type": "rdo",
+   "address": "BIR Building, Maharlika Highway, Talisay Camarines Norte",
+   "phones": [
+    "0930-762-1108",
+    "0930-757-9469",
+    "0956-066-0136",
+    "0912-415-7076"
+   ],
+   "emails": [
+    {
+     "email": "rdo_64css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Camarines Norte.",
+   "place": "camarines-norte",
+   "id": "bir-rdo-64-camarines-norte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 65, West Camarines Sur",
+   "type": "rdo",
+   "address": "BIR Building J. Miranda Ave., cor. Pricenceso St., Monterey Village, Naga City",
+   "phones": [
+    "(054) 205-65-85"
+   ],
+   "emails": [
+    {
+     "email": "rdo_65css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 21 Municipalities: Naga City, Bombon, Cabusao, Calabanga, Camaligan, Canaman, Del Gallego, Gainza, Gatchitorena, Libmanan, Lupi, Magarao, Milaor, Minalabac, Pamplona, Pasacao, Pili, Ragay, San Fernando, Sipocot, Siruma, and Tinambac.",
+   "place": "camarines-sur",
+   "id": "bir-rdo-65-west-camarines-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 66, East Camarines Sur",
+   "type": "rdo",
+   "address": "BIR Building National Highway San Nicolas Iriga City",
+   "phones": [
+    "(054) 299-24-59"
+   ],
+   "emails": [
+    {
+     "email": "rdo_66css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and14 Municipalities: Iriga City, Baao, Balatan, Bato, Buhi, Bula, Caramoan, Goa, Lagonoy, Nabua, Ocampo, Presentacion, Sagñay, San Jose, and Tigaon.",
+   "place": "camarines-sur",
+   "id": "bir-rdo-66-east-camarines-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 67, Albay",
+   "type": "rdo",
+   "address": "G/F BPO Building Embarcadero de Legazpi, Port Area, Legazpi City",
+   "phones": [
+    "0917-5027437",
+    "0917-8501021",
+    "0917-7176353",
+    "0927-1806567"
+   ],
+   "emails": [
+    {
+     "email": "rdo_67css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Albay.",
+   "place": "albay",
+   "id": "bir-rdo-67-albay"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 68, Sorsogon",
+   "type": "rdo",
+   "address": "Saint Matthew's Building, Magsaysay Street, Almendras-Cogon, Sorsogon City, Sorsogon",
+   "phones": [
+    "0975-430-6599",
+    "0998-270-9129"
+   ],
+   "emails": [
+    {
+     "email": "rdo_68css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Sorsogon.",
+   "place": "sorsogon",
+   "id": "bir-rdo-68-sorsogon"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 69, Catanduanes",
+   "type": "rdo",
+   "address": "BIR Building San Isidro Villgae Virac, Catanduanes",
+   "phones": [
+    "(052) 736-03-40",
+    "(052) 736-03-60"
+   ],
+   "emails": [
+    {
+     "email": "rdo_69css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the entire island province of Catanduanes.",
+   "place": "catanduanes",
+   "id": "bir-rdo-69-catanduanes"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 70, Masbate",
+   "type": "rdo",
+   "address": "Sitio Cagba, Brgy. Tugbo, Masbate City",
+   "phones": [
+    "(056) 333-70-78",
+    "(056) 333-29-93"
+   ],
+   "emails": [
+    {
+     "email": "rdo_70css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the entire island province of Masbate.",
+   "place": "masbate",
+   "id": "bir-rdo-70-masbate"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 71, Aklan",
+   "type": "rdo",
+   "address": "Bachao Sur, Kalibo, Aklan",
+   "phones": [
+    "036-268-4103",
+    "036-262-3672",
+    "036-268-6159",
+    "036-268-3077"
+   ],
+   "emails": [
+    {
+     "email": "rdo_71css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Aklan (with sub-office in Boracay Island).",
+   "place": "aklan",
+   "id": "bir-rdo-71-aklan"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 72, Capiz",
+   "type": "rdo",
+   "address": "McKinley St., Roxas City, Capiz",
+   "phones": [
+    "(036) 6216-552",
+    "(036) 621-6552",
+    "(036) 6216-551",
+    "(036) 6216-554"
+   ],
+   "emails": [
+    {
+     "email": "rdo_72css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Capiz.",
+   "place": "capiz",
+   "id": "bir-rdo-72-capiz"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 73, Antique",
+   "type": "rdo",
+   "address": "Corner Zaldivar and Salazar St., Barangay 5, San Jose, Antique",
+   "phones": [
+    "(036) 540-70-81",
+    "(036) 540-70-83"
+   ],
+   "emails": [
+    {
+     "email": "rdo_73css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Antique.",
+   "place": "antique",
+   "id": "bir-rdo-73-antique"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 74, South Iloilo and Guimaras",
+   "type": "rdo",
+   "address": "2/F Plazuela Dos Bldg., Sen. Benigno Aquino Avenue, Mandurriao, Iloilo City",
+   "phones": [
+    "(033) 328-27-28",
+    "(033)338-06-36",
+    "(033) 337-94-45",
+    "(033) 336-66-08"
+   ],
+   "emails": [
+    {
+     "email": "rdo_74css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the entire island province of Guimaras, and 1 City and 15 Municipalities under the Province of Iloilo: Iloilo City, Alimodian, Cabatuan, Guimbal, Igbaras, Leganes, Leon, Maasin, Miagao, Oton, Pavia, San Joaquin, San Miguel, Sta. Barbara, Tigbauan, and Tubungan.",
+   "place": "iloilo",
+   "id": "bir-rdo-74-south-iloilo-and-guimaras"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 75, North Iloilo",
+   "type": "rdo",
+   "address": "BIR Building, Brgy. Gines, Zarraga, Iloilo",
+   "phones": [
+    "(033) 339-8095",
+    "(033) 314-7066"
+   ],
+   "emails": [
+    {
+     "email": "rdo_75css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 27 Municipalities: Passi City, Ajuy, Anilao, Badiangan, Balasan, Banate, Barotac Nuevo, Barotac Viejo, Batad, Bingawan, Calimog, Carles, Concepcion, Dingle, Duenas, Dumangas, Estancia, Janiuay, Lambunao, Lemery, Mina, New Lucena, Pototan, San Dionisio, San Enrique, San Rafael, Sara and Zarraga.",
+   "place": "iloilo",
+   "id": "bir-rdo-75-north-iloilo"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 76, North Negros Occidental",
+   "type": "rdo",
+   "address": "BIR Building, Brgy. V. Osmeña Avemue, Victorias City, Negros Occidental",
+   "phones": [
+    "(034) 399-33-14",
+    "(034) 399-33-64",
+    "(034) 399-29-35",
+    "(034) 399-33-91"
+   ],
+   "emails": [
+    {
+     "email": "rdo_76css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 5 Cities and 4 Municipalities: Cadiz City, Escalante City, Sagay City, San Carlos City, Victorias City, Calatrava, E.B. Magalona, Manapla, and Toboso.",
+   "place": "negros-occidental",
+   "id": "bir-rdo-76-north-negros-occidental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 77, Central Negros Occidental",
+   "type": "rdo",
+   "address": "BIR Building, Jocson- P. Hernaez Street Extension, Brgy. Taculing, Bacolod City",
+   "phones": [
+    "(034) 446-39-16",
+    "(034) 446-34-79"
+   ],
+   "emails": [
+    {
+     "email": "rdo_77css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 3 Cities and 2 Municipalities: Bacolod City, Silay City, Talisay City, Murcia, and Salvador Benedicto.",
+   "place": "negros-occidental",
+   "id": "bir-rdo-77-central-negros-occidental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 78, South Negros Occidental",
+   "type": "rdo",
+   "address": "BIR Building, Poblacion, Binalbagan, Negros Occidental",
+   "phones": [
+    "(034) 388-90-68",
+    "(034) 388-84-41"
+   ],
+   "emails": [
+    {
+     "email": "rdo_78css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 5 Cities and 13 Municipalities: Bago City, Himamaylan City, Kabankalan City, La Carlota City, Sipalay City, Binalbagan, Candoni, Cauayan, Hinigaran, Hinoba-an, Ilog, Isabela, La Castellana, Moises Padilla, Pontevedra, Pulupandan, San Enrique, and Valladolid.",
+   "place": "negros-occidental",
+   "id": "bir-rdo-78-south-negros-occidental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 79, Negros Oriental and Siquijor",
+   "type": "rdo",
+   "address": "BIR Building, Agapito Valencia Drive, Brgy. Taclobo, Dumaguete City",
+   "phones": [
+    "(035) 225-63-45",
+    "(035) 226-41-02"
+   ],
+   "emails": [
+    {
+     "email": "rdo_79css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Negros Oriental and Siquijor.",
+   "place": "negros-oriental",
+   "id": "bir-rdo-79-negros-oriental-and-siquijor"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 80, North Cebu",
+   "type": "rdo",
+   "address": "2nd Floor Insular Square, Tabok, Mandaue City",
+   "phones": [
+    "(032) 520-2071",
+    "(032) 520-2118",
+    "(032) 520-2081",
+    "(032) 349-5053"
+   ],
+   "emails": [
+    {
+     "email": "rdo_80css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 4 Cities and 23 Municipalities: Bogo City, Danao City, Lapu-Lapu City, Mandaue City, Asturias, Balamban, Bantayan, Borbon, Carmen, Catmon, Compostela, Consolacion, Cordova, Daanbantayan, Liloan, Madridejos, Medellin, Pilar, Poro, San Francisco, San Remegio, Sta. Fe, Sogod, Tabogon, Tabuelan, Tuburan and Tudela.",
+   "place": "cebu",
+   "id": "bir-rdo-80-north-cebu"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 81, Cebu City North",
+   "type": "rdo",
+   "address": "BIR Regional Office Compound, Archbishop Reyes Ave., Brgy. Luz, Cebu City",
+   "phones": [
+    "(032) 232-8583",
+    "(032) 232-50-23",
+    "(032) 232-5023",
+    "(032) 232-5029"
+   ],
+   "emails": [
+    {
+     "email": "rdo_81css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Adlaon, Agsungot, Apas, Babag, Bacayan, Banilad, Binaliw, Budla-an (Pob.), Busay (Pob.), Cambinocot, Capitol Site (Pob.), Carreta, Cebu Port Area, Central Proper Pahina, Cogon Central Ramos, Day-as, Guba, Hipodromo, Kalubihan, Kamagayan, Kamputhaw, Kasambagan, Lahug (Pob.), Lorega (Lorega San Miguel), Lusaran, Luz, Mabini, Mabolo, Malubog, Pari-an, Paril, Pit-os, Pulangbato, Pung-ol-Sibugay, San Antonio (Pob.), San Jose, San Roque (Ciudad), Sirao, Sta. Cruz, Talamban, Taptap, Tejero (Villa Gonzalo), Tinago, T. Padilla and Zapatera.",
+   "place": "cebu",
+   "id": "bir-rdo-81-cebu-city-north"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 82, Cebu City South",
+   "type": "rdo",
+   "address": "Philwood Building, N. Bacalso Avenue, Cebu City",
+   "phones": [
+    "(032) 261-28-37",
+    "(032) 261-24-88"
+   ],
+   "emails": [
+    {
+     "email": "rdo_82css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of Barangays Babag II, Basak Pardo, Basak San Nicolas, Bonbon, Buhisan, Bulacao Pardo, Buot-Taop, Calamba, Capitol Site, Central Proper (Sto. Niño), Cogon Pardo, Duljo Fatima, Ermita, Guadalupe, Inayawan Pardo, Kalubihan, Kalunasan, Kinasang-an, Labangon, Mambaling, Pahina Central, Pahina San Nicolas, Pamutan, Pasil Abuno, Poblacion Pardo, Pun-ol Sibugay, Punta Princesa, Quiot Pardo, Sambag I, Sambag II, San Nicolas Proper, Sapangdaku, Sawang Calero, Sinsin, South Reclamation Project, Suba Pasil, Sudlon I, Sudlon II, Tabunan, Tag-bao, Tisa, and To-ong.",
+   "place": "cebu",
+   "id": "bir-rdo-82-cebu-city-south"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 83, South Cebu",
+   "type": "rdo",
+   "address": "KC Square Lawaan I, City Talisay, Cebu 6045",
+   "phones": [
+    "(032) 272-6477",
+    "(032) 272-77-68"
+   ],
+   "emails": [
+    {
+     "email": "rdo_83css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 4 Cities and 21 Municipalities: Carcar City, Naga City, Talisay City, Toledo City, Alcantara, Alcoy, Alegria, Aloguinsan, Argao, Badian, Barili, Bolijoon, Dalaguete, Dumanjug, Ginalitan, Malabuyon, Minglanilla, Moalboal, Oslob, Pinamungahan, Ronda, Samboan, San Fernando, Santander, and Sibonga.",
+   "place": "cebu",
+   "id": "bir-rdo-83-south-cebu"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 84, Bohol",
+   "type": "rdo",
+   "address": "2/F and 3rd Floor Centrio De San Jose Building A corner Remolador and Jacinto Borja Streets Poblacion II, Tagbilaran City, Bohol",
+   "phones": [
+    "(038) 411-22-17",
+    "(038)411-22-17",
+    "(038)235-76-78",
+    "(38)411-20-52"
+   ],
+   "emails": [
+    {
+     "email": "rdo_84css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the entire island province of Bohol.",
+   "place": "bohol",
+   "id": "bir-rdo-84-bohol"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 85, Northern Samar",
+   "type": "rdo",
+   "address": "Purok 1, Brgy. Dalakit, Catarman, Northern Samar",
+   "phones": [
+    "(055) 500-12-50"
+   ],
+   "emails": [
+    {
+     "email": "rdo_85css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Northern Samar.",
+   "place": "northern-samar",
+   "id": "bir-rdo-85-northern-samar"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 86, Eastern Samar",
+   "type": "rdo",
+   "address": "BIR Bldg., Capitol Site, Bry. Alang-alang Borongan City",
+   "phones": [],
+   "emails": [
+    {
+     "email": "rdo_86css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Eastern Samar.",
+   "place": "eastern-samar",
+   "id": "bir-rdo-86-eastern-samar"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 87, Western Samar",
+   "type": "rdo",
+   "address": "Barangay Bagacay, Calbayog City, Samar",
+   "phones": [
+    "(055) 301-13-35"
+   ],
+   "emails": [
+    {
+     "email": "rdo_87css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Samar (formerly named as Western Samar).",
+   "place": "samar",
+   "id": "bir-rdo-87-western-samar"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 88, Eastern Leyte and Biliran",
+   "type": "rdo",
+   "address": "Brgy. 91 – Abucay, Tacloban City",
+   "phones": [
+    "0981-775-8706",
+    "0953-395-6778",
+    "(053) 839-4125",
+    "0993-212-4469"
+   ],
+   "emails": [
+    {
+     "email": "rdo_88css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Biliran, and 1 City and 24 Municipalities under the Province of Leyte: Tacloban City, Abuyog, Alang-Alang, Babatngon, Barugo, Burauen, Capoocan, Carigara, Dagami, Dulag, Jaro, Javer (Bugho), Julita, La Paz, Macarthur, Mahaplag, Mayorga, Palo, Pastrana, San Miguel, Santa Fe, Tabontabon, Tanauan, Tolosa, and Tunga.",
+   "place": "leyte",
+   "id": "bir-rdo-88-eastern-leyte-and-biliran"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 89, Western Leyte",
+   "type": "rdo",
+   "address": "National Highway, Brgy. Bantigue, Ormoc City",
+   "phones": [
+    "(053) 520-5160",
+    "(053) 561-0069"
+   ],
+   "emails": [
+    {
+     "email": "rdo_89css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 16 Municipalities: Baybay City, Ormoc City, Albuera, Bato, Calubian, Hilongos, Hindang, Inopacan, Isabel, Kananga, Leyte, Matag-Ob, Matalom, Merida, Palompon, San Isidro, Tabango, and Villaba.",
+   "place": "leyte",
+   "id": "bir-rdo-89-western-leyte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 90, Southern Leyte",
+   "type": "rdo",
+   "address": "Barangay Combado, Maasin City, Southern Leyte",
+   "phones": [
+    "(053) 577-21-45",
+    "(053) 570-42-90"
+   ],
+   "emails": [
+    {
+     "email": "rdo_90css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Southern Leyte.",
+   "place": "southern-leyte",
+   "id": "bir-rdo-90-southern-leyte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 91, Zamboanga del Norte",
+   "type": "rdo",
+   "address": "Upper Sicayab, Dipolog City",
+   "phones": [
+    "(065) 212-42-41",
+    "(065) 212-23-10"
+   ],
+   "emails": [
+    {
+     "email": "rdo_91css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Zamboanga del Norte.",
+   "place": "zamboanga-del-norte",
+   "id": "bir-rdo-91-zamboanga-del-norte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 92, Zamboanga del Sur",
+   "type": "rdo",
+   "address": "3rd Floor, ACC Building, Rizal Avenue, Pagadian City",
+   "phones": [
+    "(062) 9479-757",
+    "(062) 214-14-21",
+    "0985-799-4618",
+    "0910-829-3673"
+   ],
+   "emails": [
+    {
+     "email": "rdo_92css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "*: Comprised the whole province of Zamboanga del Sur except Zamboanga City",
+   "place": "zamboanga-del-sur",
+   "id": "bir-rdo-92-zamboanga-del-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 93A, Zamboanga City",
+   "type": "rdo",
+   "address": "BIR Building, Petit Barracks, Zamboanga City",
+   "phones": [
+    "(062) 992-03-26",
+    "(062) 991-06-05"
+   ],
+   "emails": [
+    {
+     "email": "rdo_93acss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of all barangays of Zamboanga City.",
+   "place": "zamboanga-del-sur",
+   "id": "bir-rdo-93a-zamboanga-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 93B, Zamboanga Sibugay",
+   "type": "rdo",
+   "address": "Demegilio Bldg. Purok Airways National Highway, Santol, Ipil, Zamboanga, Sibugay",
+   "phones": [
+    "(062) 955-62-40"
+   ],
+   "emails": [
+    {
+     "email": "rdo_93bcss@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Zamboanga Sibugay.",
+   "place": "zamboanga-sibugay",
+   "id": "bir-rdo-93b-zamboanga-sibugay"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 94, Isabela City (Non-BARMM)/Basilan (BARMM)",
+   "type": "rdo",
+   "address": "Aniceto G. Mon Bldg. N, Valderosa St., Isabela City, Basilan",
+   "phones": [],
+   "emails": [
+    {
+     "email": "rdo_94css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of the entire island province of Basilan.",
+   "place": "basilan",
+   "id": "bir-rdo-94-isabela-city-non-barmm-basilan-barmm"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 95, Sulu",
+   "type": "rdo",
+   "address": "2/f Hadji Sabtirul Building, Travisi St., Jolo, Sulu",
+   "phones": [],
+   "emails": [
+    {
+     "email": "rdo_95css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of the entire island province of Sulu.",
+   "place": "sulu",
+   "id": "bir-rdo-95-sulu"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 96, Tawi-Tawi (BARMM)",
+   "type": "rdo",
+   "address": "AMT Tamburani Bldg. Pag-asa St., Tawi-Tawi",
+   "phones": [
+    "(068) 268-10-00",
+    "(068) 268-13-42"
+   ],
+   "emails": [
+    {
+     "email": "rdo_96css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the entire island province of Tawi-Tawi.",
+   "place": "tawi-tawi",
+   "id": "bir-rdo-96-tawi-tawi-barmm"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 97, East Misamis Oriental and Camiguin",
+   "type": "rdo",
+   "address": "F. Dugenio St., Barangay 22-A, Gingoog City",
+   "phones": [
+    "0968-1574790",
+    "0975-6007153",
+    "0968-1572504",
+    "0968-1572503"
+   ],
+   "emails": [
+    {
+     "email": "rdo_97css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of entire island province of Camiguin, and 1 City and 11 Municipalities: Gingoog City, Balingasag, Balingoan, Binuangan, Claveria, Kinoguitan, Lagonglong, Magsaysay Linugos, Medina, Salay, Sugbongcogon, and Talisayan.",
+   "place": "misamis-oriental",
+   "id": "bir-rdo-97-east-misamis-oriental-and-camiguin"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 98, West Misamis Oriental",
+   "type": "rdo",
+   "address": "BIR District Building, Westbound Terminal, Bulua, Cagayan de Oro City",
+   "phones": [
+    "(088) 864-21-44",
+    "(088) 864-21-39",
+    "0966-372-3416",
+    "0966-372-3396"
+   ],
+   "emails": [
+    {
+     "email": "rdo_98css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 2 Cities and 12 Municipalities: Cagayan de Oro City, El Salvador City, Alubijig, Gitagum, Initao, Jasaan, Laguindingan, Libertad, Lugait, Manticao, Naawan, Opol, Tagoloan, and Villanueva.",
+   "place": "misamis-oriental",
+   "id": "bir-rdo-98-west-misamis-oriental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 99, Bukidnon",
+   "type": "rdo",
+   "address": "BIR Building Purok 5, Casisang Malaybalay City",
+   "phones": [
+    "(088) 813-25-06",
+    "088-314-0849",
+    "0998-8496446",
+    "0968-1134625"
+   ],
+   "emails": [
+    {
+     "email": "rdo_99css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Bukidnon.",
+   "place": "bukidnon",
+   "id": "bir-rdo-99-bukidnon"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 100, Misamis Occidental",
+   "type": "rdo",
+   "address": "BIR Building, City Hall Drive, Ozamis City",
+   "phones": [
+    "0949-8821027",
+    "0949-8821857",
+    "0920-9259124",
+    "0949-8821850"
+   ],
+   "emails": [
+    {
+     "email": "rdo_100css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Misamis Occidental.",
+   "place": "misamis-occidental",
+   "id": "bir-rdo-100-misamis-occidental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 101, Lanao del Norte",
+   "type": "rdo",
+   "address": "Del Carmen Avenue, Palao, Iligan City",
+   "phones": [
+    "(063) 221-0083",
+    "0968-1561208",
+    "(063) 221-1069",
+    "(063) 221-1284"
+   ],
+   "emails": [
+    {
+     "email": "rdo_101css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Lanao del Norte.",
+   "place": "lanao-del-norte",
+   "id": "bir-rdo-101-lanao-del-norte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 102, Lanao del Sur (BARMM)",
+   "type": "rdo",
+   "address": "Alic Usman Building, Quezon Ave., Marawi City",
+   "phones": [
+    "0917-7177244",
+    "0917-8922424",
+    "0951-8413283",
+    "0927-3034536"
+   ],
+   "emails": [
+    {
+     "email": "rdo_102css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Lanao del Sur.",
+   "place": "lanao-del-sur",
+   "id": "bir-rdo-102-lanao-del-sur-barmm"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 103, Agusan del Norte",
+   "type": "rdo",
+   "address": "BIR Building, J. Rosales Avenue, Barangay Imadejas, Butuan City",
+   "phones": [
+    "(085) 815-1585",
+    "(085) 225-5972",
+    "(085) 815-1067",
+    "(085) 300-5828"
+   ],
+   "emails": [
+    {
+     "email": "rdo_103css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Agusan del Norte.",
+   "place": "agusan-del-norte",
+   "id": "bir-rdo-103-agusan-del-norte"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 104, Agusan del Sur",
+   "type": "rdo",
+   "address": "Brgy. Poblacion, Bayugan City< Agusan del Sur",
+   "phones": [
+    "(085) 303-1595",
+    "(085) 830-22-12",
+    "(085) 242-71-16",
+    "(085) 231-22-07"
+   ],
+   "emails": [
+    {
+     "email": "rdo_104css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Agusan del Sur.",
+   "place": "agusan-del-sur",
+   "id": "bir-rdo-104-agusan-del-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 105, Surigao del Norte and Dinagat Islands",
+   "type": "rdo",
+   "address": "BIR Building, Km4 Brgy. Luna 8400, Surigao City",
+   "phones": [
+    "(086) 310-08-03",
+    "(086) 827-68-91"
+   ],
+   "emails": [
+    {
+     "email": "rdo_105css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Surigao del Norte and Dinagat Islands.",
+   "place": "surigao-del-norte",
+   "id": "bir-rdo-105-surigao-del-norte-and-dinagat-islands"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 106, Surigao del Sur",
+   "type": "rdo",
+   "address": "2/F Eduhome Building, Osmeña St., Tandag City, Surigao del Sur",
+   "phones": [
+    "(086) 211-50-33",
+    "(086) 211-32-28"
+   ],
+   "emails": [
+    {
+     "email": "rdo_106css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Surigao del Sur.",
+   "place": "surigao-del-sur",
+   "id": "bir-rdo-106-surigao-del-sur"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 107, Cotabato City and Maguindanao Provinces (BARMM)",
+   "type": "rdo",
+   "address": "BIR Building, SK Pendatun Avenue, Cotabato City",
+   "phones": [
+    "(064) 421-5342",
+    "(064) 421-5344",
+    "(064) 421-5606"
+   ],
+   "emails": [
+    {
+     "email": "rdo_107css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Maguindanao del Norte and Maguindanao del Sur.",
+   "place": "maguindanao",
+   "id": "bir-rdo-107-cotabato-city-and-maguindanao-provinces-barmm"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 108, Cotabato Province and BARMM Special Georgraphic Area (SGA)",
+   "type": "rdo",
+   "address": "BIR District Office Building, Juan dela Cruz St. Kidapawan City",
+   "phones": [
+    "(064) 521-12-48",
+    "(064) 557-41-36",
+    "(064) 577-52-58",
+    "(064) 521-15-39"
+   ],
+   "emails": [
+    {
+     "email": "rdo_108css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Cotabato (formerly but still colloquially known as North Cotabato)",
+   "place": "cotabato",
+   "id": "bir-rdo-108-cotabato-province-and-barmm-special-georgraphic-area-sga"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 109, Sultan Kudarat",
+   "type": "rdo",
+   "address": "IR District office Bld Yellow Bell St. Barangay New Isabela, Tacurong City",
+   "phones": [
+    "(064) 200-79-72"
+   ],
+   "emails": [
+    {
+     "email": "rdo_109css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Sultan Kudarat.",
+   "place": "isabela",
+   "id": "bir-rdo-109-sultan-kudarat"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 110, General Santos City and Sarangani",
+   "type": "rdo",
+   "address": "BIR District Office Building, Pendatun Avenue corner Laurel & M. Roxas Streets, General Santos City",
+   "phones": [
+    "(083) 552-24-21",
+    "(083) 552-11-42"
+   ],
+   "emails": [
+    {
+     "email": "rdo_110css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of the barangays in General Santos City and whole province of Sarangani.",
+   "place": "south-cotabato",
+   "id": "bir-rdo-110-general-santos-city-and-sarangani"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 111, South Cotabato",
+   "type": "rdo",
+   "address": "Arellano Street Brgy. Zone II Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 228-10-18",
+    "(083)228-10-18"
+   ],
+   "emails": [
+    {
+     "email": "rdo_111css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 1 City and 10 Municipalities: Koronadal City, Banga, Lake Sebu, Norala, Polomolok, Sto. Niño, Surallah, Tampakan, Tantangan, T’boli and Tupi.",
+   "place": "south-cotabato",
+   "id": "bir-rdo-111-south-cotabato"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 112, Davao del Norte and Davao de Oro",
+   "type": "rdo",
+   "address": "Provincial Capitol Compound, Mankilam, Tagum City, Davao del Norte",
+   "phones": [
+    "0946 189 1747",
+    "0912 549 2021",
+    "(084) 655-05-11",
+    "0963 075 5170"
+   ],
+   "emails": [
+    {
+     "email": "rdo_112css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Davao del Norte and Davao de Oro.",
+   "place": "davao-del-norte",
+   "id": "bir-rdo-112-davao-del-norte-and-davao-de-oro"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 113A, West Davao City",
+   "type": "rdo",
+   "address": "Bolton Ext., Barangay 1-A Poblacion, Davao City (at the back of the Regional Office Building--right wing)",
+   "phones": [
+    "(082) 224-47-62",
+    "(082) 224-02-21",
+    "(082)2247-03-26",
+    "(082) 298-25-33"
+   ],
+   "emails": [
+    {
+     "email": "rdo_113css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 6 districts: Baguio, Calinan, Marilog, Toril, Talomo and Tugbok",
+   "place": "davao-del-sur",
+   "id": "bir-rdo-113a-west-davao-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 113B, East Davao City",
+   "type": "rdo",
+   "address": "Bolton Ext., Davao City (at the back of the BIR Regional Office Building-left wing)",
+   "phones": [
+    "(082) 222-01-99",
+    "(082) 222-18-33",
+    "(082) 227-5583"
+   ],
+   "emails": [
+    {
+     "email": "rdo_132css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised of 6 districts: Agdao, Buhangin, Bunawan, Davao City Districts A to D, Paguibato and Poblacion.",
+   "place": "davao-del-sur",
+   "id": "bir-rdo-113b-east-davao-city"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 114, Davao Oriental",
+   "type": "rdo",
+   "address": "BIR RDO 114., Gomez St., Mati, Davao Oriental",
+   "phones": [
+    "(087) 811-05-23",
+    "(087) 811-05-31",
+    "(087) 811-05-37",
+    "(087) 811-79-54"
+   ],
+   "emails": [
+    {
+     "email": "rdo_114css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole province of Davao Oriental.",
+   "place": "davao-oriental",
+   "id": "bir-rdo-114-davao-oriental"
+  },
+  {
+   "agency": "bir",
+   "name": "BIR RDO 115, Davao del Sur and Davao Occidental",
+   "type": "rdo",
+   "address": "Almrys Building, Estrada 2nd St. Zone II, Digos City",
+   "phones": [
+    "0928-561-9013",
+    "(082) 553-4488",
+    "(082) 553-3522 09",
+    "48-631-8236"
+   ],
+   "emails": [
+    {
+     "email": "rdo_115css@bir.gov.ph",
+     "label": "taxpayer registration"
+    }
+   ],
+   "covers": "Comprised the whole provinces of Davao del Sur and Davao Occidental except Davao City.",
+   "place": "davao-del-sur",
+   "id": "bir-rdo-115-davao-del-sur-and-davao-occidental"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Clearance Center",
+   "type": "nbi-clearance-center",
+   "address": "U.N. Avenue, Ermita, Manila",
+   "phones": [],
+   "emails": [],
+   "place": "manila",
+   "id": "nbi-clearance-center"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Quezon City Hall",
+   "type": "nbi-clearance-center",
+   "address": "Makatarungan St., Diliman, Quezon City",
+   "phones": [],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "nbi-quezon-city-hall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Montalban Rizal",
+   "type": "nbi-clearance-center",
+   "address": "Ground Floor, Municipal Hall, Rodriguez, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-montalban-rizal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Ayala Mall-Muntinlupa City",
+   "type": "nbi-clearance-center",
+   "address": "4th Floor South Park, Ayala Mall, Alabang, Muntinlupa City",
+   "phones": [],
+   "emails": [],
+   "place": "muntinlupa",
+   "id": "nbi-ayala-mall-muntinlupa-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Mandaluyong City Hall",
+   "type": "nbi-clearance-center",
+   "address": "Shaw Central Mall, Mandaluyong City",
+   "phones": [],
+   "emails": [],
+   "place": "mandaluyong",
+   "id": "nbi-mandaluyong-city-hall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Las Piñas City",
+   "type": "nbi-clearance-center",
+   "address": "SM Center Las Piñas, Las Piñas City",
+   "phones": [],
+   "emails": [],
+   "place": "las-pinas",
+   "id": "nbi-las-pinas-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Place Ermita",
+   "type": "nbi-clearance-center",
+   "address": "Basement 1, Ermita, Manila",
+   "phones": [],
+   "emails": [],
+   "place": "manila",
+   "id": "nbi-robinson-s-place-ermita"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Otis",
+   "type": "nbi-clearance-center",
+   "address": "Level 2, Guanzon St., Paco, Manila",
+   "phones": [],
+   "emails": [],
+   "place": "manila",
+   "id": "nbi-robinson-s-otis"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Galleria",
+   "type": "nbi-clearance-center",
+   "address": "Basement 1, Ortigas Ave., Quezon City",
+   "phones": [],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "nbi-robinson-s-galleria"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Metro East",
+   "type": "nbi-clearance-center",
+   "address": "Level 4, Marcos Highway, Pasig City",
+   "phones": [],
+   "emails": [],
+   "place": "pasig",
+   "id": "nbi-robinson-s-metro-east"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Cainta",
+   "type": "nbi-clearance-center",
+   "address": "Level 2, Junction, Cainta, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-robinson-s-cainta"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Novaliches",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Pasong Putik, Quirino Highway corner Maligaya, Quezon City",
+   "phones": [],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "nbi-robinson-s-novaliches"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI LRT-North Mall",
+   "type": "nbi-clearance-center",
+   "address": "Caloocan Mall Building, Rizal Ave. Extension, Caloocan City",
+   "phones": [],
+   "emails": [],
+   "place": "caloocan",
+   "id": "nbi-lrt-north-mall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Marikina Riverbanks",
+   "type": "nbi-clearance-center",
+   "address": "84 A. Bonifacio Ave., Marikina City",
+   "phones": [],
+   "emails": [],
+   "place": "marikina",
+   "id": "nbi-marikina-riverbanks"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Ali Mall Araneta Center",
+   "type": "nbi-clearance-center",
+   "address": "Ali Mall, Araneta Center, Cubao, Quezon City",
+   "phones": [],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "nbi-ali-mall-araneta-center"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI POEA",
+   "type": "nbi-clearance-center",
+   "address": "Blas F. Ople Building, EDSA corner Ortigas Ave., Mandaluyong City",
+   "phones": [],
+   "emails": [],
+   "place": "mandaluyong",
+   "id": "nbi-poea"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Valenzuela Town Center",
+   "type": "nbi-clearance-center",
+   "address": "Valenzuela Town Center, Valenzuela City",
+   "phones": [],
+   "emails": [],
+   "place": "valenzuela",
+   "id": "nbi-valenzuela-town-center"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Choice Market Ortigas",
+   "type": "nbi-clearance-center",
+   "address": "Ortigas Ave. Extension, Rosario, Pasig City",
+   "phones": [],
+   "emails": [],
+   "place": "pasig",
+   "id": "nbi-choice-market-ortigas"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Duty Free Fiesta Mall",
+   "type": "nbi-clearance-center",
+   "address": "Ninoy Aquino Avenue, Parañaque City",
+   "phones": [],
+   "emails": [],
+   "place": "paranaque",
+   "id": "nbi-duty-free-fiesta-mall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Double Dragon Pasay",
+   "type": "nbi-clearance-center",
+   "address": "DoubleDragon Plaza, EDSA Extension corner Macapagal Ave., Pasay City",
+   "phones": [],
+   "emails": [],
+   "place": "pasay",
+   "id": "nbi-double-dragon-pasay"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Juan City",
+   "type": "nbi-clearance-center",
+   "address": "Presidential Action Center Building, Pinaglabanan St., San Juan City",
+   "phones": [],
+   "emails": [],
+   "place": "san-juan",
+   "id": "nbi-san-juan-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CAR-Baguio",
+   "type": "nbi-clearance-center",
+   "address": "Upper Session Road, Baguio City",
+   "phones": [],
+   "emails": [],
+   "place": "benguet",
+   "id": "nbi-car-baguio"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI IRO-La Union",
+   "type": "nbi-clearance-center",
+   "address": "Aguila Road, Sevilla Norte, San Fernando City, La Union",
+   "phones": [],
+   "emails": [],
+   "place": "la-union",
+   "id": "nbi-iro-la-union"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Agoo La Union",
+   "type": "nbi-clearance-center",
+   "address": "Municipal Hall, Brgy. Sta. Barbara, Agoo, La Union",
+   "phones": [],
+   "emails": [],
+   "place": "la-union",
+   "id": "nbi-agoo-la-union"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Dagupan District Office",
+   "type": "nbi-district-office",
+   "address": "A.B. Fernandez West, Dagupan City",
+   "phones": [],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "nbi-dagupan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CB Mall Urdaneta",
+   "type": "nbi-clearance-center",
+   "address": "McArthur Highway, Nancayasan, Urdaneta City, Pangasinan",
+   "phones": [],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "nbi-cb-mall-urdaneta"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Laoag District Office",
+   "type": "nbi-district-office",
+   "address": "Brgy. 10, P. Gomez St., Laoag City",
+   "phones": [],
+   "emails": [],
+   "place": "ilocos-norte",
+   "id": "nbi-laoag-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Alaminos District Office",
+   "type": "nbi-district-office",
+   "address": "Alaminos City, Pangasinan",
+   "phones": [],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "nbi-alaminos-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Vigan District Office",
+   "type": "nbi-district-office",
+   "address": "Govanes Dike, Bantay, Ilocos Sur",
+   "phones": [],
+   "emails": [],
+   "place": "ilocos-sur",
+   "id": "nbi-vigan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI La Paz Abra Satellite",
+   "type": "nbi-clearance-center",
+   "address": "Abra Government Center, Mudeng, La Paz, Abra",
+   "phones": [],
+   "emails": [],
+   "place": "abra",
+   "id": "nbi-la-paz-abra-satellite"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tagudin Ilocos Sur",
+   "type": "nbi-clearance-center",
+   "address": "Rizal District, Tagudin, Ilocos Sur",
+   "phones": [],
+   "emails": [],
+   "place": "ilocos-sur",
+   "id": "nbi-tagudin-ilocos-sur"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Cagayan Valley Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Government Center, Carig Sur, Tuguegarao City",
+   "phones": [],
+   "emails": [],
+   "place": "cagayan",
+   "id": "nbi-cagayan-valley-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bayombong District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Compound, Bayombong, Nueva Vizcaya",
+   "phones": [],
+   "emails": [],
+   "place": "nueva-vizcaya",
+   "id": "nbi-bayombong-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Isabela District Office",
+   "type": "nbi-district-office",
+   "address": "National Highway, Brgy. Osmeña, Ilagan City, Isabela",
+   "phones": [],
+   "emails": [],
+   "place": "isabela",
+   "id": "nbi-isabela-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Santiago Commercial Center",
+   "type": "nbi-clearance-center",
+   "address": "78 National Highway, Santiago City, Isabela",
+   "phones": [],
+   "emails": [],
+   "place": "isabela",
+   "id": "nbi-santiago-commercial-center"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tabuk City Kalinga",
+   "type": "nbi-clearance-center",
+   "address": "People’s Gymnasium, Tabuk City, Kalinga",
+   "phones": [],
+   "emails": [],
+   "place": "kalinga",
+   "id": "nbi-tabuk-city-kalinga"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Talavera Meganorth Cauayan",
+   "type": "nbi-clearance-center",
+   "address": "107 Rizal Ave., District III, Cauayan City, Isabela",
+   "phones": [],
+   "emails": [],
+   "place": "isabela",
+   "id": "nbi-talavera-meganorth-cauayan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Central Luzon Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Capitol Compound, City of San Fernando, Pampanga",
+   "phones": [],
+   "emails": [],
+   "place": "pampanga",
+   "id": "nbi-central-luzon-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Mexico Pampanga",
+   "type": "nbi-clearance-center",
+   "address": "Global Construct City, Panipuan, Mexico, Pampanga",
+   "phones": [],
+   "emails": [],
+   "place": "pampanga",
+   "id": "nbi-mexico-pampanga"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Angeles City Pampanga",
+   "type": "nbi-clearance-center",
+   "address": "Robinson’s Place, MacArthur Highway, Balibago, Angeles City",
+   "phones": [],
+   "emails": [],
+   "place": "pampanga",
+   "id": "nbi-angeles-city-pampanga"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Clark",
+   "type": "nbi-district-office",
+   "address": "Clark Freeport Zone, Pampanga",
+   "phones": [],
+   "emails": [],
+   "place": "pampanga",
+   "id": "nbi-ossco-clark"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bulacan District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Compound, Guinhawa, Malolos City, Bulacan",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-bulacan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI One San Ildefonso Bulacan",
+   "type": "nbi-clearance-center",
+   "address": "Cagayan Valley Road, Poblacion, San Ildefonso, Bulacan",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-one-san-ildefonso-bulacan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Rafael Bulacan",
+   "type": "nbi-clearance-center",
+   "address": "Municipal Hall, Maharlika Highway, Sampaloc, San Rafael, Bulacan",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-san-rafael-bulacan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Meycauayan Bulacan",
+   "type": "nbi-district-office",
+   "address": "Government Center, Sitio Gulod, Brgy. Camalig, Meycauayan City",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-meycauayan-bulacan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Marilao Municipal Hall",
+   "type": "nbi-clearance-center",
+   "address": "Sandico St., Poblacion 1, Marilao, Bulacan",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-marilao-municipal-hall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Jose del Monte Bulacan",
+   "type": "nbi-clearance-center",
+   "address": "Starmall, City of San Jose del Monte, Bulacan",
+   "phones": [],
+   "emails": [],
+   "place": "bulacan",
+   "id": "nbi-san-jose-del-monte-bulacan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Cabanatuan District Office",
+   "type": "nbi-district-office",
+   "address": "Llanera St., Old Provincial Capitol Compound, Cabanatuan City",
+   "phones": [],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "nbi-cabanatuan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Palayan City",
+   "type": "nbi-district-office",
+   "address": "Palayan Business Hub, Brgy. Singalat, Palayan City, Nueva Ecija",
+   "phones": [],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "nbi-ossco-palayan-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Olongapo District Office",
+   "type": "nbi-district-office",
+   "address": "17 Kentucky Lane, Upper Kalaklan, Olongapo City",
+   "phones": [],
+   "emails": [],
+   "place": "zambales",
+   "id": "nbi-olongapo-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Iba Zambales",
+   "type": "nbi-clearance-center",
+   "address": "Livelihood Building, Zone 4, Iba, Zambales",
+   "phones": [],
+   "emails": [],
+   "place": "zambales",
+   "id": "nbi-iba-zambales"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tarlac District Office",
+   "type": "nbi-district-office",
+   "address": "Brgy. Macabulos Drive, San Roque, Tarlac City",
+   "phones": [],
+   "emails": [],
+   "place": "tarlac",
+   "id": "nbi-tarlac-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Megamart Paniqui",
+   "type": "nbi-clearance-center",
+   "address": "2F Megamart Mall, Burgos St., Paniqui, Tarlac",
+   "phones": [],
+   "emails": [],
+   "place": "tarlac",
+   "id": "nbi-megamart-paniqui"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Capas Tarlac",
+   "type": "nbi-clearance-center",
+   "address": "Municipal Hall, Sto. Domingo II, Capas, Tarlac",
+   "phones": [],
+   "emails": [],
+   "place": "tarlac",
+   "id": "nbi-capas-tarlac"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bataan District Office",
+   "type": "nbi-district-office",
+   "address": "Bataan Command Center, Brgy. Doña Francisca, Orani, Bataan",
+   "phones": [],
+   "emails": [],
+   "place": "bataan",
+   "id": "nbi-bataan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Balanga Bataan",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capitol Compound, Balanga City, Bataan",
+   "phones": [],
+   "emails": [],
+   "place": "bataan",
+   "id": "nbi-balanga-bataan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI AFAB Mariveles",
+   "type": "nbi-clearance-center",
+   "address": "AFAB Administration Building, Freeport Area of Bataan, Mariveles",
+   "phones": [],
+   "emails": [],
+   "place": "bataan",
+   "id": "nbi-afab-mariveles"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sto. Tomas Batangas",
+   "type": "nbi-clearance-center",
+   "address": "Sierra Makiling Building, Maharlika Highway, Sto. Tomas, Batangas",
+   "phones": [],
+   "emails": [],
+   "place": "batangas",
+   "id": "nbi-sto-tomas-batangas"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Batangas City District Office",
+   "type": "nbi-district-office",
+   "address": "Anaprel Building, Brgy. Kumintang Ibaba, Batangas City",
+   "phones": [],
+   "emails": [],
+   "place": "batangas",
+   "id": "nbi-batangas-city-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bauan Batangas",
+   "type": "nbi-clearance-center",
+   "address": "Bauan Plaza, JP Rizal St., Bauan, Batangas",
+   "phones": [],
+   "emails": [],
+   "place": "batangas",
+   "id": "nbi-bauan-batangas"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Balayan Batangas",
+   "type": "nbi-clearance-center",
+   "address": "Public Market, Daballelos St., Balayan, Batangas",
+   "phones": [],
+   "emails": [],
+   "place": "batangas",
+   "id": "nbi-balayan-batangas"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Cavite District Office",
+   "type": "nbi-district-office",
+   "address": "Mahogany Ave. Complex, JP Rizal St., Tagaytay City",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-cavite-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s General Trias",
+   "type": "nbi-clearance-center",
+   "address": "Robinsons Place, General Trias City, Cavite",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-robinson-s-general-trias"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Bacoor",
+   "type": "nbi-district-office",
+   "address": "SM Bacoor, Government Service Express, Bacoor City",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-ossco-bacoor"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Dasmariñas",
+   "type": "nbi-clearance-center",
+   "address": "Robinsons Pala-Pala, Dasmariñas City, Cavite",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-robinson-s-dasmarinas"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bacoor Cavite",
+   "type": "nbi-clearance-center",
+   "address": "Bacoor Government Center, Molino Blvd., Bacoor City",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-bacoor-cavite"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CityMall Imus",
+   "type": "nbi-clearance-center",
+   "address": "Emilio Aguinaldo Highway, Imus City, Cavite",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-citymall-imus"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Kawit Cavite",
+   "type": "nbi-clearance-center",
+   "address": "Mana Town Center, Centennial Road, Kawit, Cavite",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "nbi-kawit-cavite"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Lucena District Office",
+   "type": "nbi-district-office",
+   "address": "Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City",
+   "phones": [],
+   "emails": [],
+   "place": "quezon",
+   "id": "nbi-lucena-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Mauban Quezon",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Rizaliana, Mauban, Quezon",
+   "phones": [],
+   "emails": [],
+   "place": "quezon",
+   "id": "nbi-mauban-quezon"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sta. Rosa Laguna District Office",
+   "type": "nbi-district-office",
+   "address": "Rizal Blvd., Brgy. Tagapo, Sta. Rosa City, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-sta-rosa-laguna-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Lianas Calamba",
+   "type": "nbi-clearance-center",
+   "address": "Liana’s Supermarket, Parian, Calamba City, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-lianas-calamba"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Calamba Laguna",
+   "type": "nbi-clearance-center",
+   "address": "3rd Floor Mercado de Calamba, Calamba City, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-calamba-laguna"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Victory Mall Sta. Rosa",
+   "type": "nbi-clearance-center",
+   "address": "Victory Central Mall, Brgy. Balibago, Sta. Rosa City, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-victory-mall-sta-rosa"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Metro Central Mall Sta. Cruz",
+   "type": "nbi-clearance-center",
+   "address": "Metro Central Mall, Sta. Cruz, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-metro-central-mall-sta-cruz"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Pablo Laguna",
+   "type": "nbi-clearance-center",
+   "address": "San Pablo Shopping Mall, San Pablo City, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-san-pablo-laguna"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CLA Central Mall Pagsanjan",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Biñan, Pagsanjan, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-cla-central-mall-pagsanjan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Siniloan Laguna",
+   "type": "nbi-clearance-center",
+   "address": "Multi-purpose Building, Siniloan, Laguna",
+   "phones": [],
+   "emails": [],
+   "place": "laguna",
+   "id": "nbi-siniloan-laguna"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Rizal District Office",
+   "type": "nbi-district-office",
+   "address": "Taytay Capital Tiangge, Taytay, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-rizal-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Pililla Rizal",
+   "type": "nbi-clearance-center",
+   "address": "Multi-purpose Building, Pililla, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-pililla-rizal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Baras Rizal",
+   "type": "nbi-clearance-center",
+   "address": "JP Rizal St., Baras, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-baras-rizal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tanay Rizal",
+   "type": "nbi-clearance-center",
+   "address": "Plaza Aldea Town Center, Tanay, Rizal",
+   "phones": [],
+   "emails": [],
+   "place": "rizal",
+   "id": "nbi-tanay-rizal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI MIMAROPA Calapan",
+   "type": "nbi-clearance-center",
+   "address": "Sitio Cuadro Aguas, Calapan City, Oriental Mindoro",
+   "phones": [],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "nbi-mimaropa-calapan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Lubang Occidental Mindoro",
+   "type": "nbi-clearance-center",
+   "address": "Old Municipal Hall, Lubang, Occidental Mindoro",
+   "phones": [],
+   "emails": [],
+   "place": "occidental-mindoro",
+   "id": "nbi-lubang-occidental-mindoro"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Agustin Romblon",
+   "type": "nbi-clearance-center",
+   "address": "Agricultural Training Center, San Agustin, Romblon",
+   "phones": [],
+   "emails": [],
+   "place": "romblon",
+   "id": "nbi-san-agustin-romblon"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Puerto Princesa District Office",
+   "type": "nbi-district-office",
+   "address": "Taft St., Brgy. Liwanag, Puerto Princesa City",
+   "phones": [],
+   "emails": [],
+   "place": "palawan",
+   "id": "nbi-puerto-princesa-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Legazpi BRO",
+   "type": "nbi-clearance-center",
+   "address": "Quezon Avenue, Legazpi City",
+   "phones": [],
+   "emails": [],
+   "place": "albay",
+   "id": "nbi-legazpi-bro"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Masbate City",
+   "type": "nbi-clearance-center",
+   "address": "Masbate City Hall, Masbate City",
+   "phones": [],
+   "emails": [],
+   "place": "masbate",
+   "id": "nbi-masbate-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI City Mall Sorsogon",
+   "type": "nbi-clearance-center",
+   "address": "Rizal St., Sorsogon City",
+   "phones": [],
+   "emails": [],
+   "place": "sorsogon",
+   "id": "nbi-city-mall-sorsogon"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Jose Camarines Sur",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Boclod, San Jose, Camarines Sur",
+   "phones": [],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "nbi-san-jose-camarines-sur"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Naga District Office",
+   "type": "nbi-district-office",
+   "address": "Maria Cristina St., Naga City",
+   "phones": [],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "nbi-naga-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Daet Camarines Norte",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capitol, Daet, Camarines Norte",
+   "phones": [],
+   "emails": [],
+   "place": "camarines-norte",
+   "id": "nbi-daet-camarines-norte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Iriga City",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. San Francisco, Iriga City",
+   "phones": [],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "nbi-iriga-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Western Visayas Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Duran St., Fort San Pedro, Iloilo City",
+   "phones": [],
+   "emails": [],
+   "place": "iloilo",
+   "id": "nbi-western-visayas-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI GT Town Center Pavia",
+   "type": "nbi-clearance-center",
+   "address": "GT Town Center, Pavia, Iloilo",
+   "phones": [],
+   "emails": [],
+   "place": "iloilo",
+   "id": "nbi-gt-town-center-pavia"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Passi Iloilo",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Sablogon, Passi City, Iloilo",
+   "phones": [],
+   "emails": [],
+   "place": "iloilo",
+   "id": "nbi-passi-iloilo"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CityMall Kalibo",
+   "type": "nbi-clearance-center",
+   "address": "Kalibo, Aklan",
+   "phones": [],
+   "emails": [],
+   "place": "aklan",
+   "id": "nbi-citymall-kalibo"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bacolod District Office",
+   "type": "nbi-district-office",
+   "address": "General Aguinaldo St., Bacolod City",
+   "phones": [],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "nbi-bacolod-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sagay Negros Occidental",
+   "type": "nbi-clearance-center",
+   "address": "Multi-Purpose Building, Sagay City",
+   "phones": [],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "nbi-sagay-negros-occidental"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI GT Bacolod 888 Mall",
+   "type": "nbi-clearance-center",
+   "address": "888 Chinatown Square, Bacolod City",
+   "phones": [],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "nbi-gt-bacolod-888-mall"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Roxas City Capiz District Office",
+   "type": "nbi-district-office",
+   "address": "Pueblo de Panay, Roxas City",
+   "phones": [],
+   "emails": [],
+   "place": "capiz",
+   "id": "nbi-roxas-city-capiz-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Antique District Office",
+   "type": "nbi-district-office",
+   "address": "San Jose de Buenavista, Antique",
+   "phones": [],
+   "emails": [],
+   "place": "antique",
+   "id": "nbi-antique-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Central Visayas Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Escario St., Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-central-visayas-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Naga Cebu",
+   "type": "nbi-clearance-center",
+   "address": "City Hall, Naga City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-naga-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Barili Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Poblacion, Barili, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-barili-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Cebu",
+   "type": "nbi-district-office",
+   "address": "SM North Reclamation, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-ossco-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Metro Gaisano Carcar",
+   "type": "nbi-clearance-center",
+   "address": "Carcar City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-metro-gaisano-carcar"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson Galleria Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Robinson Galleria, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-robinson-galleria-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Talisay Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Poblacion, Talisay City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-talisay-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Toledo City Cebu",
+   "type": "nbi-clearance-center",
+   "address": "ARDC Building, Toledo City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-toledo-city-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Ayala Center Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Ayala Center, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-ayala-center-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Mandaue District Office",
+   "type": "nbi-district-office",
+   "address": "Mandaue Cultural and Sports Center, Mandaue City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-mandaue-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Parkmall Mandaue",
+   "type": "nbi-clearance-center",
+   "address": "Parkmall, Mandaue City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-parkmall-mandaue"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bogo Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Bogo City Hall, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-bogo-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Central Mall Lapu-Lapu",
+   "type": "nbi-clearance-center",
+   "address": "Lapu-Lapu City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-central-mall-lapu-lapu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Insular Square Cebu",
+   "type": "nbi-clearance-center",
+   "address": "Insular Square, Cebu City",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-insular-square-cebu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sands Danao",
+   "type": "nbi-clearance-center",
+   "address": "SANDS Gateway Arcade, Danao City, Cebu",
+   "phones": [],
+   "emails": [],
+   "place": "cebu",
+   "id": "nbi-sands-danao"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Dumaguete District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Area, Dumaguete City",
+   "phones": [],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "nbi-dumaguete-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bayawan City",
+   "type": "nbi-clearance-center",
+   "address": "New Government Center, Bayawan City",
+   "phones": [],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "nbi-bayawan-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Ayungon Negros Oriental",
+   "type": "nbi-clearance-center",
+   "address": "Ayungon Gymnasium, Ayungon, Negros Oriental",
+   "phones": [],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "nbi-ayungon-negros-oriental"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tagbilaran District Office",
+   "type": "nbi-district-office",
+   "address": "New Capitol Site, Tagbilaran City, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "nbi-tagbilaran-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Miguel Bohol",
+   "type": "nbi-clearance-center",
+   "address": "Poblacion, San Miguel, Bohol",
+   "phones": [],
+   "emails": [],
+   "place": "bohol",
+   "id": "nbi-san-miguel-bohol"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Eastern Visayas Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "NBI Building, Tacloban City",
+   "phones": [],
+   "emails": [],
+   "place": "leyte",
+   "id": "nbi-eastern-visayas-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Tacloban",
+   "type": "nbi-district-office",
+   "address": "DOLE Compound, Tacloban City",
+   "phones": [],
+   "emails": [],
+   "place": "leyte",
+   "id": "nbi-ossco-tacloban"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sogod Southern Leyte",
+   "type": "nbi-clearance-center",
+   "address": "Brgy. Zone 1, Sogod, Southern Leyte",
+   "phones": [],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "nbi-sogod-southern-leyte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Maasin Southern Leyte",
+   "type": "nbi-clearance-center",
+   "address": "Maasin City Wharf Building, Maasin City",
+   "phones": [],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "nbi-maasin-southern-leyte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Robinson’s Ormoc",
+   "type": "nbi-clearance-center",
+   "address": "Robinsons Mall, Ormoc City",
+   "phones": [],
+   "emails": [],
+   "place": "leyte",
+   "id": "nbi-robinson-s-ormoc"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Samar District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Site, Catbalogan City",
+   "phones": [],
+   "emails": [],
+   "place": "samar",
+   "id": "nbi-samar-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Calbayog City",
+   "type": "nbi-clearance-center",
+   "address": "Government Center, Calbayog City",
+   "phones": [],
+   "emails": [],
+   "place": "samar",
+   "id": "nbi-calbayog-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Balangkayan Eastern Samar",
+   "type": "nbi-clearance-center",
+   "address": "Municipal Hall, Balangkayan, Eastern Samar",
+   "phones": [],
+   "emails": [],
+   "place": "eastern-samar",
+   "id": "nbi-balangkayan-eastern-samar"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Western Mindanao Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Corcuera St., Zamboanga City",
+   "phones": [],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "nbi-western-mindanao-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Jolo Sulu",
+   "type": "nbi-clearance-center",
+   "address": "Bangkal, Patikul, Sulu",
+   "phones": [],
+   "emails": [],
+   "place": "sulu",
+   "id": "nbi-jolo-sulu"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Zamboanga Sibugay District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Building, Ipil, Zamboanga Sibugay",
+   "phones": [],
+   "emails": [],
+   "place": "zamboanga-sibugay",
+   "id": "nbi-zamboanga-sibugay-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Dipolog District Office",
+   "type": "nbi-district-office",
+   "address": "Quezon Ave., Dipolog City",
+   "phones": [],
+   "emails": [],
+   "place": "zamboanga-del-norte",
+   "id": "nbi-dipolog-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Pagadian District Office",
+   "type": "nbi-district-office",
+   "address": "Capitol Compound, Pagadian City",
+   "phones": [],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "nbi-pagadian-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Northeastern Mindanao Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Capitol Compound, Cagayan de Oro City",
+   "phones": [],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "nbi-northeastern-mindanao-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CityMall Iponan",
+   "type": "nbi-clearance-center",
+   "address": "CityMall Iponan, Cagayan de Oro City",
+   "phones": [],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "nbi-citymall-iponan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Cagayan de Oro",
+   "type": "nbi-district-office",
+   "address": "Cagayan de Oro City",
+   "phones": [],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "nbi-ossco-cagayan-de-oro"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Gingoog City",
+   "type": "nbi-clearance-center",
+   "address": "City Hall, Gingoog City",
+   "phones": [],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "nbi-gingoog-city"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Iligan District Office",
+   "type": "nbi-district-office",
+   "address": "Badelles St., Iligan City",
+   "phones": [],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "nbi-iligan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Kapatagan Lanao del Norte",
+   "type": "nbi-clearance-center",
+   "address": "Poblacion, Kapatagan, Lanao del Norte",
+   "phones": [],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "nbi-kapatagan-lanao-del-norte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Kauswagan Lanao del Norte",
+   "type": "nbi-clearance-center",
+   "address": "Municipal Hall, Kauswagan, Lanao del Norte",
+   "phones": [],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "nbi-kauswagan-lanao-del-norte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bukidnon District Office",
+   "type": "nbi-district-office",
+   "address": "Provincial Government of Bukidnon",
+   "phones": [],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "nbi-bukidnon-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Southeastern Mindanao Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "JP Laurel Ave., Davao City",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "nbi-southeastern-mindanao-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Bansalan Davao",
+   "type": "nbi-clearance-center",
+   "address": "Public Mall, Bansalan, Davao del Sur",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "nbi-bansalan-davao"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Mati Davao",
+   "type": "nbi-clearance-center",
+   "address": "Nazareno St., Mati City, Davao Oriental",
+   "phones": [],
+   "emails": [],
+   "place": "davao-oriental",
+   "id": "nbi-mati-davao"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Davao",
+   "type": "nbi-district-office",
+   "address": "Gaisano Mall, Davao City",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "nbi-ossco-davao"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Sulop Davao del Sur",
+   "type": "nbi-clearance-center",
+   "address": "Public Market, Sulop, Davao del Sur",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "nbi-sulop-davao-del-sur"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Samal Island",
+   "type": "nbi-clearance-center",
+   "address": "Babak, Island Garden City of Samal",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "nbi-samal-island"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Kapalong Davao del Norte",
+   "type": "nbi-clearance-center",
+   "address": "LGU Compound, Kapalong, Davao del Norte",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "nbi-kapalong-davao-del-norte"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tagum District Office",
+   "type": "nbi-district-office",
+   "address": "National Highway, Tagum City",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "nbi-tagum-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CEMRO Koronadal",
+   "type": "nbi-clearance-center",
+   "address": "Ace Centerpoint, Koronadal City",
+   "phones": [],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "nbi-cemro-koronadal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Isulan Sultan Kudarat",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capitol Gym, Isulan, Sultan Kudarat",
+   "phones": [],
+   "emails": [],
+   "place": "sultan-kudarat",
+   "id": "nbi-isulan-sultan-kudarat"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI OSSCO Koronadal",
+   "type": "nbi-district-office",
+   "address": "Koronadal City Hall, Koronadal City",
+   "phones": [],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "nbi-ossco-koronadal"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Kidapawan District Office",
+   "type": "nbi-district-office",
+   "address": "Kidapawan City, Cotabato",
+   "phones": [],
+   "emails": [],
+   "place": "cotabato",
+   "id": "nbi-kidapawan-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Saranggani District Office",
+   "type": "nbi-district-office",
+   "address": "General Santos City",
+   "phones": [],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "nbi-saranggani-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI BARMM Cotabato Regional Office",
+   "type": "nbi-clearance-center",
+   "address": "Governor Gutierrez Ave., Cotabato City",
+   "phones": [],
+   "emails": [],
+   "place": "maguindanao",
+   "id": "nbi-barmm-cotabato-regional-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI CARAGA Butuan",
+   "type": "nbi-clearance-center",
+   "address": "Guingona Subdivision, Butuan City",
+   "phones": [],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "nbi-caraga-butuan"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI San Jose Dinagat Islands",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capitol, San Jose, Dinagat Islands",
+   "phones": [],
+   "emails": [],
+   "place": "dinagat-islands",
+   "id": "nbi-san-jose-dinagat-islands"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Tandag Surigao del Sur",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capitol Complex, Tandag City",
+   "phones": [],
+   "emails": [],
+   "place": "surigao-del-sur",
+   "id": "nbi-tandag-surigao-del-sur"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Agusan del Sur District Office",
+   "type": "nbi-district-office",
+   "address": "Provincial Government Center, Prosperidad, Agusan del Sur",
+   "phones": [],
+   "emails": [],
+   "place": "agusan-del-sur",
+   "id": "nbi-agusan-del-sur-district-office"
+  },
+  {
+   "agency": "nbi",
+   "name": "NBI Batanes Satellite Office",
+   "type": "nbi-clearance-center",
+   "address": "Provincial Capital Complex in Basco, Batanes",
+   "phones": [],
+   "emails": [],
+   "place": "batanes",
+   "id": "nbi-batanes-satellite-office"
   }
  ]
 }

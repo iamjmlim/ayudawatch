@@ -53,6 +53,7 @@ export const PROVINCES = [
 
 // Cities and towns whose addresses often leave out the province.
 export const CITY_TO_PROVINCE = {
+  TABUK: 'kalinga', 'SUBIC BAY FREEPORT': 'zambales', BAYAWAN: 'negros-oriental', 'CITY OF SAMAL': 'davao-del-norte',
   BAGUIO: 'benguet', 'LA TRINIDAD': 'benguet', BUTUAN: 'agusan-del-norte', 'CEBU CITY': 'cebu', MANDAUE: 'cebu', 'LAPU-LAPU': 'cebu',
   'LAPU LAPU': 'cebu', TALISAY: 'cebu', DANAO: 'cebu', TOLEDO: 'cebu', BOGO: 'cebu', 'DAVAO CITY': 'davao-del-sur', TORIL: 'davao-del-sur',
   DIGOS: 'davao-del-sur', 'CAGAYAN DE ORO': 'misamis-oriental', GINGOOG: 'misamis-oriental', 'ILOILO CITY': 'iloilo',
