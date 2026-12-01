@@ -119,6 +119,10 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '10–30', label: 'days of emergency community work' }, facts: ['For displaced and underemployed workers', 'PPE, micro-insurance and TUPAD ID', 'One household member a year'] },
     fil: { big: { value: '10–30', label: 'araw ng emergency na trabaho sa komunidad' }, facts: ['Para sa nawalan ng trabaho at underemployed', 'PPE, micro-insurance at TUPAD ID', 'Isang miyembro ng sambahayan kada taon'] },
   },
+  'pagibig-multi-purpose-loan': {
+    en: { big: { value: '90%', label: 'of your Pag-IBIG Regular Savings' }, facts: ['MPL: 1.4583% a month', 'Calamity Loan: 5.95% a year', '12 monthly savings to qualify'] },
+    fil: { big: { value: '90%', label: 'ng iyong Pag-IBIG Regular Savings' }, facts: ['MPL: 1.4583% kada buwan', 'Calamity Loan: 5.95% kada taon', '12 buwanang hulog para maging qualified'] },
+  },
   'sss-salary-loan': {
     en: { big: { value: '36', label: 'contributions for a one-month loan' }, facts: ['8% a year on the diminishing balance', '1% service fee', 'Apply online in My.SSS'] },
     fil: { big: { value: '36', label: 'hulog para sa one-month loan' }, facts: ['8% kada taon sa lumiliit na balanse', '1% na service fee', 'Mag-apply online sa My.SSS'] },
