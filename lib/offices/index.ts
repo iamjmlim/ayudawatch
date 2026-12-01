@@ -7,7 +7,7 @@ export { dialable } from './format.ts';
 
 export const OFFICES_CHECKED_ON = '2026-11-30';
 
-export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'nbi';
+export type AgencySlug = 'sss' | 'philhealth' | 'dfa' | 'bir' | 'psa' | 'lto' | 'nbi';
 export type Office = {
   id: string;
   agency: AgencySlug;
@@ -136,6 +136,26 @@ export const AGENCIES: Agency[] = [
     },
   },
   {
+    slug: 'lto',
+    name: 'LTO',
+    checkedOn: '2026-12-01',
+    source: { name: 'LTO: Directory of regional and district offices', url: 'https://lto.gov.ph/directory/' },
+    guides: ['drivers-license'],
+    calculators: [],
+    en: {
+      short: 'LTO offices',
+      plural: 'LTO district, extension and licensing offices',
+      services: 'Driver’s licenses, permits and vehicle registration. The list includes district offices, extension offices, licensing centers and driver’s license renewal offices (DLROs). Call ahead to check which services an office offers.',
+      note: 'The LTO directory hides its email addresses, so only phone numbers are shown.',
+    },
+    fil: {
+      short: 'Mga opisina ng LTO',
+      plural: 'mga district, extension at licensing office ng LTO',
+      services: 'Driver’s license, permit at rehistro ng sasakyan. Kasama sa listahan ang mga district office, extension office, licensing center at driver’s license renewal office (DLRO). Tumawag muna para malaman kung anong serbisyo ang mayroon sa opisina.',
+      note: 'Nakatago ang mga email sa directory ng LTO, kaya numero ng telepono lang ang nakalagay.',
+    },
+  },
+  {
     slug: 'nbi',
     name: 'NBI',
     checkedOn: '2026-12-01',
@@ -190,6 +210,9 @@ export const TYPE_NAMES: Record<string, Record<Locale, string>> = {
   'consular-office': { en: 'Consular office (passport)', fil: 'Consular office (passport)' },
   rdo: { en: 'Revenue District Office', fil: 'Revenue District Office' },
   'crs-outlet': { en: 'CRS outlet', fil: 'CRS outlet' },
+  'lto-district': { en: 'District office', fil: 'District office' },
+  'lto-extension': { en: 'Extension office', fil: 'Extension office' },
+  'lto-licensing': { en: 'Licensing office', fil: 'Licensing office' },
   'nbi-clearance-center': { en: 'Clearance center', fil: 'Clearance center' },
   'nbi-district-office': { en: 'District office', fil: 'District office' },
   office: { en: 'Office', fil: 'Opisina' },

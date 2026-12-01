@@ -5,6 +5,7 @@
 //   bir-rdo.json               https://www.bir.gov.ph/contactus, Regional/District Offices (saved from the page in a browser)
 //   nbi.kml                    NBI Clearance Map on https://nbi.gov.ph/clearance-office-locator/
 //   psa-crs.json               PSA CRS outlet pages, psa.gov.ph/directory/census-serbilis-center-* (saved in a browser)
+//   lto.json                   LTO regional directory tables, https://lto.gov.ph/directory/ (saved in a browser)
 //
 //   node scripts/offices/build.mjs
 //
@@ -272,13 +273,32 @@ for (const text of Object.values(JSON.parse(read('psa-crs.json')))) {
   }
 }
 
+// ---------- LTO ----------
+// lto.json: the regional directory tables on https://lto.gov.ph/directory/, saved from the page in a browser.
+// Only public-facing offices are kept (district, extension and licensing offices, license renewal offices).
+// Emails are left out: the page hides them behind Cloudflare's email protection. Rows whose table has no
+// address column (the address cell holds an email) are skipped. Chiefs' names are not used.
+for (const r of JSON.parse(read('lto.json'))) {
+  if (!/(district office|extension office|licensing center|licensing extension|renewal office|dlro)/i.test(r.n)) continue;
+  if (!r.a || /@|protected/.test(r.a)) continue;
+  const name = clean(r.n);
+  offices.push({
+    agency: 'lto',
+    name: /^LTO\b/i.test(name) ? titleCase(name) : `LTO ${/^[A-Z0-9 ,.'()-]+$/.test(name) ? titleCase(name) : name}`,
+    type: /licens|renewal|dlro/i.test(name) ? 'lto-licensing' : /extension/i.test(name) ? 'lto-extension' : 'lto-district',
+    address: clean(r.a),
+    phones: r.p ? [clean(r.p)] : [],
+    emails: [],
+  });
+}
+
 // ---------- places, ids, checks ----------
 const ids = new Set();
 const unplaced = [];
 for (const o of offices) {
   o.place = placeOf(o.address) ?? placeOf(o.name);
   if (!o.place) unplaced.push(`${o.agency}: ${o.name} | ${o.address}`);
-  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA) /, '')}`);
+  let id = slug(`${o.agency} ${o.name.replace(/^(SSS|DFA|BIR|NBI|PSA|LTO) /, '')}`);
   while (ids.has(id)) id += '-2';
   ids.add(id);
   o.id = id;

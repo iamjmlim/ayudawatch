@@ -81,6 +81,11 @@
    "group": "Metro Manila"
   },
   {
+   "slug": "pateros",
+   "name": "Pateros",
+   "group": "Metro Manila"
+  },
+  {
    "slug": "abra",
    "name": "Abra",
    "group": "Luzon"
@@ -409,6 +414,11 @@
    "slug": "samar",
    "name": "Samar",
    "group": "Visayas"
+  },
+  {
+   "slug": "sarangani",
+   "name": "Sarangani",
+   "group": "Mindanao"
   },
   {
    "slug": "siquijor",
@@ -12255,6 +12265,4506 @@
    "emails": [],
    "place": "tawi-tawi",
    "id": "psa-bongao"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Agoo District Office",
+   "type": "lto-district",
+   "address": "San Jose Sur, Agoo La Union",
+   "phones": [
+    "072-6870701"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "lto-agoo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Alaminos District Office",
+   "type": "lto-district",
+   "address": "Tanaytay, Alaminos City, Pangasinan",
+   "phones": [
+    "075-6332559"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-alaminos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Burgos District Office",
+   "type": "lto-district",
+   "address": "Poblacion, Burgos, Ilocos Norte",
+   "phones": [
+    "077-6327816"
+   ],
+   "emails": [],
+   "place": "ilocos-norte",
+   "id": "lto-burgos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Batac District Office",
+   "type": "lto-district",
+   "address": "Quiling Sur, Batac City, Ilocos Norte",
+   "phones": [
+    "077-7740615"
+   ],
+   "emails": [],
+   "place": "ilocos-norte",
+   "id": "lto-batac-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Candon District Office",
+   "type": "lto-district",
+   "address": "Bagani Camposanto, Candon City, Ilocos Sur",
+   "phones": [
+    "077-6043344"
+   ],
+   "emails": [],
+   "place": "ilocos-sur",
+   "id": "lto-candon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dagupan District Office (Registration)",
+   "type": "lto-district",
+   "address": "Sitio America, Brgy. Bonuan Binloc, Dagupan City",
+   "phones": [
+    "075-6321388"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-dagupan-district-office-registration"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dagupan District Office (Licensing)",
+   "type": "lto-licensing",
+   "address": "Sitio America, Brgy. Bonuan Binloc, Dagupan City",
+   "phones": [
+    "075-6321388"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-dagupan-district-office-licensing"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Laoag District Office",
+   "type": "lto-district",
+   "address": "55-C Vira, Laoag City",
+   "phones": [
+    "077-7843645"
+   ],
+   "emails": [],
+   "place": "ilocos-norte",
+   "id": "lto-laoag-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lingayen District Office",
+   "type": "lto-district",
+   "address": "Capitol Compound, Lingayen, Pangasinan",
+   "phones": [
+    "075-6492332"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-lingayen-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Naguilian District Office",
+   "type": "lto-district",
+   "address": "Cabaritan Sur, Naguilian, La Union",
+   "phones": [
+    "072-6091340"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "lto-naguilian-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Carlos District Office",
+   "type": "lto-district",
+   "address": "Rizal Avenue, San Carlos City, Pangasinan",
+   "phones": [
+    "075-6157042"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-san-carlos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Fernando La Union Licensing Center",
+   "type": "lto-licensing",
+   "address": "Aguila Road, City of San Fernando, La Union",
+   "phones": [
+    "072-6070635"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "lto-san-fernando-la-union-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Fernando District Office",
+   "type": "lto-district",
+   "address": "Aguila Road, City of San Fernando, La Union",
+   "phones": [
+    "072-6102311"
+   ],
+   "emails": [],
+   "place": "la-union",
+   "id": "lto-san-fernando-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Rosales District Office",
+   "type": "lto-district",
+   "address": "Carmay East, Rosales, Pangasinan",
+   "phones": [
+    "075-6325633"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-rosales-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Binalonan District Office (formerly Urdaneta DO) - Registration",
+   "type": "lto-district",
+   "address": "Linmansangan, Binalonan, Pangasinan",
+   "phones": [
+    "075-6153646"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-binalonan-district-office-formerly-urdaneta-do-registration"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Binalonan District Office (formerly Urdaneta DO) -Licensing",
+   "type": "lto-licensing",
+   "address": "Linmansangan, Binalonan, Pangasinan",
+   "phones": [
+    "075-6153646"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-binalonan-district-office-formerly-urdaneta-do-licensing"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO CB Mall Urdaneta Driver's Licensing Renewal Office",
+   "type": "lto-licensing",
+   "address": "Nancayasan, Urdaneta City, Pangasinan",
+   "phones": [
+    "075-0255212"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-cb-mall-urdaneta-driver-s-licensing-renewal-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Ildefonso District Office (formerly Vigan DO)",
+   "type": "lto-district",
+   "address": "Poblacion East, San Ildefonso, Ilocos Sur",
+   "phones": [
+    "077-6045571"
+   ],
+   "emails": [],
+   "place": "ilocos-sur",
+   "id": "lto-san-ildefonso-district-office-formerly-vigan-do"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bayambang District Office",
+   "type": "lto-district",
+   "address": "J.P. Rizal Street, Poblacion Sur, Bayambang, Pangasinan",
+   "phones": [
+    "075-5247631"
+   ],
+   "emails": [],
+   "place": "pangasinan",
+   "id": "lto-bayambang-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Alicia District Office",
+   "type": "lto-district",
+   "address": "Brgy. Sta. Cruz Bypass Rd., Alicia, Isabela",
+   "phones": [
+    "09553849156"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-alicia-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Aparri District Office",
+   "type": "lto-district",
+   "address": "Minanga, Aparri, Cagayan",
+   "phones": [
+    "09554981196"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-aparri-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Aritao Extension Office",
+   "type": "lto-extension",
+   "address": "Aritao Growth Center, Banganan, Aritao, Nueva Vizcaya",
+   "phones": [
+    "09173864838"
+   ],
+   "emails": [],
+   "place": "nueva-vizcaya",
+   "id": "lto-aritao-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Basco District Office",
+   "type": "lto-district",
+   "address": "Kaybaloganan, Basco, Batanes",
+   "phones": [
+    "09096801974"
+   ],
+   "emails": [],
+   "place": "batanes",
+   "id": "lto-basco-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bayombong District Office",
+   "type": "lto-district",
+   "address": "Capitol Compund, Bayombong, Nueva Vizcaya",
+   "phones": [
+    "09983923081/ 09166213577"
+   ],
+   "emails": [],
+   "place": "nueva-vizcaya",
+   "id": "lto-bayombong-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cabagan Extension Office",
+   "type": "lto-extension",
+   "address": "Magassi, Cabagan, Isabela",
+   "phones": [
+    "09364959628"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-cabagan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cabarroguis District Office",
+   "type": "lto-district",
+   "address": "Zamora, Cabarroguis, Quirino",
+   "phones": [
+    "09692338054"
+   ],
+   "emails": [],
+   "place": "quirino",
+   "id": "lto-cabarroguis-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cauayan District Office",
+   "type": "lto-district",
+   "address": "Cabaruan, Cauayan City, Isabela",
+   "phones": [
+    "09267544612"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-cauayan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Gattaran District Office",
+   "type": "lto-district",
+   "address": "Centro Sur, Gattaran, Cagayan",
+   "phones": [
+    "09555560418"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-gattaran-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ilagan District Office",
+   "type": "lto-district",
+   "address": "Osmeña, Ilagan City, Isabela",
+   "phones": [
+    "09532378751"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-ilagan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tuao Extension Office",
+   "type": "lto-extension",
+   "address": "Lakambini. Tuao, Cagayan",
+   "phones": [
+    "09958228989"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-tuao-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Roxas District Office",
+   "type": "lto-district",
+   "address": "Magno Compound, Bypass Rd., San Antonio, Roxas, Isabela",
+   "phones": [
+    "09532378751"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-roxas-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sanchez Mira District Office",
+   "type": "lto-district",
+   "address": "Centro 02, Sanchez Mira, Cagayan",
+   "phones": [
+    "09455493415"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-sanchez-mira-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Isidro District Office",
+   "type": "lto-district",
+   "address": "Ramos East,San Isidro, Isabela",
+   "phones": [
+    "09172009900"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-san-isidro-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Santiago Extension Office",
+   "type": "lto-extension",
+   "address": ".Four Lanes, Brgy. Malvar, Santiago City, Isabela",
+   "phones": [
+    "09278101247"
+   ],
+   "emails": [],
+   "place": "isabela",
+   "id": "lto-santiago-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tuguegarao District Office",
+   "type": "lto-district",
+   "address": "Main Avenue Brgy. San Gabriel, Tuguegarao City, Cagayan",
+   "phones": [
+    "09752315863"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-tuguegarao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tuguegarao Licensing Center",
+   "type": "lto-licensing",
+   "address": "Main Avenue Brgy. San Gabriel, Tuguegarao City, Cagayan",
+   "phones": [
+    "09750576608/ 078-844-8046"
+   ],
+   "emails": [],
+   "place": "cagayan",
+   "id": "lto-tuguegarao-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Aliaga District Office",
+   "type": "lto-district",
+   "address": "E Square Bldg, Poblacion East II, Aliaga, Nueva Ecija",
+   "phones": [
+    "09984781822"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-aliaga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Angeles District Office",
+   "type": "lto-district",
+   "address": "McArthur Hiway, Brgy. Sto.Domingo, Angeles City",
+   "phones": [
+    "0929-3195811"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-angeles-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Angeles Extension Office",
+   "type": "lto-extension",
+   "address": "3F Marquee Mall, Angeles City, Pampanga",
+   "phones": [
+    "0949-906-6549"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-angeles-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Balanga District Office",
+   "type": "lto-district",
+   "address": "Gov't Center, Ala-Uli, Pilar, Bataan",
+   "phones": [
+    "0905-271-1384"
+   ],
+   "emails": [],
+   "place": "bataan",
+   "id": "lto-balanga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Baler District Office",
+   "type": "lto-district",
+   "address": "Brgy. Bacong, San Luis, Aurora",
+   "phones": [
+    "0917-709-1509"
+   ],
+   "emails": [],
+   "place": "aurora",
+   "id": "lto-baler-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Baliuag Extension Office",
+   "type": "lto-extension",
+   "address": "SM BALIWAG TRANSPORT TERMINAL, DRT Highway, Pagala, Baliwag City, Bulacan",
+   "phones": [
+    "09216156717"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-baliuag-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Baloc District Office",
+   "type": "lto-district",
+   "address": "Purok III Baloc, Sto. Domingo, Nueva Ecija",
+   "phones": [
+    "(0945)5249500"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-baloc-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bataan Licensing Center",
+   "type": "lto-licensing",
+   "address": "Gov't Center, Ala-Uli, Pilar, Bataan",
+   "phones": [
+    "047-613-54-81"
+   ],
+   "emails": [],
+   "place": "bataan",
+   "id": "lto-bataan-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bocaue Extension Office",
+   "type": "lto-extension",
+   "address": "9022 McArthur Highway, Lolomboy, Bocaue, Bulacan",
+   "phones": [
+    "0966-568-1534"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-bocaue-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bulacan Licensing Center",
+   "type": "lto-licensing",
+   "address": "McArthur Hiway, Tabang, Guiguinto, Bulacan",
+   "phones": [
+    "0931-207-9071"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-bulacan-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bustos Extension Office",
+   "type": "lto-extension",
+   "address": "111 General Alejo G. Santos Hwy, Bustos, Bulacan",
+   "phones": [
+    "09491006603"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-bustos-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cabanatuan District Office",
+   "type": "lto-district",
+   "address": "Sumacab Este, Cabanatuan City, Nueva Ecija",
+   "phones": [
+    "09257861208"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-cabanatuan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Capas Extension Office",
+   "type": "lto-extension",
+   "address": "McArthur Hiway, Dolores, Capas, Tarlac",
+   "phones": [
+    "0917-699-5339"
+   ],
+   "emails": [],
+   "place": "tarlac",
+   "id": "lto-capas-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Castillejos Extension Office",
+   "type": "lto-extension",
+   "address": "Purok 1, San Agustin, Castillejos, Zambales",
+   "phones": [
+    "047-639-6809"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "lto-castillejos-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-Robinsons Starmills",
+   "type": "lto-licensing",
+   "address": "Level 2, Robinsons Starmills, City of San Fernando, Pampanga",
+   "phones": [
+    "045-457-6978"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-dlro-robinsons-starmills"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-Robinsons Malolos",
+   "type": "lto-licensing",
+   "address": "Level 4, Robinsons Place, Malolos, Bulacan",
+   "phones": [
+    "044-305-4120"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-dlro-robinsons-malolos"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-SM Pulilan",
+   "type": "lto-licensing",
+   "address": "SM Pulilan, Sto. Cristo, Pulilan, Bulacan",
+   "phones": [
+    "9171676799"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-dlro-sm-pulilan"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-SM San Jose Del Monte",
+   "type": "lto-licensing",
+   "address": "Basement 2, SM City San Jose Del Monte, Quirino Hiway, San Jose Del Monte City, Bulacan",
+   "phones": [
+    "0921-5263681"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-dlro-sm-san-jose-del-monte"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-SM Telabastagan",
+   "type": "lto-licensing",
+   "address": "2nd Floor, Near Cinemas, SM City Telabastagan, City of San Fernando, Pampanga",
+   "phones": [
+    "9067171787"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-dlro-sm-telabastagan"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO-Vista Mall Bataan",
+   "type": "lto-licensing",
+   "address": "2nd Floor Vista Mall, Cupang Proper, Balanga, Bataan",
+   "phones": [
+    "0939-9142-778"
+   ],
+   "emails": [],
+   "place": "bataan",
+   "id": "lto-dlro-vista-mall-bataan"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Gapan District Office",
+   "type": "lto-district",
+   "address": "San Roque Gapan City, Nueva Ecija",
+   "phones": [
+    "0908-8936249"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-gapan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Guagua District Office",
+   "type": "lto-district",
+   "address": "Brgy. Quilo, San Matias, Guagua, Pampanga",
+   "phones": [
+    "(045) 402-6785"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-guagua-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Iba District Office",
+   "type": "lto-district",
+   "address": "Balili, Palanginan, Iba, Zambales",
+   "phones": [
+    "(047) 602-7762"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "lto-iba-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mabalacat District Office",
+   "type": "lto-district",
+   "address": "2F Marina Arcade, Dau, Mabalacat, Pampanga",
+   "phones": [
+    "0949-304-9888"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-mabalacat-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mabiga Extension Office",
+   "type": "lto-extension",
+   "address": "McArthur Highway, Mabiga, Mabalacat City, Pampanga",
+   "phones": [
+    "(045) 649-4465"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-mabiga-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Malolos District Office",
+   "type": "lto-district",
+   "address": "McArthur Hiway, Tabang, Guiguinto, Bulacan",
+   "phones": [
+    "(044)795-5559 / 09276033523"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-malolos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Marilao Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. Patubig, Marilao, Bulacan",
+   "phones": [
+    "09155896178"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-marilao-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Meycauayan District Office",
+   "type": "lto-district",
+   "address": "Brgy. Camalig, Meycauayan, Bulacan",
+   "phones": [
+    "09184136770"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-meycauayan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Nueva Ecija Licensing Center",
+   "type": "lto-licensing",
+   "address": "Sumacab Este, Cabanatuan City, Nueva Ecija",
+   "phones": [
+    "0966-632-6955"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-nueva-ecija-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Obando Extension Office",
+   "type": "lto-extension",
+   "address": "Claridades St., Catanghalan, Obando, Bulacan",
+   "phones": [
+    "02-882-14942"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-obando-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Olongapo District Office",
+   "type": "lto-district",
+   "address": "Gordon Ave. Pagasa, Olongapo City",
+   "phones": [
+    "9954196657"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "lto-olongapo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Orani District Office",
+   "type": "lto-district",
+   "address": "Roman Super Highway, Brgy. Doña, Orani, Bataan",
+   "phones": [
+    "0950 542 6959"
+   ],
+   "emails": [],
+   "place": "bataan",
+   "id": "lto-orani-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Palayan Extension Office",
+   "type": "lto-extension",
+   "address": "Singalat, Palayan City, Nueva Ecija",
+   "phones": [
+    "0975-709-5246"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-palayan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Paniqui District Office",
+   "type": "lto-district",
+   "address": "Brgy. Estacion, Paniqui, Tarlac",
+   "phones": [
+    "0962-511-9126"
+   ],
+   "emails": [],
+   "place": "tarlac",
+   "id": "lto-paniqui-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Fernando District Office",
+   "type": "lto-district",
+   "address": "Brgy. Alasas, City of San Fernando, Pampanga",
+   "phones": [
+    "0992-743-2094"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-san-fernando-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Fernando Licensing Center",
+   "type": "lto-licensing",
+   "address": "Capitol Compound, Sto. Nino, City of San Fernando, Pampanga",
+   "phones": [
+    "045-892-56-18 / 09557016983"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-san-fernando-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Jose City District Office",
+   "type": "lto-district",
+   "address": "Zone 1B, Brgy. Tulat, San Jose City, Nueva Ecija",
+   "phones": [
+    "044-940-9606"
+   ],
+   "emails": [],
+   "place": "nueva-ecija",
+   "id": "lto-san-jose-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Jose del Monte Extension Office",
+   "type": "lto-extension",
+   "address": "Linawan, Muzon, San Jose del Monte, Bulacan",
+   "phones": [
+    "0920-525-9103"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-san-jose-del-monte-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Rafael District Office",
+   "type": "lto-district",
+   "address": "Balubaran St. Sampaloc,San Rafael, Bulacan",
+   "phones": [
+    "09171369711"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-san-rafael-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Simon District Office",
+   "type": "lto-district",
+   "address": "Global Plaza, Quezon Road, San Isidro, San Simon, Pampanga",
+   "phones": [
+    "0976-208-3452"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-san-simon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sta. Ana Extension Office",
+   "type": "lto-extension",
+   "address": "M&L Business Complex, San Bartolome, Sta. Ana, Pampanga",
+   "phones": [
+    "09081828042"
+   ],
+   "emails": [],
+   "place": "pampanga",
+   "id": "lto-sta-ana-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sta. Maria District Office",
+   "type": "lto-district",
+   "address": "Governor Fortunato Halili Avenue, Barangay Bagbaguin, Santa Maria, Bulacan",
+   "phones": [
+    "0969-239-9102 / 0946-132-3467"
+   ],
+   "emails": [],
+   "place": "bulacan",
+   "id": "lto-sta-maria-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO SBMA Extension Office",
+   "type": "lto-extension",
+   "address": "308 Canal Road, SBFPZ, Olongapo City",
+   "phones": [
+    "047-2523728"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "lto-sbma-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tarlac District Office",
+   "type": "lto-district",
+   "address": "JG Perez Ave. Barangay Binauganan, Tarlac City",
+   "phones": [
+    "(045) 931-7065"
+   ],
+   "emails": [],
+   "place": "tarlac",
+   "id": "lto-tarlac-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tarlac Licensing Center",
+   "type": "lto-licensing",
+   "address": "3F Metrotown Mall, Sto. Cristo, Tarlac City",
+   "phones": [
+    "(045) 456-0250"
+   ],
+   "emails": [],
+   "place": "tarlac",
+   "id": "lto-tarlac-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Zambales Licensing Center",
+   "type": "lto-licensing",
+   "address": "Gordon Ave. Pagasa, Olongapo City",
+   "phones": [
+    "09304353880"
+   ],
+   "emails": [],
+   "place": "zambales",
+   "id": "lto-zambales-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cavite District Office",
+   "type": "lto-district",
+   "address": "Brgy. Magdalo (Putol), Kawit, Cavite",
+   "phones": [
+    "(046) 472-7744"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-cavite-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cavite Licensing Center",
+   "type": "lto-licensing",
+   "address": "Brgy. Magdalo (Putol), Kawit, Cavite",
+   "phones": [
+    "(046) 886-1342"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-cavite-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bacoor District Office",
+   "type": "lto-district",
+   "address": "Revilla Business Park Brgy. Habay II Bacoor City, Cavite",
+   "phones": [
+    "(046) 471-1604"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-bacoor-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Imus District Office",
+   "type": "lto-district",
+   "address": "Open Canal Road, Malagasang, 2-C,Imus City, Cavite",
+   "phones": [
+    "(046) 434-6826"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-imus-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Carmona District Office",
+   "type": "lto-district",
+   "address": "Verdants Square Governors Drive Brgy Mabuhay Carmona Cavite",
+   "phones": [
+    "(046) 433 3492"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-carmona-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO General Trias District Office",
+   "type": "lto-district",
+   "address": "Bypass Road, Brgy. San Juan 2, General Trias, Cavite",
+   "phones": [
+    "(046) 8751164"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-general-trias-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dasmariñas District Office",
+   "type": "lto-district",
+   "address": "Carungcong Cmpd., Brgy Sabang, Dasmariñas Cavite",
+   "phones": [
+    "(046)489-7988"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-dasmarinas-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tagaytay District Office",
+   "type": "lto-district",
+   "address": "AREZA Compound, Kaybagal South, Tagaytay City, Cavite",
+   "phones": [
+    "(046) 423-0341"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-tagaytay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Naic Extension Office",
+   "type": "lto-extension",
+   "address": "LTO Compound, A Soriano Hi-way Brgy. Timalan Balsahan, Naic, Cavite",
+   "phones": [
+    "(046) 443-2137"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-naic-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Imus",
+   "type": "lto-licensing",
+   "address": "3rd Floor, Robinson's Place Imus, Tanzang Luma V, Imus City, Cavite",
+   "phones": [
+    "0954 150 1762"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-dlro-imus"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO SM Trece Martires",
+   "type": "lto-licensing",
+   "address": "Basement SM City Trece Martires Capitol Compound Trece Martires, Cavite",
+   "phones": [
+    "(046) - 894-8335"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-dlro-sm-trece-martires"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Dasmariñas",
+   "type": "lto-licensing",
+   "address": "3rd Flr Robinson's Place, Dasmariñas Cavite",
+   "phones": [
+    "(046) 853-4146"
+   ],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-dlro-dasmarinas"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dasmariñas Extension Office",
+   "type": "lto-extension",
+   "address": "2nd Floor, The District Mall, Brgy Salawag, Dasmariñas, Cavite",
+   "phones": [],
+   "emails": [],
+   "place": "cavite",
+   "id": "lto-dasmarinas-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Pablo District Office",
+   "type": "lto-district",
+   "address": "Alaminos MVIC Compound, Barangay San Benito, Alaminos, Laguna",
+   "phones": [
+    "(0998) 925 2079"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-san-pablo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cabuyao District Office",
+   "type": "lto-district",
+   "address": "Areza Town Center, Brgy Canlalay, Biñan, Laguna",
+   "phones": [
+    "(0906) 878 4513"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-cabuyao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calamba District Office",
+   "type": "lto-district",
+   "address": "LTO Cmpd Brgy Uno Crossing, Calamba, Laguna",
+   "phones": [
+    "(0993) 359 3109"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-calamba-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pagsanjan District Office",
+   "type": "lto-district",
+   "address": "Areza Compound Brgy. Biñan Pagsanjan Laguna",
+   "phones": [
+    "(0906) 324 2279"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-pagsanjan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sta Cruz District Office",
+   "type": "lto-district",
+   "address": "Brgy. Santa Clara Sur, Pila, Laguna",
+   "phones": [
+    "(049) 559-0072"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-sta-cruz-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Pedro Extension Office",
+   "type": "lto-extension",
+   "address": "Atienza Compound, Barangay Nueva, San Pedro City, Laguna",
+   "phones": [
+    "(02) 8373-8803"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-san-pedro-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Pablo Licensing Center",
+   "type": "lto-licensing",
+   "address": "Brgy. San Nicolas, San Pablo City, Laguna",
+   "phones": [
+    "(0936) 695-8680"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-san-pablo-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Sta Rosa",
+   "type": "lto-licensing",
+   "address": "3rd Floor, Robinson's Market, Sta. Rosa, Laguna",
+   "phones": [
+    "(049)-535-3209"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-dlro-sta-rosa"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO San Pedro",
+   "type": "lto-licensing",
+   "address": "179 Manila South Road, San Pedro, 4023 Laguna",
+   "phones": [
+    "(02) 8656-9441"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-dlro-san-pedro"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Southwoods",
+   "type": "lto-licensing",
+   "address": "3rd Floor Southwoods Mall, Brgy. San Francisco, Biñan, Laguna",
+   "phones": [
+    "(049) 508-7432 (049) 254-0293"
+   ],
+   "emails": [],
+   "place": "laguna",
+   "id": "lto-dlro-southwoods"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lipa District Office",
+   "type": "lto-district",
+   "address": "Olan's Place, Brgy. Maraouy, Lipa City, Batangas",
+   "phones": [
+    "(0945) 266 4969"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-lipa-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Batangas District Office",
+   "type": "lto-district",
+   "address": "Areza Compound, Brgy Concepcion, Batangas City",
+   "phones": [
+    "043-740-9738"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-batangas-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Batangas City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Areza Compound, Brgy Concepcion, Batangas City",
+   "phones": [
+    "(043) 773-9064"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-batangas-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Balayan District Office",
+   "type": "lto-district",
+   "address": "Brgy. Calzada, Ermita, Balayan, Batangas",
+   "phones": [
+    "(043) 727-6973 / 09977959627"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-balayan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tanauan District Office",
+   "type": "lto-district",
+   "address": "#791 Brgy. Darasa, Tanauan City, Batangas",
+   "phones": [
+    "(043)727-2658"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-tanauan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Taal District Office",
+   "type": "lto-district",
+   "address": "Taal Sports Complex Brgy. Tierra Alta, Taal, Batangas",
+   "phones": [
+    "(043) 740 4039 / 0919819544"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-taal-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Lipa",
+   "type": "lto-licensing",
+   "address": "2nd flr. Robinsons Place, Brgy. Mataasnalupa, Lipa City, Batangas",
+   "phones": [
+    "9273882403"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-dlro-lipa"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Lemery",
+   "type": "lto-licensing",
+   "address": "Ground Flr. Xentromall Bldg. Brgy. Malinis Lemery, Batangas",
+   "phones": [
+    "(043) 341-7476"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-dlro-lemery"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Batangas",
+   "type": "lto-licensing",
+   "address": "Ground Floor, SM City Batangas, Pallocan West, Batangas City, Batangas",
+   "phones": [
+    "(043)311-1876"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-dlro-batangas"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bauan Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. As-is, Bauan, Batangas",
+   "phones": [
+    "09499432097"
+   ],
+   "emails": [],
+   "place": "batangas",
+   "id": "lto-bauan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Antipolo District Office",
+   "type": "lto-district",
+   "address": "165 Provincial Road Brgy Dela Paz Antipolo City",
+   "phones": [
+    "09452261769"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-antipolo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Morong District Office",
+   "type": "lto-district",
+   "address": "Sitio Paglabas MLA East Road, Brgy San Pedro, Morong, Rizal",
+   "phones": [
+    "0906-922-2857"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-morong-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Binangonan Extension Office",
+   "type": "lto-extension",
+   "address": "Bldg. B New Binangonan Public Market, Brgy. Tagpos, Binangonan Rizal",
+   "phones": [
+    "0976-565-5057 / 0976-148-2781"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-binangonan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Taytay Extension Office",
+   "type": "lto-extension",
+   "address": "168 Velasquez St Brgy San Juan, Taytay, Rizal",
+   "phones": [
+    "8532-2510"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-taytay-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cainta Extension Office",
+   "type": "lto-extension",
+   "address": "Bazaar City 9GMC Compound, Felix Ave. Brgy. Sto. Domingo, Cainta Rizal",
+   "phones": [
+    "0917 515 5081"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-cainta-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tanay District Office",
+   "type": "lto-district",
+   "address": "Sitio Lubigan Plaza Aldea Tanay Rizal",
+   "phones": [
+    "2851659 / 0926 386 7025"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-tanay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Montalban Extension Office",
+   "type": "lto-extension",
+   "address": "Bona Bldg, Mayon Avenue, Barangay San Jose, Montalban, Rizal",
+   "phones": [
+    "0951-306-7783"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-montalban-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Mateo Extension Office",
+   "type": "lto-extension",
+   "address": "122 Gen Luna St., Brgy Ampid 1, San Mateo RIzal",
+   "phones": [
+    "0953-836-8216"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-san-mateo-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Cainta",
+   "type": "lto-licensing",
+   "address": "3rd Floor Robinsons Place Brgy Sto Domingo, Cainta, Rizal",
+   "phones": [
+    "0905-948-1348"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-dlro-cainta"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Antipolo",
+   "type": "lto-licensing",
+   "address": "Lingkod Pinoy Center, 2nd level Robinson's Place, Brgy Dela Paz, Antipolo City, Rizal",
+   "phones": [
+    "0917-552-2844 / (02) 85118957"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-dlro-antipolo"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Montalban",
+   "type": "lto-licensing",
+   "address": "Unit L2-106-108 2nd floor Montalban Town Center, San Jose Rodriguez, Rizal",
+   "phones": [
+    "0977-306-6963"
+   ],
+   "emails": [],
+   "place": "rizal",
+   "id": "lto-dlro-montalban"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lucena District Office",
+   "type": "lto-district",
+   "address": "Lucena Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City",
+   "phones": [
+    "(042) 373-0541"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-lucena-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Gumaca District Office",
+   "type": "lto-district",
+   "address": "Maharlika Highway Brgy. Panikihan, Gumaca,Quezon",
+   "phones": [
+    "(042) 3176418 / (042) 3173138"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-gumaca-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Alabat Extension Office",
+   "type": "lto-extension",
+   "address": "Barangay 5 Poblacion Alabat, Quezon",
+   "phones": [
+    "0917-556-8926"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-alabat-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Candelaria Extension Office",
+   "type": "lto-extension",
+   "address": "Maharlika Highway Brgy. Bukal Sur, Candelaria, Quezon",
+   "phones": [
+    "(042)784-5716 / 09557423239"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-candelaria-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Catanauan Extension Office",
+   "type": "lto-extension",
+   "address": "Lopez - Catanauan RD Brgy Canculajao Catanauan, Quezon",
+   "phones": [
+    "(042) 788-8715"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-catanauan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tagkawayan Extension Office",
+   "type": "lto-extension",
+   "address": "Quirino Highway, Brgy. Munting Parang, Tagkawayan, Quezon",
+   "phones": [
+    "(042)717-7380"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-tagkawayan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lucena City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Lucena Grand Central Terminal, Brgy. Ilayang Dupay, Lucena City",
+   "phones": [
+    "0938-621-6313"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-lucena-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Infanta Extension Office",
+   "type": "lto-extension",
+   "address": "Barangay Pilaway, Infanta, Quezon",
+   "phones": [
+    "0956-318-5838"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-infanta-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Pacific Mall Lucena",
+   "type": "lto-licensing",
+   "address": "M.L. Tagarao St. Pacific Mall Brgy 03, Lucena City",
+   "phones": [
+    "0915-7622-110"
+   ],
+   "emails": [],
+   "place": "quezon",
+   "id": "lto-dlro-pacific-mall-lucena"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calapan District Office",
+   "type": "lto-district",
+   "address": "Dolce Casa Di Jo Ville, Brgy. Tawiran, Calapan City, Oriental Mindoro",
+   "phones": [
+    "09660220079"
+   ],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "lto-calapan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pinamalayan District Office",
+   "type": "lto-district",
+   "address": "Brgy. Papandayan, Pinamalayan, Oriental Mindoro",
+   "phones": [
+    "(043) 284-4521"
+   ],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "lto-pinamalayan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Victoria Extension Office",
+   "type": "lto-extension",
+   "address": "Ali-Ali St., Brgy. Poblacion III, Victoria, Oriental Mindoro",
+   "phones": [
+    "(043) 441-3769"
+   ],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "lto-victoria-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Roxas Or. Mindoro Extension Office",
+   "type": "lto-extension",
+   "address": "Dr. Leon Cusi St., Brgy. Paclasan, Roxas, Oriental Mindoro",
+   "phones": [
+    "(043) 289-7169"
+   ],
+   "emails": [],
+   "place": "oriental-mindoro",
+   "id": "lto-roxas-or-mindoro-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Jose District Office",
+   "type": "lto-district",
+   "address": "Brgy. Bubog, San Jose, Occidental Mindoro",
+   "phones": [
+    "09658295511"
+   ],
+   "emails": [],
+   "place": "occidental-mindoro",
+   "id": "lto-san-jose-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sablayan Extension Office",
+   "type": "lto-extension",
+   "address": "Sitio Tuburan, Brgy. Poblacion, Sablayan, Occidental Mindoro",
+   "phones": [
+    "09648245946"
+   ],
+   "emails": [],
+   "place": "occidental-mindoro",
+   "id": "lto-sablayan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mamburao District Office",
+   "type": "lto-district",
+   "address": "National Road, Brgy. Payompon,Mamburao, Occidental Mindoro",
+   "phones": [
+    "09458447443"
+   ],
+   "emails": [],
+   "place": "occidental-mindoro",
+   "id": "lto-mamburao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Boac District Office",
+   "type": "lto-district",
+   "address": "Brgy. Bangbangalon, Boac, Marinduque",
+   "phones": [
+    "(042) 311-1526"
+   ],
+   "emails": [],
+   "place": "marinduque",
+   "id": "lto-boac-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Romblon District Office",
+   "type": "lto-district",
+   "address": "J.P. Rizal St., Brgy. Tabing Dagat, Odiongan, Romblon",
+   "phones": [
+    "09489918614 (043) 567-2111"
+   ],
+   "emails": [],
+   "place": "romblon",
+   "id": "lto-romblon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Agustin Extension Office",
+   "type": "lto-extension",
+   "address": "Poblacion, San Agustin, Romblon",
+   "phones": [
+    "09159781287"
+   ],
+   "emails": [],
+   "place": "romblon",
+   "id": "lto-san-agustin-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Palawan District Office",
+   "type": "lto-district",
+   "address": "Talapichi Bldg., Rizal Avenue, Puerto Princesa City. Palawan",
+   "phones": [
+    "(048) 434-0562"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-palawan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Palawan Extension Office",
+   "type": "lto-extension",
+   "address": "Robinson's Place, Puerto Princesa City, Palawan",
+   "phones": [
+    "09155009210"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-palawan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Brooke's Point Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. Tub-tub, Brooke's Point, Palawan",
+   "phones": [
+    "09175002449"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-brooke-s-point-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Coron Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy Dipulao, Coron, Palawan",
+   "phones": [
+    "09128728320"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-coron-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Narra Extension Office",
+   "type": "lto-extension",
+   "address": "Magsaysay Ave. Narra, Narra, Palawan",
+   "phones": [
+    "09386508423"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-narra-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Roxas Extension Office",
+   "type": "lto-extension",
+   "address": "San Nicolas, Roxas, Palawan",
+   "phones": [
+    "09175263172"
+   ],
+   "emails": [],
+   "place": "palawan",
+   "id": "lto-roxas-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Daet District Office",
+   "type": "lto-district",
+   "address": "Purok 4, San Vicente Rd., Brgy. Alawihao, Daet, Camarines Norte",
+   "phones": [
+    "0907-660-9225"
+   ],
+   "emails": [],
+   "place": "camarines-norte",
+   "id": "lto-daet-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ragay District Office",
+   "type": "lto-district",
+   "address": "Brgy. Banga Caves, Ragay, Camarines Sur",
+   "phones": [
+    "0981-079-7839"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-ragay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pamplona District Office",
+   "type": "lto-district",
+   "address": "Brgy. Del Rosario, Pamplona, Camarines Sur",
+   "phones": [
+    "0910-308-5136"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-pamplona-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Naga District Office",
+   "type": "lto-district",
+   "address": "Feliz Plazo St., Sabang, Naga City, Camarines Sur",
+   "phones": [
+    "0985-110-2579"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-naga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pili Extension Office",
+   "type": "lto-extension",
+   "address": "Zone 4, Brgy. Cadlan, Pili, Camarines Sur",
+   "phones": [
+    "0981-160-7124"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-pili-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Partido District Office",
+   "type": "lto-district",
+   "address": "Fuentebella Highway, Tigaon, Camarines Sur",
+   "phones": [
+    "0945-807-5430"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-partido-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Iriga District Office",
+   "type": "lto-district",
+   "address": "Brgy. San isidro, Iriga City, Camarines Sur",
+   "phones": [
+    "0916-733-0237"
+   ],
+   "emails": [],
+   "place": "camarines-sur",
+   "id": "lto-iriga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Legazpi District Office",
+   "type": "lto-district",
+   "address": "Embarcadero de Legazpi, Leg.Blvrd., Legazpi City, Albay",
+   "phones": [
+    "0991-955-1678"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "lto-legazpi-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ligao District Office",
+   "type": "lto-district",
+   "address": "Brgy. Sta. Cruz, Ligao City, Albay",
+   "phones": [
+    "0915-995-0239"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "lto-ligao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tabaco District Office",
+   "type": "lto-district",
+   "address": "Brgy. Pawa, Tabaco City, Albay",
+   "phones": [
+    "0927-8933209"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "lto-tabaco-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sorsogon District Office",
+   "type": "lto-district",
+   "address": "Brgy. Cabid-an, Sorsogon City",
+   "phones": [
+    "0970-309-9557"
+   ],
+   "emails": [],
+   "place": "sorsogon",
+   "id": "lto-sorsogon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Irosin District Office",
+   "type": "lto-district",
+   "address": "Tulay Bagsangan Irosin Sorsogon",
+   "phones": [
+    "0991-762-3543"
+   ],
+   "emails": [],
+   "place": "sorsogon",
+   "id": "lto-irosin-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Virac District Office",
+   "type": "lto-district",
+   "address": "San Isidro Village, Virac, Catanduanes",
+   "phones": [
+    "0919-539-4492"
+   ],
+   "emails": [],
+   "place": "catanduanes",
+   "id": "lto-virac-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Masbate District Office",
+   "type": "lto-district",
+   "address": "NFA Compound, Osmeña st. Brgy. Espinosa Masbate City",
+   "phones": [
+    "0975-047-2061"
+   ],
+   "emails": [],
+   "place": "masbate",
+   "id": "lto-masbate-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cataingan District Office",
+   "type": "lto-district",
+   "address": "Sitio Alimango, Barangay Concepcion, Cataingan Masbate City",
+   "phones": [
+    "0963-4455-021"
+   ],
+   "emails": [],
+   "place": "masbate",
+   "id": "lto-cataingan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Labo District Office",
+   "type": "lto-district",
+   "address": "Sanfuego Building Hillcrest Subd., Brgy Bulhao, Labo Camarines Norte",
+   "phones": [
+    "0963-712-8960"
+   ],
+   "emails": [],
+   "place": "camarines-norte",
+   "id": "lto-labo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Polangui Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy Sugcad, Polangui, Albay",
+   "phones": [
+    "0929-499-9577"
+   ],
+   "emails": [],
+   "place": "albay",
+   "id": "lto-polangui-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bacolod City District Office",
+   "type": "lto-district",
+   "address": "Purok Manayawsayaw, Brgy. Mansilingan Bacolod City",
+   "phones": [
+    "09452246332"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-bacolod-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Iloilo City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Quintin Salas, Jaro, Iloilo City",
+   "phones": [
+    "09155966515"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-iloilo-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cadiz City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Zone 1, Cadiz City, Negros Occidental",
+   "phones": [
+    "0969-141-8311 034-466-5952"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-cadiz-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calinog District Office",
+   "type": "lto-district",
+   "address": "Calinog Mun. Comp., Calinog, Iloilo",
+   "phones": [
+    "09399387923 09177222770"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-calinog-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Himamaylan District Office",
+   "type": "lto-district",
+   "address": "Gatuslao Park, Himamaylan, Negros Occ.",
+   "phones": [
+    "09196193580"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-himamaylan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kalibo District Office",
+   "type": "lto-district",
+   "address": "Brgy. Tigayon, Kalibo, Aklan",
+   "phones": [
+    "09165951112"
+   ],
+   "emails": [],
+   "place": "aklan",
+   "id": "lto-kalibo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Roxas City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Tiza, Roxas City, Capiz",
+   "phones": [
+    "09490521567"
+   ],
+   "emails": [],
+   "place": "capiz",
+   "id": "lto-roxas-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Carlos City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Punao, San Carlos City, Negros Occidental",
+   "phones": [
+    "09274059122"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-san-carlos-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Antique District Office",
+   "type": "lto-district",
+   "address": "Precioso St., DPWH Compound San Jose, Antique",
+   "phones": [
+    "09177261323"
+   ],
+   "emails": [],
+   "place": "antique",
+   "id": "lto-antique-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Barotac Viejo District Office",
+   "type": "lto-district",
+   "address": "Barotac Viejo Municipal Compound,Btac. Viejo, Iloilo",
+   "phones": [
+    "09288115132"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-barotac-viejo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Guimaras District Office",
+   "type": "lto-district",
+   "address": "Buenavista Municipal Compound, Buenavista, Guimaras",
+   "phones": [
+    "09177222332"
+   ],
+   "emails": [],
+   "place": "guimaras",
+   "id": "lto-guimaras-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sipalay District Office",
+   "type": "lto-district",
+   "address": "Brgy. Gil Montila, Sipalay City, Negros Occidental",
+   "phones": [
+    "034-445-9488"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-sipalay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Guimbal District Office",
+   "type": "lto-district",
+   "address": "Guimbal Mun. Comp., Guimbal, Iloilo",
+   "phones": [
+    "09383842345"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-guimbal-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Enrique B. Magalona District Office",
+   "type": "lto-district",
+   "address": "Sitio Sta. Monica, Brgy. Tabigue, Enrique B. Magalona, Negros Occidental",
+   "phones": [
+    "09453674132"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-enrique-b-magalona-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dumalag District Office",
+   "type": "lto-district",
+   "address": "Poblacion Norte, Sigma, Capiz",
+   "phones": [
+    "09128823261"
+   ],
+   "emails": [],
+   "place": "capiz",
+   "id": "lto-dumalag-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO La Carlota District Office",
+   "type": "lto-district",
+   "address": "Ciro Locsin St. Brgy. Cubay, La Carlota City",
+   "phones": [
+    "09957647297 09092478415"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-la-carlota-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Passi City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Bacuranan, Passi City, Iloilo",
+   "phones": [
+    "034-474-5206"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-passi-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ibajay District Office",
+   "type": "lto-district",
+   "address": "Sitio Bacolod, Malay, Aklan",
+   "phones": [
+    "09517822133"
+   ],
+   "emails": [],
+   "place": "aklan",
+   "id": "lto-ibajay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Miguel District Office",
+   "type": "lto-district",
+   "address": "Brgy. San jose, San Miguel, Iloilo",
+   "phones": [
+    "09209192374"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-san-miguel-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pontevedra Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. 1, Pontevedra, Negros Occidental",
+   "phones": [
+    "09463972282"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-pontevedra-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pilar Extension Office",
+   "type": "lto-extension",
+   "address": "San Blas, Pilar, Capiz",
+   "phones": [
+    "09295687247"
+   ],
+   "emails": [],
+   "place": "capiz",
+   "id": "lto-pilar-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pandan Extension Office",
+   "type": "lto-extension",
+   "address": "Jinalinan, Pandan, Antique",
+   "phones": [
+    "0998922632"
+   ],
+   "emails": [],
+   "place": "antique",
+   "id": "lto-pandan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Iloilo City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Brgy. Quintin Salas, Jaro, Iloilo City",
+   "phones": [
+    "09177220008"
+   ],
+   "emails": [],
+   "place": "iloilo",
+   "id": "lto-iloilo-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Negros Occidental Licensing Center",
+   "type": "lto-licensing",
+   "address": "Purok Manayawsayaw, Brgy. Mansilingan Bacolod City",
+   "phones": [
+    "09072047769"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-negros-occidental-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Baybay District Office",
+   "type": "lto-district",
+   "address": "Government Center, Brgy. Gaas, Baybay City, Leyte",
+   "phones": [
+    "0961 572 6155 / 0998928414"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-baybay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Borongan District Office.",
+   "type": "lto-district",
+   "address": "Brgy. Bato, Borongan City Eastern Samar",
+   "phones": [
+    "+63 920 247 5841 / (055) 560 8570"
+   ],
+   "emails": [],
+   "place": "eastern-samar",
+   "id": "lto-borongan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Burauen Extension Office",
+   "type": "lto-extension",
+   "address": "G/F LGU BUILDING, STO. NIÑO ST., POBLACION DISTRICT VII, BURAUEN, LEYTE 6516",
+   "phones": [
+    "(053) 888-1647"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-burauen-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calbayog District Office",
+   "type": "lto-district",
+   "address": "J.D Avelino St. Brgy. West Awang Calbayog City, Western Samar",
+   "phones": [
+    "09270648589 / 09179570584"
+   ],
+   "emails": [],
+   "place": "samar",
+   "id": "lto-calbayog-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Carigara District Office.",
+   "type": "lto-district",
+   "address": "Makabenta St. Brgy. Ponong Carigara Leyte",
+   "phones": [
+    "+639692059721"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-carigara-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Catarman District Office",
+   "type": "lto-district",
+   "address": "Barangay Dalakit, Catarman, Northern Samar, Catarman",
+   "phones": [
+    "+639177772456"
+   ],
+   "emails": [],
+   "place": "northern-samar",
+   "id": "lto-catarman-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Catbalogan District Office",
+   "type": "lto-district",
+   "address": "Rizal Ave. Extn. Brgy 7 Catbalogan City, Samar",
+   "phones": [
+    "+63 970 945 6118"
+   ],
+   "emails": [],
+   "place": "samar",
+   "id": "lto-catbalogan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dolores District Office",
+   "type": "lto-district",
+   "address": "Barangay 10, Dolores, Eastern Samar",
+   "phones": [
+    "0962-380-1044"
+   ],
+   "emails": [],
+   "place": "eastern-samar",
+   "id": "lto-dolores-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Guiuan Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. 6 Poblacion, Guiuan, Eastern Samar",
+   "phones": [
+    "(055) 560-1245; +639702935688"
+   ],
+   "emails": [],
+   "place": "eastern-samar",
+   "id": "lto-guiuan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Javier District Office",
+   "type": "lto-district",
+   "address": "Brgy. Picas Norte, Javier Leyte",
+   "phones": [
+    "0905-244-4736"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-javier-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Laoang District Office",
+   "type": "lto-district",
+   "address": "Brgy. Rawis, Laoang, Northern Samar",
+   "phones": [
+    "0955-280-8589"
+   ],
+   "emails": [],
+   "place": "northern-samar",
+   "id": "lto-laoang-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Maasin District Office.",
+   "type": "lto-district",
+   "address": "Brgy. Abgao, Maasin City Southern Leyte",
+   "phones": [
+    "+639265235956"
+   ],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "lto-maasin-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Naval District Office",
+   "type": "lto-district",
+   "address": "Sitio Blis,, Brgy. Calumpang, Naval, Biliran",
+   "phones": [
+    "(053) 5000173"
+   ],
+   "emails": [],
+   "place": "biliran",
+   "id": "lto-naval-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ormoc District Office",
+   "type": "lto-district",
+   "address": "LTO Ormoc District Office, Barangay Cogon, Anubing Street, Ormoc City",
+   "phones": [
+    "+63 945 187 2214 / +63 960 814 3709"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-ormoc-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Palompon District Office",
+   "type": "lto-district",
+   "address": "LTO Heights, Guiwan I, Palompon, Leyte",
+   "phones": [
+    "(053) 555 8089 / 09707213910"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-palompon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Juan District Office",
+   "type": "lto-district",
+   "address": "Padre Carillo St. San Jose, San Juan, Southern Leyte",
+   "phones": [
+    "+63 953 376 8817 / +63535706263"
+   ],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "lto-san-juan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sogod Extension Office",
+   "type": "lto-extension",
+   "address": "Zone IV, Sogod, Southern Leyte",
+   "phones": [
+    "+63 967 504 3841"
+   ],
+   "emails": [],
+   "place": "southern-leyte",
+   "id": "lto-sogod-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tacloban City District Office",
+   "type": "lto-district",
+   "address": "Old Army Road, Brgy. 02, Tacloban City, Leyte",
+   "phones": [
+    "09693969317"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-tacloban-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tacloban City Extension Office",
+   "type": "lto-extension",
+   "address": "Lingkod Pinoy Center, Robinson's Place, Brgy. 78, Marasbaras, Tacloban City",
+   "phones": [
+    "+63 9164370618 / +63 9515705191"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-tacloban-city-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tacloban City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Old Army Road, Brgy. 04, Tacloban City, Leyte",
+   "phones": [
+    "(053) 523 - 2079"
+   ],
+   "emails": [],
+   "place": "leyte",
+   "id": "lto-tacloban-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Zamboanga District Office",
+   "type": "lto-district",
+   "address": "Veterans Avenue, Zambanga City",
+   "phones": [
+    "09166900555"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-zamboanga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ipil District Office",
+   "type": "lto-district",
+   "address": "Ipil Poblacion, Zamboanga Sibugay",
+   "phones": [
+    "09063663823"
+   ],
+   "emails": [],
+   "place": "zamboanga-sibugay",
+   "id": "lto-ipil-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dipolog District Office",
+   "type": "lto-district",
+   "address": "Upper Turno, Dipolog City",
+   "phones": [
+    "09688778116"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-norte",
+   "id": "lto-dipolog-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pagadian District Office",
+   "type": "lto-district",
+   "address": "Cerilles Bldg. Brgy Tiguma, Pagadian City",
+   "phones": [
+    "09661571722"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-pagadian-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Basilan District Office",
+   "type": "lto-district",
+   "address": "J.S. Alano St, Isabela City, Basilan",
+   "phones": [
+    "09672191335"
+   ],
+   "emails": [],
+   "place": "basilan",
+   "id": "lto-basilan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO ZamboEcozone Extension Office",
+   "type": "lto-extension",
+   "address": "San Ramon, Samboanga City",
+   "phones": [
+    "09975533999"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-zamboecozone-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Guipos District Office",
+   "type": "lto-district",
+   "address": "P8JC+2JV, Guipos, Zamboanga del Sur",
+   "phones": [
+    "09168412631"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-guipos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Buug Extension Office",
+   "type": "lto-extension",
+   "address": "Poblacion Buug, Zamboanga Sibugay",
+   "phones": [
+    "09268944381"
+   ],
+   "emails": [],
+   "place": "zamboanga-sibugay",
+   "id": "lto-buug-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sindangan Extension Office",
+   "type": "lto-extension",
+   "address": "Disud, Sindangan, Zambo. del Norte",
+   "phones": [
+    "09356187398"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-norte",
+   "id": "lto-sindangan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Molave District Office",
+   "type": "lto-district",
+   "address": "Rizal Avenue, Molave Zambo. del Sur",
+   "phones": [
+    "09562055384"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-molave-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Zamboanga Licensing Center",
+   "type": "lto-licensing",
+   "address": "Veterans Avenue, Zambanga City",
+   "phones": [
+    "09177100192"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-zamboanga-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO KCC Mall",
+   "type": "lto-licensing",
+   "address": "KCC Mall, Governor Camins, Zambo. City",
+   "phones": [
+    "09976439873"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-dlro-kcc-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tetuan Extension Office",
+   "type": "lto-extension",
+   "address": "L ' Arcadia Complex, Tetuan, Zamboanga City",
+   "phones": [
+    "09176515217"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-tetuan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Aurora Extension Office",
+   "type": "lto-extension",
+   "address": "2nd Floor National Highway, Corner Zamora, Aurora, Zamboanga del Sur",
+   "phones": [
+    "09989592583"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-aurora-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Jose Extension Office",
+   "type": "lto-extension",
+   "address": "San Jose Road, Zamboanga City",
+   "phones": [
+    "09977150226"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-sur",
+   "id": "lto-san-jose-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Liloy District Office",
+   "type": "lto-district",
+   "address": "NATIONAL HIGHWAY BAYBAY, LILOY, ZAMBOANGA DEL NORTE",
+   "phones": [
+    "09363052727"
+   ],
+   "emails": [],
+   "place": "zamboanga-del-norte",
+   "id": "lto-liloy-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cagayan De Oro District Office",
+   "type": "lto-district",
+   "address": "MVIS Compound, Zone 7, Bulua, Cagayan De Oro City",
+   "phones": [
+    "(088) 880 6813"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-cagayan-de-oro-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cagayan De Oro Licensing Center",
+   "type": "lto-licensing",
+   "address": "MVIS Compound, Zone 7, Bulua, Cagayan De Oro City",
+   "phones": [
+    "(088) 858 6391"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-cagayan-de-oro-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO SM City Driver's License Renewal Office",
+   "type": "lto-licensing",
+   "address": "3rd Floor, SM Uptown, Upper Carmen, Cagayan De Oro City",
+   "phones": [
+    "(088) 859 3527"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-sm-city-driver-s-license-renewal-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO 2nd District Cagayan De Oro District Office",
+   "type": "lto-district",
+   "address": "Zone 2, Agusan, Cagayan De Oro City",
+   "phones": [
+    "(088) 859 2746"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-2nd-district-cagayan-de-oro-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Maramag District Office",
+   "type": "lto-district",
+   "address": "Purok 5, North Poblacion, Maramag, Bukidnon",
+   "phones": [
+    "0953-927-1897"
+   ],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "lto-maramag-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kibawe District Office",
+   "type": "lto-district",
+   "address": "Purok 5 Heights, West Kibawe, Kibawe Bukidnon",
+   "phones": [
+    "0966-012-7214"
+   ],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "lto-kibawe-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Malaybalay District Office",
+   "type": "lto-district",
+   "address": "Brgy. 9, Malaybalay City, Bukidnon",
+   "phones": [
+    "(088) 813 4106"
+   ],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "lto-malaybalay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Valencia District Office",
+   "type": "lto-district",
+   "address": "New Bus Terminal, Lumbo, Valencia City, Bukidnon",
+   "phones": [
+    "(088) 828 5194"
+   ],
+   "emails": [],
+   "place": "bukidnon",
+   "id": "lto-valencia-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tubod District Office",
+   "type": "lto-district",
+   "address": "Sagadan Poblacion, Tubod, Lanao Del Norte",
+   "phones": [
+    "(063) 227 6299"
+   ],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "lto-tubod-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Iligan District Office",
+   "type": "lto-district",
+   "address": "Rosario Heights, Iligan City",
+   "phones": [
+    "(063) 223 0052 (063) 221 7691"
+   ],
+   "emails": [],
+   "place": "lanao-del-norte",
+   "id": "lto-iligan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Initao District Office",
+   "type": "lto-district",
+   "address": "Purok 1A, Jampason, Initao, Misamis Oriental",
+   "phones": [
+    "(088) 882 0196"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-initao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Camiguin District Office",
+   "type": "lto-district",
+   "address": "Lakas, Poblacion, Mambajao, Camiguin Province",
+   "phones": [
+    "9157077633"
+   ],
+   "emails": [],
+   "place": "camiguin",
+   "id": "lto-camiguin-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Oroquieta District Office",
+   "type": "lto-district",
+   "address": "Lower Lamac, Capitol Compound, Orouieta City, Mis. Occ.",
+   "phones": [
+    "(088) 520 9051"
+   ],
+   "emails": [],
+   "place": "misamis-occidental",
+   "id": "lto-oroquieta-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Gingoog District Office",
+   "type": "lto-district",
+   "address": "F. Duguenio St., Sta. Clara Road, Brgy. 26, Gingoog City",
+   "phones": [
+    "(088) 861 3221"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-gingoog-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ozamis District Office",
+   "type": "lto-district",
+   "address": "Near City Hall Drive, Bernard St., Brgy. Aguada, Ozamiz City, Mis. Occ.",
+   "phones": [
+    "(088) 545 1507"
+   ],
+   "emails": [],
+   "place": "misamis-occidental",
+   "id": "lto-ozamis-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Balingasag District Office",
+   "type": "lto-district",
+   "address": "Brgy. Waterfall, Balingasag, Misamis Oriental",
+   "phones": [
+    "0945-712-2179"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-balingasag-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tangub District Office",
+   "type": "lto-district",
+   "address": "Beside Agora Market, Brgy. 3, Tangub City, Misamis Occidental",
+   "phones": [
+    "0966-526-9257"
+   ],
+   "emails": [],
+   "place": "misamis-occidental",
+   "id": "lto-tangub-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO El Salvador Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy. Bolobolo, El Salvador City, Misamis Oriental",
+   "phones": [
+    "0917-702-1466"
+   ],
+   "emails": [],
+   "place": "misamis-oriental",
+   "id": "lto-el-salvador-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calamba District Office",
+   "type": "lto-district",
+   "address": "Southwestern Poblacion, Calamba, Misamis Occidental",
+   "phones": [
+    "0935-0859385"
+   ],
+   "emails": [],
+   "place": "misamis-occidental",
+   "id": "lto-calamba-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Davao City North District Office",
+   "type": "lto-district",
+   "address": "LTO Regional Office Compound, Quimpo Boulevard, Barangay 40-D, Davao City",
+   "phones": [
+    "0920-114-4675"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-davao-city-north-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Davao City South District Office",
+   "type": "lto-district",
+   "address": "MVIS Compund, In front of SM Ecoland, Quimpo Boulevard, Barangay 74-A, Davao City",
+   "phones": [
+    "09493094138"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-davao-city-south-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Davao de Oro District Office",
+   "type": "lto-district",
+   "address": "Capitol Site Brgy Cabidianan Nabunturan, Davao De Oro",
+   "phones": [
+    "0909-646-8173 (084) 810-0476"
+   ],
+   "emails": [],
+   "place": "davao-de-oro",
+   "id": "lto-davao-de-oro-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Digos District Office",
+   "type": "lto-district",
+   "address": "Doña Aurora 6th Street, Barangay San Jose, Digos City, Davao del Sur",
+   "phones": [
+    "(082) 237-3887 0970-515-7449"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-digos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Malita District Office",
+   "type": "lto-district",
+   "address": "Lower Felis, Malita, Davao Occidental",
+   "phones": [
+    "(082) 237-0032 0981-419-7553"
+   ],
+   "emails": [],
+   "place": "davao-occidental",
+   "id": "lto-malita-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mati District Office",
+   "type": "lto-district",
+   "address": "Government Center, Dahican, City of Mati, Davao Oriental",
+   "phones": [
+    "(087) 388-4759 0981-063-1667"
+   ],
+   "emails": [],
+   "place": "davao-oriental",
+   "id": "lto-mati-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Panabo District Office",
+   "type": "lto-district",
+   "address": "New Panabo City Hall Government Center Brgy JP Laurel Panabo City Davao del Norte",
+   "phones": [
+    "0928-163-8426 (084) 823-4588"
+   ],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "lto-panabo-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Samal District Office",
+   "type": "lto-district",
+   "address": "Purok 3-B, Sitio Pasig, Brgy. Peñaplata, Babak District, IGACOS",
+   "phones": [
+    "0947-570-2288"
+   ],
+   "emails": [],
+   "place": "pasig",
+   "id": "lto-samal-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tagum District Office",
+   "type": "lto-district",
+   "address": "Davao del Norte Provincial Government Center, Brgy. Mankilam, Tagum City, Davao del Norte 8100",
+   "phones": [
+    "0977-723-6503 (084) 216-6516"
+   ],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "lto-tagum-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sulop District Office",
+   "type": "lto-district",
+   "address": "Ground Floor, New Executive Bldg, Municipal Compound, Poblacion, Sulop, Davao del Sur",
+   "phones": [
+    "0912-395-5305 (082) 272-9498"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-sulop-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dlro Tagum",
+   "type": "lto-licensing",
+   "address": "Lower Ground Floor, Gaisano Mall of Tagum, Brgy. Magugpo East, City of Tagum Davao del Norte 8100",
+   "phones": [
+    "0908-444-6892 0992- 844-6892"
+   ],
+   "emails": [],
+   "place": "davao-del-norte",
+   "id": "lto-dlro-tagum"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dlro Buhangin",
+   "type": "lto-licensing",
+   "address": "Ground Floor, Gaisano Grand Citygate, Buhangin, Davao City",
+   "phones": [
+    "0969-626-4061 (082) 227-4295"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-dlro-buhangin"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dlro Digos",
+   "type": "lto-licensing",
+   "address": "Lower Ground Floor, Gaisano Mall of Digos, Brgy.Tres de Mayo Digos City, Davao del Sur",
+   "phones": [
+    "0951-248-7512 (082) 553-1206"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-dlro-digos"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dlro Toril",
+   "type": "lto-licensing",
+   "address": "Ground Floor, Felcris Supermarket Toril, Crossing Bayabas, Davao City",
+   "phones": [
+    "(082) 225-8933"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-dlro-toril"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Calinan Extension Office",
+   "type": "lto-extension",
+   "address": "Purok 6-C Riverside Calinan Davao City",
+   "phones": [
+    "(082) 287-1563 0976-653-2467"
+   ],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-calinan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Laak Extension Office",
+   "type": "lto-extension",
+   "address": "Purok 1 Poblacion Laak Davao De Oro",
+   "phones": [],
+   "emails": [],
+   "place": "davao-de-oro",
+   "id": "lto-laak-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bansalan Extension Office",
+   "type": "lto-extension",
+   "address": "2nd floor, Public Mall, G. Viacrusis Street, Poblacion Dos, Bansalan, Philippines, 8005",
+   "phones": [],
+   "emails": [],
+   "place": "davao-del-sur",
+   "id": "lto-bansalan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Lupon Extension Office",
+   "type": "lto-extension",
+   "address": "Lupon Port, Purok San Roque, Poblacion, Lupon, Davao Oriental",
+   "phones": [],
+   "emails": [],
+   "place": "davao-oriental",
+   "id": "lto-lupon-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO General Santos District Office",
+   "type": "lto-district",
+   "address": "City Hall Compound,General Santos City",
+   "phones": [
+    "(083) 553-9414"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-general-santos-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO General Santos Licensing Center",
+   "type": "lto-licensing",
+   "address": "City Hall Compound,General Santos City",
+   "phones": [
+    "(083) 553-9414"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-general-santos-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tambler Extension Office",
+   "type": "lto-extension",
+   "address": "Barangay Tambler, General Santos City",
+   "phones": [
+    "9230234354"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-tambler-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO SM City-General Santos",
+   "type": "lto-licensing",
+   "address": "3rd Level, SM City Gensan, L. Snatiago Street, General Santos City",
+   "phones": [
+    "(083) 305-9168"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-dlro-sm-city-general-santos"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinson's Place- General Santos City",
+   "type": "lto-licensing",
+   "address": "Robinson's Place, J. Catolico St., Lagao, General Santos City",
+   "phones": [
+    "(083) 553-1442"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-dlro-robinson-s-place-general-santos-city"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Polomolok Extension Office",
+   "type": "lto-extension",
+   "address": "Dulay Subdivision, National Highway, Polomolok, South Cotabato",
+   "phones": [
+    "(083) 878-1711"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-polomolok-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Koronadal District Office",
+   "type": "lto-district",
+   "address": "Jaycee Avenue.Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 520-1533"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-koronadal-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Koronadal City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Jaycee Avenue.Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 877-4872"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-koronadal-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Gaisano Mall - Koronadal City",
+   "type": "lto-licensing",
+   "address": "Gaisano Grand Mall, Alunan Avenue,Koronadal City, South Cotabato",
+   "phones": [
+    "(083) 520-2612"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-dlro-gaisano-mall-koronadal-city"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kabacan District Office",
+   "type": "lto-district",
+   "address": "National Highway, Kayaga,Poblacion,Kabacan, North Cotabato",
+   "phones": [
+    "9993240793"
+   ],
+   "emails": [],
+   "place": "cotabato",
+   "id": "lto-kabacan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sarangani District Office",
+   "type": "lto-district",
+   "address": "President Quirno Street,Poblacion,Alabel, Sarangani Province",
+   "phones": [
+    "(083) 508-2271"
+   ],
+   "emails": [],
+   "place": "sarangani",
+   "id": "lto-sarangani-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Midsayap District Office",
+   "type": "lto-district",
+   "address": "Municipal Hall Compound, Midsayap, North Cotabato",
+   "phones": [
+    "(064) 521-0749"
+   ],
+   "emails": [],
+   "place": "cotabato",
+   "id": "lto-midsayap-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Surallah District Office",
+   "type": "lto-district",
+   "address": "J.P. Laurel St., Barangay Libertad,Poblacion,Surallah, South Cotabato",
+   "phones": [
+    "(083) 238-3346"
+   ],
+   "emails": [],
+   "place": "south-cotabato",
+   "id": "lto-surallah-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kidapawan District Office",
+   "type": "lto-district",
+   "address": "Osmeña Drive, Kidapawan City, North Cotabato",
+   "phones": [
+    "(064) 521 -0070"
+   ],
+   "emails": [],
+   "place": "cotabato",
+   "id": "lto-kidapawan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tacurong District Office",
+   "type": "lto-district",
+   "address": "Roxas Street,Poblacion, Tacurong,Sultan Kudarat",
+   "phones": [
+    "(064) 562-3660"
+   ],
+   "emails": [],
+   "place": "sultan-kudarat",
+   "id": "lto-tacurong-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Esperanza Extension Office",
+   "type": "lto-extension",
+   "address": "Barangay Saliao, Esperanza, Sultan Kudarat",
+   "phones": [
+    "(064) 471 - 0674"
+   ],
+   "emails": [],
+   "place": "sultan-kudarat",
+   "id": "lto-esperanza-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pigcawayan Extension Office",
+   "type": "lto-extension",
+   "address": "Poblacion 3, Pigcawayan, North Cotabato",
+   "phones": [
+    "(064) 572-0052"
+   ],
+   "emails": [],
+   "place": "cotabato",
+   "id": "lto-pigcawayan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Banisilan Extension Office",
+   "type": "lto-extension",
+   "address": "Poblacion 1, Banisilan,North Cotabato",
+   "phones": [],
+   "emails": [],
+   "place": "cotabato",
+   "id": "lto-banisilan-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Malungon Extension Office",
+   "type": "lto-extension",
+   "address": "Brgy., Malandag, Malungon, Sarangani Province",
+   "phones": [],
+   "emails": [],
+   "place": "sarangani",
+   "id": "lto-malungon-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO - Alabang Town Center",
+   "type": "lto-licensing",
+   "address": "Space 1141, Entertainment Complex, Ayala Alabang Town Center, Muntinlupa City",
+   "phones": [
+    "541-0184"
+   ],
+   "emails": [],
+   "place": "muntinlupa",
+   "id": "lto-dlro-alabang-town-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Ali Mall",
+   "type": "lto-licensing",
+   "address": "2nd Floor, Government Center, Ali Mall, Cubao",
+   "phones": [
+    "0995-877-7460"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-ali-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO - Araneta Square Mall",
+   "type": "lto-licensing",
+   "address": "F16 Araneta Square Bonifacio Monumento Samson Rd Brgy 76 Dist 2 Caloocan City",
+   "phones": [
+    "(2)8-9270634"
+   ],
+   "emails": [],
+   "place": "caloocan",
+   "id": "lto-dlro-araneta-square-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO - Ayala Circuit Mall",
+   "type": "lto-licensing",
+   "address": "3rd Level Ayala Malls, Hipodromo St. Carmona, Makati City",
+   "phones": [
+    "82880709"
+   ],
+   "emails": [],
+   "place": "makati",
+   "id": "lto-dlro-ayala-circuit-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO California Garden Square",
+   "type": "lto-licensing",
+   "address": "Unit R20-21 Cluster Anaheim, California Garden Square, D.M. Guevarra, Highway Hills, Mandaluyong City",
+   "phones": [
+    "8800-6425"
+   ],
+   "emails": [],
+   "place": "mandaluyong",
+   "id": "lto-dlro-california-garden-square"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Eastwood",
+   "type": "lto-licensing",
+   "address": "3rd floor Cyber and Fashion Mall, Eastwood Quezon City",
+   "phones": [
+    "0977-692-6924"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-eastwood"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Ever Gotesco Commonwealth",
+   "type": "lto-licensing",
+   "address": "2ND FLOOR, EVER GOTESCO MALL, COMMONWEALTH, QUEZON CITY",
+   "phones": [
+    "0963-293-6669"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-ever-gotesco-commonwealth"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Fishermall Q. Ave",
+   "type": "lto-licensing",
+   "address": "Upper Basement Fishermall, Quezon Avenue Quezon City",
+   "phones": [
+    "0956-840-8485/ 022416874"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-fishermall-q-ave"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Fishermall Malabon",
+   "type": "lto-licensing",
+   "address": "5th Floor Fisher Mall Brgy Longos, Malabon City",
+   "phones": [
+    "(02)87064070"
+   ],
+   "emails": [],
+   "place": "malabon",
+   "id": "lto-dlro-fishermall-malabon"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Lucky Chinatown Mall",
+   "type": "lto-licensing",
+   "address": "3rd Floor Lucky Chinatown Mall - Annex B, Reina Regente St. corner Dela Reina st., Binondo, Manila",
+   "phones": [
+    "0917-189-8966"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-dlro-lucky-chinatown-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Metropoint Pasay",
+   "type": "lto-licensing",
+   "address": "4th Floor Metropoint Mall Taft Avenue Cor. Edsa, Pasay City",
+   "phones": [
+    "8810-0262"
+   ],
+   "emails": [],
+   "place": "pasay",
+   "id": "lto-dlro-metropoint-pasay"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Paseo Center Makati",
+   "type": "lto-licensing",
+   "address": "3rd floor Paseo Center, Paseo de Roxas corner Sedeño street, Salcedo Village, Brgy. Bel-Air, Makati City, 1209",
+   "phones": [
+    "(02)8292-2255"
+   ],
+   "emails": [],
+   "place": "makati",
+   "id": "lto-dlro-paseo-center-makati"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinsons Galleria",
+   "type": "lto-licensing",
+   "address": "Lower Level Robinsons Galleria Ortigas Avenue Ugong Quezon City",
+   "phones": [
+    "86321703"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-robinsons-galleria"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinsons Metroeast",
+   "type": "lto-licensing",
+   "address": "Basement, Robinsons Metro East, Marikina",
+   "phones": [
+    "(8)2-426605 / 0928-359-6090"
+   ],
+   "emails": [],
+   "place": "marikina",
+   "id": "lto-dlro-robinsons-metroeast"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinsons Novaliches",
+   "type": "lto-licensing",
+   "address": "3RD Level Robinson’s Novaliches, Pasong Putik Q.C.",
+   "phones": [
+    "0969-241-1323"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-robinsons-novaliches"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinsons Las Piñas",
+   "type": "lto-licensing",
+   "address": "Lingkod Pinoy Basement area, Robinson's Place Las Piñas, Alabang Zapote Road, Talon Uno, Las Piñas City.",
+   "phones": [
+    "8564-4315"
+   ],
+   "emails": [],
+   "place": "las-pinas",
+   "id": "lto-dlro-robinsons-las-pinas"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Robinsons Place Manila",
+   "type": "lto-licensing",
+   "address": "3rd Floor Open Parking P Faura St. Robinsons Place Manila Ermita Manila",
+   "phones": [
+    "0945-713-9630"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-dlro-robinsons-place-manila"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO SM Manila",
+   "type": "lto-licensing",
+   "address": "5th floor Government Service Express SM Manila Ermita, Manila 1000",
+   "phones": [
+    "0975-239-3593"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-dlro-sm-manila"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Shaw Center Mall",
+   "type": "lto-licensing",
+   "address": "3rd Flr. Shaw Center Mall # 360 Shaw Blvd. cor. Nueve de Pebrero, Addition Hills, Mandaluyong City",
+   "phones": [
+    "0963-4367583"
+   ],
+   "emails": [],
+   "place": "mandaluyong",
+   "id": "lto-dlro-shaw-center-mall"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO SM North Edsa",
+   "type": "lto-licensing",
+   "address": "Lower Ground Floor, Government Service Express Bgy. Bago Bantay SM Annex Quezon City, 1105",
+   "phones": [
+    "0917-108-1064"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-dlro-sm-north-edsa"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO The Link Makati",
+   "type": "lto-licensing",
+   "address": "2nd Floor The Link Carpark Parkway Dr. Ayala Center Makati",
+   "phones": [
+    "0960-906-1972"
+   ],
+   "emails": [],
+   "place": "makati",
+   "id": "lto-dlro-the-link-makati"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Tiendesitas",
+   "type": "lto-licensing",
+   "address": "Basement Parking Gate 2 Bldg A Tiendesitas Shopping Mall Ugong Pasig City",
+   "phones": [
+    "8727-1930"
+   ],
+   "emails": [],
+   "place": "pasig",
+   "id": "lto-dlro-tiendesitas"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO DLRO Venice Grand Canal",
+   "type": "lto-licensing",
+   "address": "Venice Grand Canal Mall 3rd Floor Pinagsama Taguig City",
+   "phones": [
+    "287322210"
+   ],
+   "emails": [],
+   "place": "taguig",
+   "id": "lto-dlro-venice-grand-canal"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Diliman District Office",
+   "type": "lto-district",
+   "address": "Diliman District Office Bldg., LTO Main, East Ave., Pinyahan, Quezon City",
+   "phones": [
+    "0910-992-8132"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-diliman-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kalookan City Licensing Extension Office",
+   "type": "lto-licensing",
+   "address": "11 Butel Building Brgy 79 Araneta Avenue Caloocan City",
+   "phones": [
+    "361-38-84 0908-898-2347"
+   ],
+   "emails": [],
+   "place": "caloocan",
+   "id": "lto-kalookan-city-licensing-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kalookan City District Office",
+   "type": "lto-district",
+   "address": "#17 butel bldg, araneta avenue caloocan",
+   "phones": [
+    "0905-253-2873"
+   ],
+   "emails": [],
+   "place": "caloocan",
+   "id": "lto-kalookan-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO La Loma District Office",
+   "type": "lto-district",
+   "address": "1295G. Araneta Avenue, Corner NS. Amoranto, Brgy. Sto. Domingo, Quezon City",
+   "phones": [
+    "0956-271-3527"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-la-loma-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Las Piñas District Office",
+   "type": "lto-district",
+   "address": "LTO-FMC Compound, Alabang-Zapote Road, Brgy. Talon 1, Las Pinas City 1740",
+   "phones": [
+    "0993-676-6150"
+   ],
+   "emails": [],
+   "place": "las-pinas",
+   "id": "lto-las-pinas-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Las Piñas Licensing Center",
+   "type": "lto-licensing",
+   "address": "FMC Compound, Alabang Zapote Rd. Talon Uno Las Piñas 1740",
+   "phones": [
+    "0960-664-5809"
+   ],
+   "emails": [],
+   "place": "las-pinas",
+   "id": "lto-las-pinas-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Makati District Office",
+   "type": "lto-district",
+   "address": "Butel Compound, Pililia Street, Barangay Valenzuela, Makati City, 1208",
+   "phones": [
+    "02-88958678"
+   ],
+   "emails": [],
+   "place": "makati",
+   "id": "lto-makati-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Malabon District Office",
+   "type": "lto-district",
+   "address": "F sevilla blvd Malabon Cityhall",
+   "phones": [
+    "952-92-09"
+   ],
+   "emails": [],
+   "place": "malabon",
+   "id": "lto-malabon-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Manila East District Office",
+   "type": "lto-district",
+   "address": "776 DOMINGO SANTIAGO ST., BRGY. 580 SAMPALOC, MANILA",
+   "phones": [
+    "0991-369-3445"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-manila-east-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Manila Licensing Center Manila Licensing Renewal Section",
+   "type": "lto-licensing",
+   "address": "917 Tomas Mapua St., Santa Cruz, Manila, 1008 Metro Manila",
+   "phones": [
+    "0947-747-9650"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-manila-licensing-center-manila-licensing-renewal-section"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Manila North District Office",
+   "type": "lto-district",
+   "address": "917 Tomas Mapua St., Santa Cruz, Manila, 1008 Metro Manila",
+   "phones": [
+    "0961-794-7443"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-manila-north-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Manila South District Office",
+   "type": "lto-district",
+   "address": "2/F UN Square Mall United Nations Ave., Brgy. 664 Zone 71 Ermita Manila",
+   "phones": [
+    "0954-220-2095"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-manila-south-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Manila West District Office",
+   "type": "lto-district",
+   "address": "#2154 Beta Bldg. España Blvd., corner Josefina st., Sampaloc Manila",
+   "phones": [
+    "0936-947-2500"
+   ],
+   "emails": [],
+   "place": "manila",
+   "id": "lto-manila-west-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mandaluyong District Office",
+   "type": "lto-district",
+   "address": "121 Shaw Blvd. Brgy. Bagong Silang, Mandaluyong City",
+   "phones": [
+    "8-532-2726"
+   ],
+   "emails": [],
+   "place": "mandaluyong",
+   "id": "lto-mandaluyong-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Marikina District Office",
+   "type": "lto-district",
+   "address": "LOL Bldg., Ming Ramos Ave corner J.P. Rizal Street, Santo Niño, Marikina City 1800",
+   "phones": [
+    "77392672"
+   ],
+   "emails": [],
+   "place": "marikina",
+   "id": "lto-marikina-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Muntinlupa District Office",
+   "type": "lto-district",
+   "address": "National Road, Brgy. Tunasan, Muntinlupa City",
+   "phones": [
+    "862-1092 / 0939-123-4202"
+   ],
+   "emails": [],
+   "place": "muntinlupa",
+   "id": "lto-muntinlupa-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Novaliches District Office",
+   "type": "lto-district",
+   "address": "1123 Brgy. Kaligayahan Quirino Highway Novaliches, Quezon City - 1124",
+   "phones": [
+    "0926-754-8007"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-novaliches-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Navotas Extension Office",
+   "type": "lto-extension",
+   "address": "GenGas Compd, Navotas Fish Port Complex, NBBS, Navotas City",
+   "phones": [
+    "0917-847-7839"
+   ],
+   "emails": [],
+   "place": "navotas",
+   "id": "lto-navotas-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Parañaque District Office",
+   "type": "lto-district",
+   "address": "Olivarez Plaza, Ninoy Aquino Ave., Brgy. San Dionisio, Parañaque City",
+   "phones": [
+    "(02) 8536-1452"
+   ],
+   "emails": [],
+   "place": "paranaque",
+   "id": "lto-paranaque-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Parañaque Licensing Center",
+   "type": "lto-licensing",
+   "address": "1 Kennedy Road, Tambo, Parañaque City",
+   "phones": [
+    "0962-169-5308"
+   ],
+   "emails": [],
+   "place": "paranaque",
+   "id": "lto-paranaque-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pasay District Office",
+   "type": "lto-district",
+   "address": "Brgy. 191 Domestic Road, Pasay City NCR",
+   "phones": [
+    "0962-457-4848"
+   ],
+   "emails": [],
+   "place": "pasay",
+   "id": "lto-pasay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pasay City Licensing Center",
+   "type": "lto-licensing",
+   "address": "Domestic Road, Barangay 191, Pasay City 1300",
+   "phones": [
+    "0917-847-7842"
+   ],
+   "emails": [],
+   "place": "pasay",
+   "id": "lto-pasay-city-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pasig District Office",
+   "type": "lto-district",
+   "address": "Ynares Sports Arena Compound, Shaw Boulevard, Kapitolyo Pasig City",
+   "phones": [
+    "0992-607-8522"
+   ],
+   "emails": [],
+   "place": "pasig",
+   "id": "lto-pasig-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pasig Extension Office",
+   "type": "lto-extension",
+   "address": "2498 Mercedes Avenue, Barangay San Miguel, Pasig City",
+   "phones": [
+    "9608228550"
+   ],
+   "emails": [],
+   "place": "pasig",
+   "id": "lto-pasig-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pateros Extension Office",
+   "type": "lto-extension",
+   "address": "ARM Building 92 Almeda St., San Roque, Pateros",
+   "phones": [
+    "(02)8-2940817"
+   ],
+   "emails": [],
+   "place": "pateros",
+   "id": "lto-pateros-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Quezon City District Office",
+   "type": "lto-district",
+   "address": "SF-1 SF-6 & SF-7 2ND FLOOR ETON CENTRIS MALL EDSA COR. QUEZON AVE. PINYAHAN",
+   "phones": [
+    "0908-792-2855 / 0961-634-2053"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-quezon-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Quezon City Extension Office",
+   "type": "lto-extension",
+   "address": "173 20th Ave Brgy. San Roque Cubao, Quezon City",
+   "phones": [
+    "0915-395-3592"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-quezon-city-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Quezon City Licensing Center (QCLC)",
+   "type": "lto-licensing",
+   "address": "LTO Main Compound, East Avenue, Brgy. Pinyahan, Quezon City",
+   "phones": [
+    "0966-780-5043"
+   ],
+   "emails": [],
+   "place": "quezon-city",
+   "id": "lto-quezon-city-licensing-center-qclc"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Juan District Office",
+   "type": "lto-district",
+   "address": "1 North Domingo St., Cor. F. Blumentritt, San Juan Plaza, San Juan City",
+   "phones": [
+    "0967-322-4804"
+   ],
+   "emails": [],
+   "place": "san-juan",
+   "id": "lto-san-juan-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Juan Licensing Center",
+   "type": "lto-licensing",
+   "address": "2nd Floor 1 North Domingo St., Cor. F. Blumentritt, San Juan Plaza, San Juan City",
+   "phones": [
+    "82821693 / 0945-443-9782"
+   ],
+   "emails": [],
+   "place": "san-juan",
+   "id": "lto-san-juan-licensing-center"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Taguig District Office",
+   "type": "lto-district",
+   "address": "Lot 92A9 Corner Cucumber and Electronics Road, Western Bicutan, Taguig City",
+   "phones": [
+    "0927-661-9302"
+   ],
+   "emails": [],
+   "place": "taguig",
+   "id": "lto-taguig-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Taguig Licensing Extension Office",
+   "type": "lto-licensing",
+   "address": "Lot 92A9 Corner Cucumber and Electronics Road, Western Bicutan, Taguig City",
+   "phones": [
+    "0956-069-1828"
+   ],
+   "emails": [],
+   "place": "taguig",
+   "id": "lto-taguig-licensing-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Valenzuela District Office",
+   "type": "lto-district",
+   "address": "Unit 1&2 ARCA PLAZA Bldg, Maysan Road, Maysan, Valenzuela City",
+   "phones": [
+    "0930-677-5094"
+   ],
+   "emails": [],
+   "place": "valenzuela",
+   "id": "lto-valenzuela-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Valenzuela Licensing Extension Office",
+   "type": "lto-licensing",
+   "address": "2nd Floor, Arca Plaza Maysan Rd. Maysan Valenzuela City",
+   "phones": [
+    "0953-488-8044"
+   ],
+   "emails": [],
+   "place": "valenzuela",
+   "id": "lto-valenzuela-licensing-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Abra District Office",
+   "type": "lto-district",
+   "address": "Bangued, Abra",
+   "phones": [
+    "9359147059"
+   ],
+   "emails": [],
+   "place": "abra",
+   "id": "lto-abra-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Apayao District Office",
+   "type": "lto-district",
+   "address": "Luna, Apayao",
+   "phones": [
+    "(074) 6340-718 9954622012"
+   ],
+   "emails": [],
+   "place": "apayao",
+   "id": "lto-apayao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Baguio City District Office",
+   "type": "lto-district",
+   "address": "LTO Compound, Polo Field, Pacdal, Baguio City",
+   "phones": [
+    "-"
+   ],
+   "emails": [],
+   "place": "benguet",
+   "id": "lto-baguio-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Benguet District Office",
+   "type": "lto-district",
+   "address": "Wangal, La Trinidad, Benguet",
+   "phones": [
+    "(074) 661-4434"
+   ],
+   "emails": [],
+   "place": "benguet",
+   "id": "lto-benguet-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Ifugao District Office",
+   "type": "lto-district",
+   "address": "Lamut, Ifugao",
+   "phones": [
+    "9299605662"
+   ],
+   "emails": [],
+   "place": "ifugao",
+   "id": "lto-ifugao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Alfonso Lista - Ifugao Extension Office",
+   "type": "lto-extension",
+   "address": "Santa Maria Poblacion, Alfonso Lista, Ifugao",
+   "phones": [
+    "9984085265"
+   ],
+   "emails": [],
+   "place": "ifugao",
+   "id": "lto-alfonso-lista-ifugao-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Kalinga District Office",
+   "type": "lto-district",
+   "address": "Tabuk, Kalinga",
+   "phones": [
+    "0920-638-7013"
+   ],
+   "emails": [],
+   "place": "kalinga",
+   "id": "lto-kalinga-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Mt. Province District Office",
+   "type": "lto-district",
+   "address": "Bontoc, Mt. Province",
+   "phones": [
+    "09299552796/09123616671"
+   ],
+   "emails": [],
+   "place": "mountain-province",
+   "id": "lto-mt-province-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Driver's License Renewal Office - Porta Vaga",
+   "type": "lto-licensing",
+   "address": "Porta Vaga Mall, Session Rd., Baguio City",
+   "phones": [
+    "9474378685"
+   ],
+   "emails": [],
+   "place": "benguet",
+   "id": "lto-driver-s-license-renewal-office-porta-vaga"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bislig District Office",
+   "type": "lto-district",
+   "address": "MONTERO ROAD, BISLIG, 8311 SURIGAO DEL SUR",
+   "phones": [
+    "(086) 8537914"
+   ],
+   "emails": [],
+   "place": "surigao-del-sur",
+   "id": "lto-bislig-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dlro Robinson's Mall Butuan",
+   "type": "lto-licensing",
+   "address": "3RD FLOOR, ROBINSONS PLACE BUTUAN, J.C. AQUINO AVENUE, BUTUAN CITY",
+   "phones": [
+    "0997-925-5036"
+   ],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "lto-dlro-robinson-s-mall-butuan"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bayugan District Office",
+   "type": "lto-district",
+   "address": "BAYUGAN CITY, AGUSAN DEL SUR",
+   "phones": [
+    "0948-504-8264"
+   ],
+   "emails": [],
+   "place": "agusan-del-sur",
+   "id": "lto-bayugan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Butuan District Office",
+   "type": "lto-district",
+   "address": "J. ROSALES AVENUE, BUTUAN CITY",
+   "phones": [
+    "0976-339-9727"
+   ],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "lto-butuan-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cabadbaran District Office",
+   "type": "lto-district",
+   "address": "F. DAGANI STREET, CABADBARAN CITY",
+   "phones": [
+    "(085) 8185854 / 639 094975878"
+   ],
+   "emails": [],
+   "place": "agusan-del-norte",
+   "id": "lto-cabadbaran-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Patin-Ay District Office",
+   "type": "lto-district",
+   "address": "PATIN-AY, PROSPERIDAD, AGUSAN DEL SUR",
+   "phones": [
+    "0931-857-5642"
+   ],
+   "emails": [],
+   "place": "agusan-del-sur",
+   "id": "lto-patin-ay-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Siargao District Office",
+   "type": "lto-district",
+   "address": "OSMEÑA, DAPA, SIARGAO ISLANDS",
+   "phones": [
+    "639 493617427"
+   ],
+   "emails": [],
+   "place": "surigao-del-norte",
+   "id": "lto-siargao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Jose Dinagat Island District Office",
+   "type": "lto-district",
+   "address": "J. WILSON SAN JOSE DINAGAT ISLANDS",
+   "phones": [
+    "0997-763-9229"
+   ],
+   "emails": [],
+   "place": "dinagat-islands",
+   "id": "lto-san-jose-dinagat-island-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Surigao District Office",
+   "type": "lto-district",
+   "address": "CAPITOL ROAD, BARANGAY WASHINGTON, SURIGAO CITY",
+   "phones": [
+    "(086) 8272001"
+   ],
+   "emails": [],
+   "place": "surigao-del-norte",
+   "id": "lto-surigao-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Tandag District Office",
+   "type": "lto-district",
+   "address": "TANDAG, SURIGAO DEL SUR",
+   "phones": [
+    "(086) 2113322"
+   ],
+   "emails": [],
+   "place": "surigao-del-sur",
+   "id": "lto-tandag-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Trento Extension Office",
+   "type": "lto-extension",
+   "address": "P-14, ALGON POBLACION, TRENTO, AGUSAN DEL SUR",
+   "phones": [
+    "639 184986646"
+   ],
+   "emails": [],
+   "place": "agusan-del-sur",
+   "id": "lto-trento-extension-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bacolod City District Office",
+   "type": "lto-district",
+   "address": "Purok Manayawsayaw, Mansilingan, Bacolod City",
+   "phones": [
+    "9459655462"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-bacolod-city-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Negros Occidental Licensing Center",
+   "type": "lto-licensing",
+   "address": "Purok Manayawsayaw, Mansilingan, Bacolod City",
+   "phones": [
+    "9993628295"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-negros-occidental-licensing-center-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Driver's License Renewal Office Ayalla",
+   "type": "lto-licensing",
+   "address": "Ayala Mall, Bacolod City",
+   "phones": [
+    "436-5528"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-driver-s-license-renewal-office-ayalla"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO E.B. Magalona District Office",
+   "type": "lto-district",
+   "address": "E.B. Magalona Negros Occidental",
+   "phones": [
+    "9603935563"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-e-b-magalona-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO San Carlos City District Office",
+   "type": "lto-district",
+   "address": "Brgy. Punao, San Carlos City, Negros Occidental",
+   "phones": [
+    "94551367308"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-san-carlos-city-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Pontevedra District Office",
+   "type": "lto-district",
+   "address": "Libertad St. Brgy. 1 Pob., Pontevedra, Negros Occidental",
+   "phones": [
+    "9816137326"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-pontevedra-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO La Carlota City District Office",
+   "type": "lto-district",
+   "address": "La Carlota City",
+   "phones": [
+    "344745206"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-la-carlota-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Sipalay City District Office",
+   "type": "lto-district",
+   "address": "Brgy. 3, Sipalay, Negros Occidental",
+   "phones": [
+    "9171655233"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-sipalay-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Cadiz City District Office",
+   "type": "lto-district",
+   "address": "Gustilo Blvd., Cadiz City, Negros Occ.",
+   "phones": [
+    "(034) 446-5952"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-cadiz-city-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Himamaylan District Office",
+   "type": "lto-district",
+   "address": "Jimenez St. Brgy. 1, Himamaylan, Negros Occ.",
+   "phones": [
+    "9196193580 / 9567660338"
+   ],
+   "emails": [],
+   "place": "negros-occidental",
+   "id": "lto-himamaylan-district-office-2"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bais City District Office",
+   "type": "lto-district",
+   "address": "Satellite Market, Brgy. Hangyad, Bais City, Negros Oriental",
+   "phones": [
+    "9985837862"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "lto-bais-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Bayawan City District Office",
+   "type": "lto-district",
+   "address": "Barangay Ubos, Bayawan City, Negros Oriental",
+   "phones": [
+    "9985916358"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "lto-bayawan-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Dumaguete City District Office",
+   "type": "lto-district",
+   "address": "Barangay Daro, Dumaguete City, Negros Oriental",
+   "phones": [
+    "917707583"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "lto-dumaguete-city-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO La Libertad District Office",
+   "type": "lto-district",
+   "address": "South Poblacion, La Libertad, Negros Oriental",
+   "phones": [
+    "9850585439"
+   ],
+   "emails": [],
+   "place": "negros-oriental",
+   "id": "lto-la-libertad-district-office"
+  },
+  {
+   "agency": "lto",
+   "name": "LTO Siquijor District Office",
+   "type": "lto-district",
+   "address": "Caipilan, Siquijor, Siquijor",
+   "phones": [
+    "9176205415"
+   ],
+   "emails": [],
+   "place": "siquijor",
+   "id": "lto-siquijor-district-office"
   }
  ]
 }
