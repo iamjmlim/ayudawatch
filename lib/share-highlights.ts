@@ -107,6 +107,14 @@ export const GUIDE_HIGHLIGHTS: Record<string, ByLocale> = {
     en: { big: { value: '₱685', label: 'new non-professional license' }, facts: ['Student permit first: ₱250, age 16+', 'Practical course + 2 exams', 'Renewal ₱585, late penalty from ₱75'] },
     fil: { big: { value: '₱685', label: 'bagong non-professional license' }, facts: ['Student permit muna: ₱250, edad 16+', 'Practical course + 2 exam', 'Renewal ₱585, multa sa late mula ₱75'] },
   },
+  'senior-citizen-benefits': {
+    en: { big: { value: '20%', label: 'senior citizen discount, no VAT' }, facts: ['₱1,000 monthly social pension if indigent', '₱10,000 at 80, 85, 90 and 95', '₱100,000 at 100'] },
+    fil: { big: { value: '20%', label: 'discount ng senior citizen, walang VAT' }, facts: ['₱1,000 kada buwan na social pension kung indigent', '₱10,000 sa edad 80, 85, 90 at 95', '₱100,000 sa edad 100'] },
+  },
+  'pwd-id-benefits': {
+    en: { big: { value: '20%', label: 'PWD discount, no VAT' }, facts: ['Medicines, fares, restaurants, hospitals', 'Apply at your PDAO or social welfare office', 'Express lanes everywhere'] },
+    fil: { big: { value: '20%', label: 'discount ng PWD, walang VAT' }, facts: ['Gamot, pamasahe, restawran, ospital', 'Mag-apply sa PDAO o social welfare office', 'Express lane kahit saan'] },
+  },
   'dswd-aics': {
     en: { big: { value: 'AICS', label: 'DSWD help in a crisis' }, facts: ['Medical, burial, food, fare, cash relief', 'Apply at a DSWD Field Office', 'Amount set by a social worker'] },
     fil: { big: { value: 'AICS', label: 'tulong ng DSWD sa oras ng krisis' }, facts: ['Medical, libing, pagkain, pamasahe, cash relief', 'Mag-apply sa DSWD Field Office', 'Social worker ang magtatakda ng halaga'] },

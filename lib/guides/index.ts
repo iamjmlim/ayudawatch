@@ -13,6 +13,8 @@ import { tupadGuide } from './tupad.ts';
 import { pagibigMplGuide } from './pagibig-mpl.ts';
 import { owwaBenefitsGuide } from './owwa-benefits.ts';
 import { sssOfwGuide } from './sss-ofw.ts';
+import { seniorCitizenBenefitsGuide } from './senior-citizen-benefits.ts';
+import { pwdIdBenefitsGuide } from './pwd-id-benefits.ts';
 import { pagibigMp2 } from './pagibig-mp2.ts';
 import { philhealthSeniorCitizens } from './philhealth-senior-citizens.ts';
 import { retirementPayGuide } from './retirement-pay.ts';
@@ -63,6 +65,8 @@ export const GUIDES: Guide[] = [
   pagibigMplGuide,
   owwaBenefitsGuide,
   sssOfwGuide,
+  seniorCitizenBenefitsGuide,
+  pwdIdBenefitsGuide,
 ];
 
 export function getGuide(slug: string): Guide | undefined {
