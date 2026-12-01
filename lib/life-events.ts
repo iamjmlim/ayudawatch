@@ -201,6 +201,162 @@ export const LIFE_EVENTS: LifeEvent[] = [
       ],
     },
   },
+  {
+    slug: 'getting-married',
+    en: {
+      title: 'Getting married: PSA CENOMAR, marriage certificate and updating your records',
+      short: 'Getting married',
+      description: 'What to get and update when you marry in the Philippines: the PSA CENOMAR and marriage certificate, changing your surname with Pag-IBIG, SSS and PhilHealth, your passport, and planning a home.',
+      intro: 'Getting married comes with documents to request and records to update. Here is what to look into, with a guide for each.',
+      steps: [
+        // Fees: PSA Serbilis home page.
+        { heading: 'Get your PSA documents', text: 'Order a CENOMAR (₱430 delivered) or, after the wedding, your PSA marriage certificate (₱330 delivered) online through PSA Serbilis.', links: [{ kind: 'guide', slug: 'psa-marriage-cenomar' }] },
+        // Pag-IBIG membership page: MCIF + PSA marriage certificate + valid ID for change of name due to marriage.
+        { heading: 'Update your surname and civil status', text: 'If you take your spouse’s surname, update each agency. Pag-IBIG asks for its Member’s Change of Information Form, a photocopy of the PSA marriage certificate and a valid ID.', links: [{ kind: 'guide', slug: 'pagibig-registration' }, { kind: 'guide', slug: 'sss-number-registration' }, { kind: 'guide', slug: 'philhealth-registration' }] },
+        { heading: 'Your passport', text: 'If you want your married name on your passport, check the DFA requirements before booking an appointment.', links: [{ kind: 'guide', slug: 'passport-requirements' }] },
+        { heading: 'Plan for a home', text: 'Pag-IBIG members can borrow up to ₱10 million for a house, and may add up to two co-borrowers.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }, { kind: 'calculator', slug: 'pagibig-housing-loan' }] },
+      ],
+    },
+    fil: {
+      title: 'Pagpapakasal: PSA CENOMAR, marriage certificate at pag-update ng records',
+      short: 'Pagpapakasal',
+      description: 'Ano ang kukunin at ia-update kapag ikinasal sa Pilipinas: ang PSA CENOMAR at marriage certificate, pagpapalit ng apelyido sa Pag-IBIG, SSS at PhilHealth, ang passport, at pagpaplano ng bahay.',
+      intro: 'Kasama sa pagpapakasal ang mga dokumentong ire-request at records na ia-update. Narito ang mga dapat tingnan, may gabay sa bawat isa.',
+      steps: [
+        { heading: 'Kunin ang mga PSA document', text: 'Mag-order ng CENOMAR (₱430 ide-deliver) o, pagkatapos ng kasal, ng PSA marriage certificate (₱330 ide-deliver) online sa PSA Serbilis.', links: [{ kind: 'guide', slug: 'psa-marriage-cenomar' }] },
+        { heading: 'I-update ang apelyido at civil status', text: 'Kung gagamitin mo ang apelyido ng asawa, i-update ang bawat ahensya. Hinihingi ng Pag-IBIG ang Member’s Change of Information Form, photocopy ng PSA marriage certificate at valid ID.', links: [{ kind: 'guide', slug: 'pagibig-registration' }, { kind: 'guide', slug: 'sss-number-registration' }, { kind: 'guide', slug: 'philhealth-registration' }] },
+        { heading: 'Ang passport mo', text: 'Kung gusto mong nakalagay ang apelyido sa pagkakasal sa passport, tingnan muna ang requirements ng DFA bago mag-book ng appointment.', links: [{ kind: 'guide', slug: 'passport-requirements' }] },
+        { heading: 'Magplano para sa bahay', text: 'Puwedeng humiram ang miyembro ng Pag-IBIG nang hanggang ₱10 milyon para sa bahay, at puwedeng magdagdag ng hanggang dalawang co-borrower.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }, { kind: 'calculator', slug: 'pagibig-housing-loan' }] },
+      ],
+    },
+  },
+  {
+    slug: 'buying-a-house',
+    en: {
+      title: 'Buying a house with a Pag-IBIG housing loan: rates, requirements and monthly payments',
+      short: 'Buying a house',
+      description: 'Steps to buy a home with Pag-IBIG: check if you qualify, estimate your monthly amortization, see if the 3% Affordable Housing Loan fits, and prepare your documents.',
+      intro: 'For most Filipinos, the Pag-IBIG housing loan is the cheapest way to buy or build a home. Here is what to do, with a guide or tool for each step.',
+      steps: [
+        { heading: 'Make sure you are a Pag-IBIG member', text: 'You need a Pag-IBIG MID number and contributions on record. You can register online.', links: [{ kind: 'guide', slug: 'pagibig-registration' }] },
+        // Regular Housing Loan page: 24 monthly savings, age 65 at application, 70 at maturity.
+        { heading: 'Check if you qualify', text: 'You need at least 24 monthly savings (missing months can be paid in a lump sum) and must be no older than 65 when you apply and 70 when the loan ends.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }] },
+        { heading: 'Estimate your monthly payment', text: 'Try different amounts, terms and the current promo and regular rates.', links: [{ kind: 'calculator', slug: 'pagibig-housing-loan' }] },
+        // Affordable Housing Loan page.
+        { heading: 'See if the 3% rate applies to you', text: 'Members earning less than ₱47,855.82 a month in NCR, or ₱34,685.82 outside NCR, can get 3% for the first 5 years on socialized homes. OFWs qualify whatever their income.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }] },
+        { heading: 'Grow your savings while you wait', text: 'MP2 savings earn tax-free dividends and can help with your down payment or other costs.', links: [{ kind: 'guide', slug: 'pagibig-mp2' }, { kind: 'calculator', slug: 'pagibig-mp2' }] },
+      ],
+    },
+    fil: {
+      title: 'Pagbili ng bahay gamit ang Pag-IBIG housing loan: rate, requirements at buwanang hulog',
+      short: 'Pagbili ng bahay',
+      description: 'Mga hakbang sa pagbili ng bahay gamit ang Pag-IBIG: alamin kung qualified ka, tantiyahin ang buwanang hulog, tingnan kung pasok ka sa 3% Affordable Housing Loan, at ihanda ang mga dokumento.',
+      intro: 'Para sa karamihan ng Pilipino, ang Pag-IBIG housing loan ang pinakamurang paraan para bumili o magpatayo ng bahay. Narito ang gagawin, may gabay o tool sa bawat hakbang.',
+      steps: [
+        { heading: 'Siguraduhing miyembro ka ng Pag-IBIG', text: 'Kailangan mo ng Pag-IBIG MID number at nakatalang hulog. Puwedeng mag-register online.', links: [{ kind: 'guide', slug: 'pagibig-registration' }] },
+        { heading: 'Alamin kung qualified ka', text: 'Kailangan ng hindi bababa sa 24 na buwanang hulog (puwedeng bayaran nang bagsakan ang kulang) at hindi lampas 65 taong gulang pag-apply at 70 pagtatapos ng loan.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }] },
+        { heading: 'Tantiyahin ang buwanang hulog', text: 'Subukan ang iba’t ibang halaga, tagal at ang kasalukuyang promo at regular na rate.', links: [{ kind: 'calculator', slug: 'pagibig-housing-loan' }] },
+        { heading: 'Tingnan kung pasok ka sa 3%', text: 'Ang mga miyembrong kumikita ng mas mababa sa ₱47,855.82 kada buwan sa NCR, o ₱34,685.82 sa labas ng NCR, ay puwedeng makakuha ng 3% sa unang 5 taon para sa socialized na bahay. Qualified ang OFW anuman ang kita.', links: [{ kind: 'guide', slug: 'pagibig-housing-loan' }] },
+        { heading: 'Palaguin ang ipon habang naghihintay', text: 'May tax-free na dibidendo ang MP2 at makakatulong sa down payment o iba pang gastos.', links: [{ kind: 'guide', slug: 'pagibig-mp2' }, { kind: 'calculator', slug: 'pagibig-mp2' }] },
+      ],
+    },
+  },
+  {
+    slug: 'starting-a-business',
+    en: {
+      title: 'Starting a small business: DTI business name, permits, TIN and your SSS, PhilHealth and Pag-IBIG',
+      short: 'Starting a business',
+      description: 'A checklist for new sole proprietors in the Philippines: register your business name with the DTI, get a mayor’s permit, your TIN, and keep your SSS, PhilHealth and Pag-IBIG going as self-employed.',
+      intro: 'Starting a business means registering it and keeping your own government contributions going. Here is the usual order, with a guide for each step.',
+      steps: [
+        // DTI BNRS FAQ: fees and 5-year validity.
+        { heading: 'Register your business name with the DTI', text: 'Register online for ₱200 to ₱2,000 depending on coverage, plus ₱30 documentary stamp tax. It is valid for 5 years.', links: [{ kind: 'guide', slug: 'dti-business-name' }] },
+        // DTI BNRS FAQ: a business name registration only gives legal identity; a business/mayor's permit is needed to operate.
+        { heading: 'Get a business or mayor’s permit', text: 'The DTI registration only gives your business a legal identity. To operate, you still need a business or mayor’s permit from your city or municipal hall.', links: [] },
+        { heading: 'Register with the BIR', text: 'You need a TIN to deal with the BIR and other government offices.', links: [{ kind: 'guide', slug: 'tin-registration' }] },
+        // SSS compulsory coverage (self-employed), PhilHealth informal economy registration, Pag-IBIG ₱400 for self-employed.
+        { heading: 'Keep your SSS, PhilHealth and Pag-IBIG', text: 'SSS is compulsory for the self-employed. Register with PhilHealth at a PhilHealth office as a self-earning member. Self-employed Pag-IBIG members pay ₱400 a month.', links: [{ kind: 'guide', slug: 'sss-number-registration' }, { kind: 'guide', slug: 'philhealth-registration' }, { kind: 'guide', slug: 'pagibig-registration' }] },
+        { heading: 'Mark the payment deadlines', text: 'See when self-employed SSS and PhilHealth contributions and BIR returns are due.', links: [{ kind: 'page', path: '/deadlines', title: { en: 'Deadlines: SSS, PhilHealth, BIR', fil: 'Mga deadline: SSS, PhilHealth, BIR' } }] },
+      ],
+    },
+    fil: {
+      title: 'Pagsisimula ng maliit na negosyo: DTI business name, permit, TIN at ang SSS, PhilHealth at Pag-IBIG mo',
+      short: 'Pagsisimula ng negosyo',
+      description: 'Checklist para sa bagong sole proprietor sa Pilipinas: irehistro ang business name sa DTI, kumuha ng mayor’s permit, TIN, at ituloy ang SSS, PhilHealth at Pag-IBIG bilang self-employed.',
+      intro: 'Kasama sa pagsisimula ng negosyo ang pagpaparehistro nito at ang pagtuloy ng sarili mong hulog sa gobyerno. Narito ang karaniwang pagkakasunod-sunod, may gabay sa bawat hakbang.',
+      steps: [
+        { heading: 'Irehistro ang business name sa DTI', text: 'Magrehistro online sa halagang ₱200 hanggang ₱2,000 depende sa saklaw, dagdag ang ₱30 na documentary stamp tax. 5 taon ang bisa nito.', links: [{ kind: 'guide', slug: 'dti-business-name' }] },
+        { heading: 'Kumuha ng business o mayor’s permit', text: 'Legal na pagkakakilanlan lang ng negosyo ang ibinibigay ng rehistro sa DTI. Para makapag-operate, kailangan mo pa rin ng business o mayor’s permit mula sa city o municipal hall.', links: [] },
+        { heading: 'Magparehistro sa BIR', text: 'Kailangan mo ng TIN sa pakikipag-ugnayan sa BIR at iba pang tanggapan ng gobyerno.', links: [{ kind: 'guide', slug: 'tin-registration' }] },
+        { heading: 'Ituloy ang SSS, PhilHealth at Pag-IBIG', text: 'Sapilitan ang SSS sa self-employed. Magparehistro sa PhilHealth sa opisina nito bilang self-earning member. ₱400 kada buwan ang hulog ng self-employed sa Pag-IBIG.', links: [{ kind: 'guide', slug: 'sss-number-registration' }, { kind: 'guide', slug: 'philhealth-registration' }, { kind: 'guide', slug: 'pagibig-registration' }] },
+        { heading: 'Tandaan ang mga deadline', text: 'Alamin kung kailan dapat bayaran ang hulog ng self-employed sa SSS at PhilHealth at ang mga return sa BIR.', links: [{ kind: 'page', path: '/deadlines', title: { en: 'Deadlines: SSS, PhilHealth, BIR', fil: 'Mga deadline: SSS, PhilHealth, BIR' } }] },
+      ],
+    },
+  },
+  {
+    slug: 'going-to-college',
+    en: {
+      title: 'Going to college: free tuition, TES, Tulong Dunong and DOST scholarships',
+      short: 'Going to college',
+      description: 'Ways to pay for college in the Philippines: free tuition in state and local colleges, the Tertiary Education Subsidy, the Tulong Dunong grant, the DOST-SEI scholarship, and help for children of solo parents.',
+      intro: 'College can cost much less than you think. Here are the government programs that help, with a guide for each.',
+      steps: [
+        // UniFAST FHE page.
+        { heading: 'Study free in a state or local college', text: 'Students in SUCs and CHED-recognized LUCs pay no tuition and no other school fees, if they have no previous undergraduate degree and do not overstay their program.', links: [{ kind: 'guide', slug: 'college-free-tuition' }] },
+        // UniFAST TES page.
+        { heading: 'Apply for TES or Tulong Dunong', text: 'TES gives ₱20,000 a year in state and local colleges and ₱27,000 in private colleges, prioritizing poorer households. Tulong Dunong gives ₱7,500 a semester to students from households earning up to ₱400,000 a year.', links: [{ kind: 'guide', slug: 'college-free-tuition' }] },
+        // DOST-SEI UGS page.
+        { heading: 'Take the DOST-SEI scholarship exam', text: 'STEM students, and the top 5% of other strands, can apply in their Grade 12 year and take the qualifying exam.', links: [{ kind: 'guide', slug: 'dost-scholarship' }] },
+        // Solo parent IRR Sec. 26.
+        { heading: 'Children of solo parents', text: 'DepEd, CHED and TESDA give a full scholarship to one child of a solo parent who meets their qualifications.', links: [{ kind: 'guide', slug: 'solo-parent' }] },
+        { heading: 'Prepare your documents', text: 'Schools and scholarships usually ask for your PSA birth certificate and a valid ID.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }, { kind: 'guide', slug: 'national-id-registration' }] },
+      ],
+    },
+    fil: {
+      title: 'Pagpasok sa kolehiyo: libreng tuition, TES, Tulong Dunong at DOST scholarship',
+      short: 'Pagpasok sa kolehiyo',
+      description: 'Mga paraan para mabayaran ang kolehiyo sa Pilipinas: libreng tuition sa state at local colleges, Tertiary Education Subsidy, Tulong Dunong, DOST-SEI scholarship, at tulong sa anak ng solo parent.',
+      intro: 'Puwedeng mas mura ang kolehiyo kaysa inaakala mo. Narito ang mga programa ng gobyerno na makakatulong, may gabay sa bawat isa.',
+      steps: [
+        { heading: 'Mag-aral nang libre sa state o local college', text: 'Walang binabayarang tuition at iba pang school fees ang mga estudyante sa SUC at CHED-recognized na LUC, kung wala silang naunang undergraduate degree at hindi lumalampas sa tagal ng programa.', links: [{ kind: 'guide', slug: 'college-free-tuition' }] },
+        { heading: 'Mag-apply ng TES o Tulong Dunong', text: 'Nagbibigay ang TES ng ₱20,000 kada taon sa state at local colleges at ₱27,000 sa pribado, uunahin ang mas mahihirap na sambahayan. Nagbibigay ang Tulong Dunong ng ₱7,500 kada semestre sa estudyanteng ang sambahayan ay kumikita ng hanggang ₱400,000 kada taon.', links: [{ kind: 'guide', slug: 'college-free-tuition' }] },
+        { heading: 'Kumuha ng DOST-SEI scholarship exam', text: 'Puwedeng mag-apply sa Grade 12 ang mga STEM student, at ang top 5% ng ibang strand, at kumuha ng qualifying exam.', links: [{ kind: 'guide', slug: 'dost-scholarship' }] },
+        { heading: 'Anak ng solo parent', text: 'Nagbibigay ang DepEd, CHED at TESDA ng full scholarship sa isang anak ng solo parent na pasok sa kanilang qualifications.', links: [{ kind: 'guide', slug: 'solo-parent' }] },
+        { heading: 'Ihanda ang mga dokumento', text: 'Karaniwang hinihingi ng paaralan at scholarship ang PSA birth certificate at valid ID.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }, { kind: 'guide', slug: 'national-id-registration' }] },
+      ],
+    },
+  },
+  {
+    slug: 'hit-by-a-calamity',
+    en: {
+      title: 'Hit by a typhoon, flood or other calamity: loans, DSWD aid and replacing documents',
+      short: 'Hit by a calamity',
+      description: 'What help you can get after a typhoon, flood or other disaster in the Philippines: class suspensions, the SSS calamity loan, DSWD cash relief, GSIS emergency loans, and replacing lost documents.',
+      intro: 'After a disaster, several agencies open special help. Here is where to look, with a guide for each.',
+      steps: [
+        { heading: 'Check class and work suspensions', text: 'See the latest walang pasok announcements from official sources.', links: [{ kind: 'page', path: '/walang-pasok', title: { en: 'Walang pasok today', fil: 'Walang pasok ngayon' } }] },
+        { heading: 'Borrow from SSS', text: 'SSS members in areas declared under a state of calamity can apply for the SSS calamity loan.', links: [{ kind: 'guide', slug: 'sss-calamity-loan' }] },
+        // DSWD Crisis Intervention FAQs: cash relief documents include a declaration of a state of calamity.
+        { heading: 'Ask the DSWD for help', text: 'Under AICS, families in crisis can get cash relief, food and other assistance. A declaration of a state of calamity is one of the accepted documents.', links: [{ kind: 'guide', slug: 'dswd-aics' }] },
+        // GSIS "Areas eligible for emergency loan" page.
+        { heading: 'Government employees and GSIS pensioners', text: 'Active GSIS members and old-age pensioners in areas under a state of calamity can apply for the GSIS Emergency Loan. GSIS lists the eligible areas on its website.', links: [] },
+        { heading: 'Replace lost documents', text: 'Request new copies of your PSA certificates online, and see how to get your National ID.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }, { kind: 'guide', slug: 'national-id-registration' }] },
+      ],
+    },
+    fil: {
+      title: 'Tinamaan ng bagyo, baha o iba pang sakuna: loan, tulong ng DSWD at pagpapalit ng dokumento',
+      short: 'Tinamaan ng sakuna',
+      description: 'Anong tulong ang makukuha pagkatapos ng bagyo, baha o iba pang sakuna sa Pilipinas: suspensyon ng klase, SSS calamity loan, cash relief ng DSWD, GSIS emergency loan, at pagpapalit ng nawalang dokumento.',
+      intro: 'Pagkatapos ng sakuna, nagbubukas ng espesyal na tulong ang iba’t ibang ahensya. Narito kung saan titingin, may gabay sa bawat isa.',
+      steps: [
+        { heading: 'Tingnan ang suspensyon ng klase at trabaho', text: 'Tingnan ang pinakabagong anunsyo ng walang pasok mula sa opisyal na source.', links: [{ kind: 'page', path: '/walang-pasok', title: { en: 'Walang pasok today', fil: 'Walang pasok ngayon' } }] },
+        { heading: 'Humiram sa SSS', text: 'Puwedeng mag-apply ng SSS calamity loan ang mga miyembrong nasa lugar na idineklarang nasa state of calamity.', links: [{ kind: 'guide', slug: 'sss-calamity-loan' }] },
+        { heading: 'Humingi ng tulong sa DSWD', text: 'Sa ilalim ng AICS, puwedeng makatanggap ng cash relief, pagkain at iba pang tulong ang mga pamilyang nasa krisis. Kasama sa tinatanggap na dokumento ang deklarasyon ng state of calamity.', links: [{ kind: 'guide', slug: 'dswd-aics' }] },
+        { heading: 'Kawani ng gobyerno at GSIS pensioner', text: 'Puwedeng mag-apply ng GSIS Emergency Loan ang mga aktibong miyembro at old-age pensioner ng GSIS na nasa lugar na nasa state of calamity. Nakalista sa website ng GSIS ang mga kwalipikadong lugar.', links: [] },
+        { heading: 'Palitan ang nawalang dokumento', text: 'Mag-request online ng bagong kopya ng PSA certificate, at alamin kung paano kumuha ng National ID.', links: [{ kind: 'guide', slug: 'psa-birth-certificate' }, { kind: 'guide', slug: 'national-id-registration' }] },
+      ],
+    },
+  },
 ];
 
 export const getLifeEvent = (slug: string) => LIFE_EVENTS.find((e) => e.slug === slug);
