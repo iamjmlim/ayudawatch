@@ -13,6 +13,7 @@ import { CALCULATOR_CONTENT } from '@/lib/calculator-content';
 import { breadcrumbs, calculatorApp, graph } from '@/lib/structured-data';
 import { JsonLd } from '@/components/site/json-ld';
 import { Faqs, GuideSection } from '@/components/site/guide-section';
+import { EmbedCode } from '@/components/calculators/embed-code';
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -77,6 +78,8 @@ async function Body({ params }: { params: Params }) {
         <GuideSection key={s.heading} s={s} />
       ))}
       {explainer && explainer.faqs.length > 0 && <Faqs heading={lang === 'fil' ? 'Mga karaniwang tanong' : 'Common questions'} items={explainer.faqs} />}
+
+      <EmbedCode locale={lang} slug={calc.slug} title={text.title} />
 
       <section className="mt-10" aria-labelledby="related-calcs">
         <h2 id="related-calcs" className="font-serif text-2xl font-semibold tracking-tight">
