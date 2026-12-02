@@ -16,6 +16,13 @@ export const nationalIdGuide: Guide = {
       'Who can register for the National ID, which documents to bring, the 4 registration steps, how to get the ePhilID or Digital National ID and how to track your card, from PhilSys.',
     intro:
       'The National ID (PhilSys ID) is a valid proof of identity for government and private transactions. Here is who can register, what to bring and how to get each format of the ID, from the official PhilSys pages.',
+    faqs: [
+      { q: 'Who can register for the National ID?', a: 'All Filipinos 1 year old and above. You only need to register once.' },
+      { q: 'What do I bring to register for the National ID?', a: 'A PSA birth certificate plus one government-issued ID, or a Philippine passport, UMID card, or LTO driver’s license or student permit. Secondary documents are accepted if you have none of these.' },
+      { q: 'Does the National ID expire?', a: 'Not for Filipino citizens. It is only renewed when your personal or biometric information is updated.' },
+      { q: 'Is the ePhilID or Digital National ID valid?', a: 'Yes. The physical card, the ePhilID and the Digital National ID have the same validity. Do not have the Digital National ID printed on a plastic card.' },
+      { q: 'How do I track my National ID card?', a: 'Use your Transaction Reference Number (TRN) at tracking.phlpost.gov.ph.' },
+    ],
     sections: [
       {
         heading: 'What the National ID is',
@@ -88,6 +95,13 @@ export const nationalIdGuide: Guide = {
       'Sino ang puwedeng magparehistro sa National ID, anong dokumento ang dadalhin, ang 4 na hakbang sa pagpaparehistro, paano makuha ang ePhilID o Digital National ID at paano i-track ang card, mula sa PhilSys.',
     intro:
       'Ang National ID (PhilSys ID) ay valid na patunay ng pagkakakilanlan sa mga transaksiyon sa gobyerno at pribadong sektor. Narito kung sino ang puwedeng magparehistro, ano ang dadalhin at paano makuha ang bawat format ng ID, mula sa opisyal na pahina ng PhilSys.',
+    faqs: [
+      { q: 'Sino ang puwedeng magparehistro sa National ID?', a: 'Lahat ng Pilipinong 1 taong gulang pataas. Isang beses lang kailangang magparehistro.' },
+      { q: 'Ano ang dadalhin sa pagpaparehistro sa National ID?', a: 'PSA birth certificate kasama ang isang government ID, o Philippine passport, UMID card, o LTO driver’s license o student permit. Tinatanggap ang secondary documents kung wala ka ng mga ito.' },
+      { q: 'Nag-e-expire ba ang National ID?', a: 'Hindi para sa mga Pilipino. Nire-renew lang ito kapag in-update ang personal o biometric na impormasyon mo.' },
+      { q: 'Valid ba ang ePhilID o Digital National ID?', a: 'Oo. Pareho ang bisa ng physical card, ePhilID at Digital National ID. Huwag ipa-print sa plastic card ang Digital National ID.' },
+      { q: 'Paano i-track ang National ID card?', a: 'Gamitin ang Transaction Reference Number (TRN) mo sa tracking.phlpost.gov.ph.' },
+    ],
     sections: [
       {
         heading: 'Ano ang National ID',

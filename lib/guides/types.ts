@@ -17,6 +17,8 @@ export type GuideText = {
   description: string; // one sentence for search results and link previews
   intro: string;
   sections: GuideSection[];
+  // Common questions, phrased the way people search. Every answer repeats a fact already in `sections`.
+  faqs?: { q: string; a: string }[];
 };
 
 export type Guide = {

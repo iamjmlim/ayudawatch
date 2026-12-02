@@ -9,7 +9,7 @@ import { OFFICE_COPY } from '@/lib/offices/copy';
 import { hreflang } from '@/lib/seo';
 import { getDictionary, isLocale, type Locale } from '@/lib/i18n';
 import { GUIDES, getGuide } from '@/lib/guides';
-import { GuideSection } from '@/components/site/guide-section';
+import { Faqs, GuideSection } from '@/components/site/guide-section';
 import { breadcrumbs, graph } from '@/lib/structured-data';
 import { LIFE_EVENTS } from '@/lib/life-events';
 
@@ -147,6 +147,8 @@ async function GuideBody({ params }: { params: Params }) {
       {text.sections.map((s) => (
         <GuideSection key={s.heading} s={s} />
       ))}
+
+      {text.faqs && text.faqs.length > 0 && <Faqs heading={lang === 'fil' ? 'Mga karaniwang tanong' : 'Common questions'} items={text.faqs} />}
 
       {officeAgency && (
         <Link

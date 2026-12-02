@@ -13,6 +13,12 @@ export const pagibigMp2: Guide = {
       'Official MP2 return rates (7.12% for 2025), who can save, the ₱500 minimum, dividend payout options, early withdrawal rules and how to open an account, based on the official Pag-IBIG page.',
     intro:
       'MP2 (Modified Pag-IBIG II) is a voluntary 5-year savings program for active Pag-IBIG members who want to save more and earn higher dividends than the regular Pag-IBIG savings. Here is what the official Pag-IBIG page says.',
+    faqs: [
+      { q: 'What is the MP2 dividend rate for 2025?', a: '7.12%, the rate Pag-IBIG declared for 2025. Earlier rates were 7.10% for 2024 and 7.05% for 2023.' },
+      { q: 'What is the minimum MP2 savings?', a: '₱500 per remittance. You can also pay one lump sum for the whole 5 years.' },
+      { q: 'Are MP2 dividends taxable?', a: 'No. MP2 dividends are tax-free, and the savings are government-guaranteed.' },
+      { q: 'Can I withdraw MP2 before 5 years?', a: 'Only for specific reasons such as retirement, permanent migration, unemployment from layoff, critical illness or death. Early withdrawal returns your savings but only 50% of the dividends.' },
+    ],
     sections: [
       {
         heading: 'Official MP2 return rates',
@@ -93,6 +99,12 @@ export const pagibigMp2: Guide = {
       'Opisyal na MP2 return rate (7.12% para sa 2025), sino ang puwedeng mag-ipon, ang ₱500 na minimum, mga paraan ng pagkuha ng dibidendo, patakaran sa maagang withdrawal at paano magbukas ng account, batay sa opisyal na pahina ng Pag-IBIG.',
     intro:
       'Ang MP2 (Modified Pag-IBIG II) ay boluntaryong 5-taong ipon para sa mga aktibong miyembro ng Pag-IBIG na gustong mag-ipon pa at kumita ng mas mataas na dibidendo kaysa sa regular na ipon sa Pag-IBIG. Narito ang sinasabi ng opisyal na pahina ng Pag-IBIG.',
+    faqs: [
+      { q: 'Magkano ang MP2 dividend rate para sa 2025?', a: '7.12%, ang rate na idineklara ng Pag-IBIG para sa 2025. Ang mga naunang rate ay 7.10% para sa 2024 at 7.05% para sa 2023.' },
+      { q: 'Magkano ang pinakamababang ipon sa MP2?', a: '₱500 kada hulog. Puwede ring magbayad nang isang bagsakan para sa buong 5 taon.' },
+      { q: 'May tax ba ang dibidendo ng MP2?', a: 'Wala. Walang tax ang dibidendo ng MP2, at garantisado ng gobyerno ang ipon.' },
+      { q: 'Puwede bang kunin ang MP2 bago mag-5 taon?', a: 'Sa mga partikular na dahilan lang gaya ng pagreretiro, permanenteng paglipat sa ibang bansa, pagkawala ng trabaho dahil sa layoff, malubhang sakit o pagpanaw. Ibabalik ang ipon pero 50% lang ng dibidendo.' },
+    ],
     sections: [
       {
         heading: 'Opisyal na MP2 return rate',

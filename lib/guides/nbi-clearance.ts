@@ -17,6 +17,12 @@ export const nbiClearanceGuide: Guide = {
       'How to get an NBI clearance: register online, pay the ₱130 fee, bring two valid IDs to your chosen branch, what a “HIT” means, online renewal and the free clearance for first-time jobseekers, from the NBI.',
     intro:
       'An NBI clearance shows whether you have a criminal record on file with the National Bureau of Investigation. It is often asked for by employers. Here is how to apply, what to bring and how much it costs, from the NBI’s own guide.',
+    faqs: [
+      { q: 'How much is an NBI clearance?', a: '₱130, plus an e-payment service charge that is usually ₱25 to ₱30.' },
+      { q: 'Is the NBI clearance free for first-time jobseekers?', a: 'Yes. Under R.A. 11261, first-time jobseekers get it free with a barangay certificate and an oath of undertaking.' },
+      { q: 'What do I bring to the NBI branch?', a: 'Your reference number or QR code, proof of payment once the status shows PAID, and 2 original, unexpired government IDs.' },
+      { q: 'How do I apply for an NBI clearance online?', a: 'Register at clearance.nbi.gov.ph with an active mobile number and email, choose a branch, date and time, pay, then go to the branch for your photo, fingerprints and signature.' },
+    ],
     sections: [
       {
         heading: 'Fee',
@@ -70,6 +76,12 @@ export const nbiClearanceGuide: Guide = {
       'Paano kumuha ng NBI clearance: magparehistro online, magbayad ng ₱130, magdala ng dalawang valid ID sa napiling branch, ano ang ibig sabihin ng “HIT”, online renewal at ang libreng clearance para sa first-time jobseeker, mula sa NBI.',
     intro:
       'Ipinapakita ng NBI clearance kung may criminal record ka sa National Bureau of Investigation. Madalas itong hingin ng employer. Narito kung paano mag-apply, ano ang dadalhin at magkano, mula sa sariling gabay ng NBI.',
+    faqs: [
+      { q: 'Magkano ang NBI clearance?', a: '₱130, dagdag ang e-payment service charge na karaniwang ₱25 hanggang ₱30.' },
+      { q: 'Libre ba ang NBI clearance sa first-time jobseeker?', a: 'Oo. Sa ilalim ng R.A. 11261, libre ito sa first-time jobseeker na may barangay certificate at oath of undertaking.' },
+      { q: 'Ano ang dadalhin sa NBI branch?', a: 'Ang reference number o QR code, patunay ng bayad kapag PAID na ang status, at 2 orihinal at hindi expired na government ID.' },
+      { q: 'Paano mag-apply ng NBI clearance online?', a: 'Magparehistro sa clearance.nbi.gov.ph gamit ang aktibong mobile number at email, pumili ng branch, petsa at oras, magbayad, saka pumunta sa branch para sa litrato, fingerprint at pirma.' },
+    ],
     sections: [
       {
         heading: 'Bayad',

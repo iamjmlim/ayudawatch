@@ -24,6 +24,12 @@ export const thirteenthMonthPay: Guide = {
       'Who is entitled to 13th month pay, how to compute it (1/12 of your total basic pay), what counts as basic pay, pro-rated pay if you resigned, and the December 24, 2026 deadline.',
     intro:
       'Every rank-and-file employee in the private sector who worked at least one month this year is entitled to 13th month pay. For 2026, DOLE’s Labor Advisory No. 21 reminds employers to pay it on or before December 24, 2026, with no exemptions or deferments. Here is how it works.',
+    faqs: [
+      { q: 'When is the 13th month pay deadline in 2026?', a: 'On or before December 24, 2026. DOLE has said no exemptions or deferments will be granted for 2026.' },
+      { q: 'How do I compute my 13th month pay?', a: 'Add up the basic salary you earned from January to December, then divide by 12. For example, ₱18,000 a month for the whole year gives ₱18,000.' },
+      { q: 'Do I get 13th month pay if I resigned?', a: 'Yes. You get a pro-rated amount for the time you worked during the year. For example, ₱18,000 a month from January to September gives ₱13,500.' },
+      { q: 'Who is entitled to 13th month pay?', a: 'All rank-and-file employees in the private sector who worked at least one month during the year, whatever their position or employment status. Government employees are not covered by this law.' },
+    ],
     sections: [
       {
         heading: 'How to compute it',
@@ -87,6 +93,12 @@ export const thirteenthMonthPay: Guide = {
       'Sino ang may karapatan sa 13th month pay, paano ito kuwentahin (1/12 ng kabuuang basic pay), ano ang kasama sa basic pay, pro-rated na bayad kung nag-resign ka, at ang deadline na Disyembre 24, 2026.',
     intro:
       'May karapatan sa 13th month pay ang bawat rank-and-file na empleyado sa pribadong sektor na nagtrabaho nang kahit isang buwan ngayong taon. Para sa 2026, ipinaalala ng Labor Advisory No. 21 ng DOLE sa mga employer na ibigay ito hanggang Disyembre 24, 2026, nang walang exemption o pagpapaliban. Ganito ito gumagana.',
+    faqs: [
+      { q: 'Kailan ang deadline ng 13th month pay sa 2026?', a: 'Hanggang Disyembre 24, 2026. Ayon sa DOLE, walang exemption o deferment na ibibigay para sa 2026.' },
+      { q: 'Paano kuwentahin ang 13th month pay?', a: 'Pagsamahin ang basic salary na kinita mo mula Enero hanggang Disyembre, saka hatiin sa 12. Halimbawa, ₱18,000 kada buwan sa buong taon ay ₱18,000.' },
+      { q: 'May 13th month pay ba kung nag-resign ako?', a: 'Oo. May pro-rated ka para sa panahong nagtrabaho ka sa taong iyon. Halimbawa, ₱18,000 kada buwan mula Enero hanggang Setyembre ay ₱13,500.' },
+      { q: 'Sino ang may karapatan sa 13th month pay?', a: 'Lahat ng rank-and-file na empleyado sa pribadong sektor na nagtrabaho nang hindi bababa sa isang buwan sa taon, anuman ang posisyon o employment status. Hindi sakop ng batas na ito ang mga kawani ng gobyerno.' },
+    ],
     sections: [
       {
         heading: 'Paano kuwentahin',

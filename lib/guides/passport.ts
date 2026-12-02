@@ -20,6 +20,13 @@ export const passportGuide: Guide = {
       'What to bring for a new or renewed Philippine passport, the ₱950 regular and ₱1,200 expedited fees, processing times, accepted IDs and who can use the courtesy lane, from the DFA.',
     intro:
       'Here is what the Department of Foreign Affairs (DFA) asks for when you apply for or renew a Philippine passport in the Philippines (applicants 18 and older), how much it costs and how long it takes, from the DFA’s own pages.',
+    faqs: [
+      { q: 'How much is a Philippine passport?', a: '₱950 for regular processing and ₱1,200 for expedited processing.' },
+      { q: 'How long does it take to get a passport?', a: 'Regular processing takes about 10 working days in Metro Manila and 12 outside. Expedited takes about 5 working days in Metro Manila and 7 outside.' },
+      { q: 'What are the requirements for a new adult passport?', a: 'An online appointment, your PSA birth certificate (original and photocopy) and 1 valid ID such as the PhilID, UMID or driver’s license.' },
+      { q: 'Who can use the DFA courtesy lane?', a: 'Senior citizens and PWDs with one companion, pregnant women, children 7 and below with a parent, and solo parents and OFWs with proof.' },
+      { q: 'How long is a passport valid?', a: '10 years, or 5 years if you were below 18 when you applied.' },
+    ],
     sections: [
       {
         heading: 'Before you apply',
@@ -112,6 +119,13 @@ export const passportGuide: Guide = {
       'Ano ang dadalhin para sa bago o renewal ng Philippine passport, ang ₱950 na regular at ₱1,200 na expedited na bayad, tagal ng proseso, mga tinatanggap na ID at sino ang puwede sa courtesy lane, mula sa DFA.',
     intro:
       'Narito ang hinihingi ng Department of Foreign Affairs (DFA) kapag mag-a-apply o magre-renew ng Philippine passport sa Pilipinas (18 taong gulang pataas), magkano ito at gaano katagal, mula sa sariling pahina ng DFA.',
+    faqs: [
+      { q: 'Magkano ang Philippine passport?', a: '₱950 sa regular processing at ₱1,200 sa expedited processing.' },
+      { q: 'Gaano katagal bago makuha ang passport?', a: 'Mga 10 working days ang regular sa Metro Manila at 12 sa labas. Mga 5 working days ang expedited sa Metro Manila at 7 sa labas.' },
+      { q: 'Ano ang requirements sa bagong passport ng adult?', a: 'Online appointment, PSA birth certificate (orihinal at photocopy) at 1 valid ID gaya ng PhilID, UMID o driver’s license.' },
+      { q: 'Sino ang puwede sa courtesy lane ng DFA?', a: 'Mga senior citizen at PWD na may isang kasama, buntis, batang 7 pababa kasama ang magulang, at solo parent at OFW na may patunay.' },
+      { q: 'Gaano katagal valid ang passport?', a: '10 taon, o 5 taon kung wala ka pang 18 nang mag-apply.' },
+    ],
     sections: [
       {
         heading: 'Bago mag-apply',

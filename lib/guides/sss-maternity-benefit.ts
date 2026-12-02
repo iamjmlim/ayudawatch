@@ -13,6 +13,12 @@ export const sssMaternityBenefit: Guide = {
       'Who qualifies for the SSS maternity benefit, how it is computed (105, 120 or 60 days), the documents you need, and how to file online, based on the official SSS page.',
     intro:
       'The SSS maternity benefit is a daily cash allowance for female members who cannot work because of childbirth, miscarriage or emergency termination of pregnancy (ETP). It is given for every pregnancy, whatever your civil status or employment status, whether or not the child is legitimate, and however many times you have given birth. Here is what the official SSS page says.',
+    faqs: [
+      { q: 'How much is the SSS maternity benefit?', a: 'Up to ₱70,000 for a live birth (105 days), up to ₱80,000 for qualified solo parents (120 days), and up to ₱40,000 for a miscarriage or emergency termination of pregnancy (60 days).' },
+      { q: 'How many contributions do I need for SSS maternity?', a: 'At least 3 monthly contributions in the 12 months before the semester of your childbirth, miscarriage or emergency termination of pregnancy.' },
+      { q: 'Can I give some of my maternity leave to the father?', a: 'Yes. You can give up to 7 days to the child’s father, married or not, or to a qualified alternate caregiver. Your own leave is reduced by the same number of days.' },
+      { q: 'Who pays the maternity benefit if I am employed?', a: 'Your employer pays the full benefit in advance within 30 days of your maternity leave application, and SSS reimburses your employer.' },
+    ],
     sections: [
       {
         heading: 'Who qualifies',
@@ -98,6 +104,12 @@ export const sssMaternityBenefit: Guide = {
       'Sino ang qualified sa SSS maternity benefit, paano ito kinukuwenta (105, 120 o 60 araw), mga dokumentong kailangan, at paano mag-file online, batay sa opisyal na pahina ng SSS.',
     intro:
       'Ang SSS maternity benefit ay arawang cash allowance para sa mga babaeng miyembro na hindi makapagtrabaho dahil sa panganganak, pagkakunan (miscarriage) o emergency termination of pregnancy (ETP). Ibinibigay ito sa bawat pagbubuntis, anuman ang civil status o employment status mo, lehitimo man o hindi ang anak, at kahit ilang beses ka nang nanganak. Narito ang sinasabi ng opisyal na pahina ng SSS.',
+    faqs: [
+      { q: 'Magkano ang SSS maternity benefit?', a: 'Hanggang ₱70,000 sa live birth (105 araw), hanggang ₱80,000 sa qualified na solo parent (120 araw), at hanggang ₱40,000 sa miscarriage o emergency termination of pregnancy (60 araw).' },
+      { q: 'Ilang hulog ang kailangan para sa SSS maternity?', a: 'Hindi bababa sa 3 buwanang hulog sa 12 buwan bago ang semester ng panganganak, miscarriage o emergency termination of pregnancy.' },
+      { q: 'Puwede ko bang ibigay sa ama ang ilang araw ng maternity leave ko?', a: 'Oo. Puwede mong ibigay ang hanggang 7 araw sa ama ng bata, kasal man o hindi, o sa qualified na alternate caregiver. Mababawasan ang sarili mong leave ng parehong bilang ng araw.' },
+      { q: 'Sino ang magbabayad ng maternity benefit kung may employer ako?', a: 'Babayaran ng employer mo nang buo at maaga ang benepisyo sa loob ng 30 araw mula sa maternity leave application mo, at ire-reimburse ito ng SSS sa employer.' },
+    ],
     sections: [
       {
         heading: 'Sino ang qualified',

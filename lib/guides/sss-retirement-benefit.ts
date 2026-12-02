@@ -16,6 +16,12 @@ export const sssRetirementBenefit: Guide = {
       'The ages and contributions you need for the SSS retirement pension or lump sum, how the monthly pension is computed, extra benefits, and how to file online, based on the official SSS page.',
     intro:
       'The SSS retirement benefit is paid either as a monthly pension for life or as a one-time lump sum to members who can no longer work because of old age. Which one you get depends on how many contributions you have paid. Here is what the official SSS page says.',
+    faqs: [
+      { q: 'How many contributions do I need for an SSS pension?', a: 'At least 120 monthly contributions before the semester of your retirement. With fewer, you get a lump sum instead, or you can keep paying as a voluntary member until you complete 120.' },
+      { q: 'What is the SSS retirement age?', a: '60 if you are no longer working, or 65 whether or not you are still working. Underground and surface mineworkers can retire earlier.' },
+      { q: 'What is the minimum SSS pension?', a: '₱1,200 a month with at least 10 credited years of service, or ₱2,400 with at least 20, plus the additional ₱1,000 a month given since 2017.' },
+      { q: 'How do I apply for SSS retirement?', a: 'File online through My.SSS. Before filing, make sure you have a UMID card enrolled as an ATM or a disbursement account enrolled in My.SSS.' },
+    ],
     sections: [
       {
         heading: 'Monthly pension or lump sum',
@@ -103,6 +109,12 @@ export const sssRetirementBenefit: Guide = {
       'Ang edad at kontribusyong kailangan para sa SSS retirement pension o lump sum, paano kinukuwenta ang buwanang pension, mga dagdag na benepisyo, at paano mag-file online, batay sa opisyal na pahina ng SSS.',
     intro:
       'Ang SSS retirement benefit ay ibinibigay bilang buwanang pension habambuhay o bilang isang beses na lump sum sa mga miyembrong hindi na makapagtrabaho dahil sa katandaan. Depende sa dami ng naihulog mong kontribusyon kung alin ang matatanggap mo. Narito ang sinasabi ng opisyal na pahina ng SSS.',
+    faqs: [
+      { q: 'Ilang hulog ang kailangan para sa SSS pension?', a: 'Hindi bababa sa 120 buwanang hulog bago ang semester ng pagreretiro. Kung kulang, lump sum ang makukuha mo, o puwede kang magpatuloy maghulog bilang voluntary member hanggang makumpleto ang 120.' },
+      { q: 'Ilang taon ang retirement age sa SSS?', a: '60 kung hindi ka na nagtatrabaho, o 65 nagtatrabaho ka man o hindi. Mas maaga ang puwedeng pagretiro ng mga mineworker.' },
+      { q: 'Magkano ang pinakamababang SSS pension?', a: '₱1,200 kada buwan kung may hindi bababa sa 10 credited na taon ng serbisyo, o ₱2,400 kung 20 pataas, dagdag ang ₱1,000 kada buwan na ibinibigay mula 2017.' },
+      { q: 'Paano mag-apply ng SSS retirement?', a: 'Mag-file online sa My.SSS. Bago mag-file, siguraduhing may UMID card ka na naka-enroll bilang ATM o disbursement account na naka-enroll sa My.SSS.' },
+    ],
     sections: [
       {
         heading: 'Buwanang pension o lump sum',

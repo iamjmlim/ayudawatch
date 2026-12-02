@@ -18,6 +18,13 @@ export const minimumWageGuide: Guide = {
       'The current daily minimum wage in every region, from NCR’s ₱755 to BARMM, with the wage order behind each rate, scheduled increases, and the monthly minimum pay for kasambahay.',
     intro:
       'Each region’s wage board sets its own minimum wage, so pay differs from NCR to Mindanao. These are the daily rates in force as of December 2, 2026, from the National Wages and Productivity Commission (NWPC).',
+    faqs: [
+      { q: 'What is the minimum wage in NCR in 2026?', a: '₱755 a day since September 26, 2026 (Wage Order NCR-28). It is ₱718 for agriculture, retail and service businesses with 15 or fewer workers, and manufacturing with fewer than 10 workers.' },
+      { q: 'What is the minimum wage in Cebu?', a: '₱582 a day in Expanded Metro Cebu and ₱542 in the rest of Central Visayas (Wage Order ROVII-27, since October 14, 2026).' },
+      { q: 'Which region’s minimum wage applies to me?', a: 'The region where you work, not where you live.' },
+      { q: 'How much is the minimum pay for kasambahay?', a: '₱7,800 a month in NCR. Other regions range from ₱5,500 to ₱7,500 a month.' },
+      { q: 'What if my employer pays below the minimum wage?', a: 'You can ask DOLE for help. Each region’s wage order lists the exact categories and any exemptions.' },
+    ],
     sections: [
       {
         heading: 'Luzon',
@@ -76,6 +83,13 @@ export const minimumWageGuide: Guide = {
       'Ang kasalukuyang arawang minimum wage sa bawat rehiyon, mula ₱755 sa NCR hanggang BARMM, kasama ang wage order ng bawat rate, mga nakatakdang dagdag, at ang buwanang minimum na sahod ng kasambahay.',
     intro:
       'May sariling wage board ang bawat rehiyon, kaya iba-iba ang minimum wage mula NCR hanggang Mindanao. Ito ang mga arawang rate na umiiral noong Disyembre 2, 2026, mula sa National Wages and Productivity Commission (NWPC).',
+    faqs: [
+      { q: 'Magkano ang minimum wage sa NCR sa 2026?', a: '₱755 kada araw mula Setyembre 26, 2026 (Wage Order NCR-28). ₱718 para sa agrikultura, retail at service na may 15 o mas kaunting manggagawa, at manufacturing na may mas mababa sa 10 manggagawa.' },
+      { q: 'Magkano ang minimum wage sa Cebu?', a: '₱582 kada araw sa Expanded Metro Cebu at ₱542 sa iba pang bahagi ng Central Visayas (Wage Order ROVII-27, mula Oktubre 14, 2026).' },
+      { q: 'Aling rehiyon ang minimum wage na sakop ko?', a: 'Ang rehiyon kung saan ka nagtatrabaho, hindi kung saan ka nakatira.' },
+      { q: 'Magkano ang minimum na sahod ng kasambahay?', a: '₱7,800 kada buwan sa NCR. Sa ibang rehiyon, mula ₱5,500 hanggang ₱7,500 kada buwan.' },
+      { q: 'Paano kung mas mababa sa minimum wage ang bayad ng employer ko?', a: 'Puwede kang humingi ng tulong sa DOLE. Nakalista sa wage order ng bawat rehiyon ang eksaktong kategorya at anumang exemption.' },
+    ],
     sections: [
       {
         heading: 'Luzon',

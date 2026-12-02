@@ -13,6 +13,13 @@ export const sssSalaryLoan: Guide = {
       'Requirements, loan amount, interest, repayment and how to apply for an SSS salary loan online, based on the official SSS page.',
     intro:
       'The SSS salary loan is a short-term cash loan for SSS members. You apply online through your My.SSS account, and the money goes to your enrolled card or bank account. Here is what the official SSS page says about who qualifies, how much you can get, and how to pay it back.',
+    faqs: [
+      { q: 'How many contributions do I need for an SSS salary loan?', a: 'At least 36 posted monthly contributions for a one-month loan, or 72 for a two-month loan. Six of them must be within the 12 months before the month you apply.' },
+      { q: 'How much can I borrow from SSS?', a: 'A one-month loan is the average of your 12 latest posted monthly salary credits, rounded up to the next higher salary credit. A two-month loan is twice that. If you apply for less, SSS lends the lower amount.' },
+      { q: 'What is the SSS salary loan interest rate?', a: '8% a year on the diminishing balance for a first loan, or a renewal if you have not used a penalty condonation program in the past five years. Otherwise it is 10% a year.' },
+      { q: 'How do I pay back an SSS salary loan?', a: 'In 24 equal monthly payments, starting the second month after your loan is approved. Each payment is due by the last day of the following month.' },
+      { q: 'How do I apply for an SSS salary loan?', a: 'Online through your My.SSS account. The money goes to the disbursement account you enrolled in My.SSS.' },
+    ],
     sections: [
       {
         heading: 'Who can apply',
@@ -93,6 +100,13 @@ export const sssSalaryLoan: Guide = {
       'Mga requirement, halaga ng loan, interes, pagbabayad at paano mag-apply ng SSS salary loan online, batay sa opisyal na pahina ng SSS.',
     intro:
       'Ang SSS salary loan ay panandaliang cash loan para sa mga miyembro ng SSS. Online ang pag-apply gamit ang iyong My.SSS account, at ipinapadala ang pera sa naka-enroll mong card o bank account. Narito ang sinasabi ng opisyal na pahina ng SSS tungkol sa kung sino ang puwede, magkano ang makukuha, at paano ito babayaran.',
+    faqs: [
+      { q: 'Ilang hulog ang kailangan para sa SSS salary loan?', a: 'Hindi bababa sa 36 na naitalang buwanang hulog para sa one-month loan, o 72 para sa two-month loan. Anim dito ay dapat sa loob ng 12 buwan bago ang buwan ng pag-apply.' },
+      { q: 'Magkano ang puwedeng hiramin sa SSS?', a: 'Ang one-month loan ay ang average ng 12 pinakabagong naitalang monthly salary credit mo, ini-round sa susunod na mas mataas na salary credit. Doble nito ang two-month loan. Kung mas maliit ang ia-apply mo, iyon ang ipapautang ng SSS.' },
+      { q: 'Magkano ang interes ng SSS salary loan?', a: '8% kada taon sa lumiliit na balanse para sa unang loan, o sa renewal kung hindi ka gumamit ng penalty condonation program sa huling limang taon. Kung gumamit, 10% kada taon.' },
+      { q: 'Paano babayaran ang SSS salary loan?', a: 'Sa 24 na pare-parehong buwanang hulog, simula sa ikalawang buwan matapos maaprubahan ang loan. Dapat bayaran ang bawat hulog hanggang sa huling araw ng sumunod na buwan.' },
+      { q: 'Paano mag-apply ng SSS salary loan?', a: 'Online sa My.SSS account mo. Ipapadala ang pera sa disbursement account na naka-enroll sa My.SSS.' },
+    ],
     sections: [
       {
         heading: 'Sino ang puwedeng mag-apply',

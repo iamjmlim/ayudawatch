@@ -22,6 +22,12 @@ export const pagibigHousingLoanGuide: Guide = {
       'Who qualifies for a Pag-IBIG housing loan, the 4.5% and 5.75% promo rates and regular rates until December 2026, the 3% Affordable Housing Loan, loan limits and terms, and the documents to prepare.',
     intro:
       'The Pag-IBIG housing loan lets members borrow up to ₱10 million to buy, build, renovate or refinance a home, payable for up to 30 years. Here is who qualifies, the current rates and what to prepare, from Pag-IBIG’s own pages.',
+    faqs: [
+      { q: 'What is the Pag-IBIG housing loan interest rate in 2026?', a: 'Until December 31, 2026, the promo rate is 4.5% for loans up to ₱4.9 million and 5.75% for loans over ₱4.9 million to ₱10 million, for the first 3 years. Regular rates run from 6.5% (5-year repricing) to 9.75% (30-year repricing).' },
+      { q: 'How much can I borrow from Pag-IBIG for a house?', a: 'Up to ₱10 million. Pag-IBIG lends the lowest of your actual need, the amount you apply for, what your income can pay, and the loan-to-appraised-value limit of the property.' },
+      { q: 'How many Pag-IBIG contributions do I need for a housing loan?', a: 'At least 24 monthly savings for the regular housing loan, and at least 12 for the Affordable Housing Loan. Missing months can be paid in a lump sum.' },
+      { q: 'How long can I pay a Pag-IBIG housing loan?', a: 'Up to 30 years, but the loan must end by the time the main borrower turns 70.' },
+    ],
     sections: [
       {
         heading: 'Who qualifies',
@@ -88,6 +94,12 @@ export const pagibigHousingLoanGuide: Guide = {
       'Sino ang qualified sa Pag-IBIG housing loan, ang 4.5% at 5.75% na promo rate at regular rate hanggang Disyembre 2026, ang 3% Affordable Housing Loan, limit at tagal ng loan, at mga dokumentong ihahanda.',
     intro:
       'Sa Pag-IBIG housing loan, puwedeng humiram ang miyembro nang hanggang ₱10 milyon para bumili, magpatayo, magpaayos o mag-refinance ng bahay, na babayaran nang hanggang 30 taon. Narito kung sino ang qualified, ang kasalukuyang rate at ang ihahanda, mula sa sariling pahina ng Pag-IBIG.',
+    faqs: [
+      { q: 'Magkano ang interes ng Pag-IBIG housing loan sa 2026?', a: 'Hanggang Disyembre 31, 2026, ang promo rate ay 4.5% sa loan hanggang ₱4.9 milyon at 5.75% sa loan na lampas ₱4.9 milyon hanggang ₱10 milyon, sa unang 3 taon. Ang regular na rate ay mula 6.5% (5-taong repricing) hanggang 9.75% (30-taong repricing).' },
+      { q: 'Magkano ang puwedeng hiramin sa Pag-IBIG para sa bahay?', a: 'Hanggang ₱10 milyon. Ipapautang ng Pag-IBIG ang pinakamababa sa aktuwal mong pangangailangan, halagang ina-apply mo, kayang bayaran ng kita mo, at loan-to-appraised-value na limit ng property.' },
+      { q: 'Ilang hulog sa Pag-IBIG ang kailangan para sa housing loan?', a: 'Hindi bababa sa 24 na buwanang hulog sa regular na housing loan, at 12 sa Affordable Housing Loan. Puwedeng bayaran nang bagsakan ang kulang na buwan.' },
+      { q: 'Gaano katagal puwedeng bayaran ang Pag-IBIG housing loan?', a: 'Hanggang 30 taon, pero dapat matapos ang loan bago mag-70 ang pangunahing borrower.' },
+    ],
     sections: [
       {
         heading: 'Sino ang qualified',
