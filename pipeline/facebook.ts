@@ -344,7 +344,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/thirteenth-month.mp4',
     description:
-      'Magkano ang 13th month pay mo? 💸\nFormula: kabuuang basic pay mula Enero–Disyembre ÷ 12. Walang tax hanggang ₱90,000, at may pro-rated ka pa rin kahit nag-resign ka. Deadline: Disyembre 24!\nLibreng calculator sa comments 👇\n#13thmonthpay #sahod #trabaho',
+      'Magkano ang 13th month pay mo? 💸\nFormula: kabuuang basic pay mula Enero–Disyembre ÷ 12. Walang tax hanggang ₱90,000, at may pro-rated ka pa rin kahit nag-resign ka. Deadline: Disyembre 24!\nLink: ayudawatch.com/fil/calculators/thirteenth-month\n#13thmonthpay #sahod #trabaho',
     comment: `Kuwentahin ang sa'yo: ${SITE_URL}/fil/calculators/thirteenth-month`,
   },
   {
@@ -353,7 +353,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/sss-maternity.mp4',
     description:
-      'Hanggang ₱70,000 ang SSS maternity benefit mo 🤱\n105 araw para sa live birth, 120 araw para sa solo parent, 60 araw para sa miscarriage. Kailangan lang ng kahit 3 hulog sa 12 buwan bago ang semester ng panganganak.\nCalculator sa comments 👇\n#SSS #maternitybenefit #nanay',
+      'Hanggang ₱70,000 ang SSS maternity benefit mo 🤱\n105 araw para sa live birth, 120 araw para sa solo parent, 60 araw para sa miscarriage. Kailangan lang ng kahit 3 hulog sa 12 buwan bago ang semester ng panganganak.\nLink: ayudawatch.com/fil/calculators/sss-maternity\n#SSS #maternitybenefit #nanay',
     comment: `Kuwentahin ang sa'yo: ${SITE_URL}/fil/calculators/sss-maternity`,
   },
   {
@@ -362,7 +362,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/nbi-clearance.mp4',
     description:
-      'NBI clearance: ₱130 lang 🪪\nMagparehistro online sa clearance.nbi.gov.ph, pumili ng branch, magbayad, saka dalhin ang 2 valid government ID. LIBRE para sa first-time jobseeker (R.A. 11261).\nBuong gabay sa comments 👇\n#NBIclearance #trabaho #requirements',
+      'NBI clearance: ₱130 lang 🪪\nMagparehistro online sa clearance.nbi.gov.ph, pumili ng branch, magbayad, saka dalhin ang 2 valid government ID. LIBRE para sa first-time jobseeker (R.A. 11261).\nLink: ayudawatch.com/fil/guides/nbi-clearance\n#NBIclearance #trabaho #requirements',
     comment: `Buong gabay: ${SITE_URL}/fil/guides/nbi-clearance`,
   },
   {
@@ -372,7 +372,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/pagibig-housing-loan.mp4',
     description:
-      'Magkano ang hulog sa ₱1M na bahay sa Pag-IBIG? 🏠\nMga ₱5,067 kada buwan sa 4.5% promo rate, 30 taon (bago ang insurance). Promo hanggang Dis 31, 2026 para sa loan hanggang ₱4.9M. Kailangan ng 24 na buwanang hulog.\nCalculator sa comments 👇\n#PagIBIG #housingloan #bahay',
+      'Magkano ang hulog sa ₱1M na bahay sa Pag-IBIG? 🏠\nMga ₱5,067 kada buwan sa 4.5% promo rate, 30 taon (bago ang insurance). Promo hanggang Dis 31, 2026 para sa loan hanggang ₱4.9M. Kailangan ng 24 na buwanang hulog.\nLink: ayudawatch.com/fil/calculators/pagibig-housing-loan\n#PagIBIG #housingloan #bahay',
     comment: `Kuwentahin ang hulog mo: ${SITE_URL}/fil/calculators/pagibig-housing-loan`,
   },
   {
@@ -381,7 +381,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/passport.mp4',
     description:
-      'Magkano ang passport? ✈️\n₱950 regular (mga 10 working days sa Metro Manila), ₱1,200 expedited (mga 5). Kailangan ng online appointment, PSA birth certificate at 1 valid ID. May courtesy lane para sa senior, PWD, buntis at batang 7 pababa.\nBuong gabay sa comments 👇\n#passport #DFA #requirements',
+      'Magkano ang passport? ✈️\n₱950 regular (mga 10 working days sa Metro Manila), ₱1,200 expedited (mga 5). Kailangan ng online appointment, PSA birth certificate at 1 valid ID. May courtesy lane para sa senior, PWD, buntis at batang 7 pababa.\nLink: ayudawatch.com/fil/guides/passport-requirements\n#passport #DFA #requirements',
     comment: `Buong gabay: ${SITE_URL}/fil/guides/passport-requirements`,
   },
   {
@@ -391,7 +391,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/minimum-wage.mp4',
     description:
-      'Magkano ang minimum wage sa lugar mo? 💼\n₱755 sa NCR, ₱582 sa Metro Cebu, ₱540 sa Davao (non-agriculture). ₱7,800 kada buwan ang minimum ng kasambahay sa NCR.\nLahat ng 17 rehiyon sa comments 👇\n#minimumwage #sahod #trabaho',
+      'Magkano ang minimum wage sa lugar mo? 💼\n₱755 sa NCR, ₱582 sa Metro Cebu, ₱540 sa Davao (non-agriculture). ₱7,800 kada buwan ang minimum ng kasambahay sa NCR.\nLink: ayudawatch.com/fil/guides/minimum-wage\n#minimumwage #sahod #trabaho',
     comment: `Minimum wage sa bawat rehiyon: ${SITE_URL}/fil/guides/minimum-wage`,
   },
   {
@@ -400,7 +400,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/holiday-pay-december.mp4',
     description:
-      'Magkano ang sahod mo sa Pasko at Rizal Day? 🎄\n200% kung nagtrabaho ka sa regular holiday (Dis 25 at 30), 130% sa special day (Dis 24 at 31). Hindi nagtrabaho? 100% pa rin sa regular holiday kung pumasok ka bago nito.\nCalculator sa comments 👇\n#holidaypay #Pasko #sahod',
+      'Magkano ang sahod mo sa Pasko at Rizal Day? 🎄\n200% kung nagtrabaho ka sa regular holiday (Dis 25 at 30), 130% sa special day (Dis 24 at 31). Hindi nagtrabaho? 100% pa rin sa regular holiday kung pumasok ka bago nito.\nLink: ayudawatch.com/fil/calculators/holiday-pay\n#holidaypay #Pasko #sahod',
     comment: `Kuwentahin ang holiday pay mo: ${SITE_URL}/fil/calculators/holiday-pay`,
   },
   {
@@ -409,7 +409,7 @@ const REELS: Reel[] = [
     hour: 19,
     file: 'content/reels/long-weekends-2027.mp4',
     description:
-      '7 long weekend sa 2027! 🗓️ I-plan na ang bakasyon.\nMula sa opisyal na Proclamation No. 1427. Kumpletong listahan at holiday pay rates sa comments 👇\n#longweekend #holidays2027 #bakasyon',
+      '7 long weekend sa 2027! 🗓️ I-plan na ang bakasyon.\nMula sa opisyal na Proclamation No. 1427. Link: ayudawatch.com/fil/holidays/2027\n#longweekend #holidays2027 #bakasyon',
     comment: `Kumpletong listahan: ${SITE_URL}/fil/holidays/2027`,
   },
 ];
