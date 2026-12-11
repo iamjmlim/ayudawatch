@@ -19,7 +19,9 @@
     "facebook:dry": "node --env-file-if-exists=.env.local pipeline/facebook.ts --dry-run",
     "summarize:dry": "node --env-file-if-exists=.env.local pipeline/summarize.ts --dry-run",
     "check-guides": "node --env-file-if-exists=.env.local pipeline/check-guides.ts",
-    "weekly-report": "node --env-file-if-exists=.env.local pipeline/weekly-report.ts"
+    "weekly-report": "node --env-file-if-exists=.env.local pipeline/weekly-report.ts",
+    "og": "tsx scripts/og/build.tsx",
+    "prebuild": "npm run og"
   },
   "engines": {
     "node": ">=24"
@@ -51,6 +53,7 @@
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
     "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^5"
   }
 }

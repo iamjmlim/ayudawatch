@@ -1,4 +1,8 @@
 import { cacheLife, cacheTag } from 'next/cache';
+
+// News is refreshed right away when the pipeline publishes (revalidateTag('stories') in /api/revalidate);
+// the timed refresh is only a backup, so it can be slow. Each refresh rebuilds pages and costs server time.
+const NEWS_CACHE = { stale: 300, revalidate: 6 * 3600, expire: 2 * 86400 };
 import { publicDb } from './supabase';
 import type { CategorySlug, Locale } from './i18n';
 
@@ -83,7 +87,7 @@ function toStory(row: Row, locale: Locale): Story | null {
 
 export async function getLatestStories(locale: Locale, category?: CategorySlug, limit = 40): Promise<Story[]> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(NEWS_CACHE);
   cacheTag('stories');
 
   let query = publicDb()
@@ -103,8 +107,10 @@ export async function getLatestStories(locale: Locale, category?: CategorySlug, 
 // Used to hide section tabs that would only lead to an empty page.
 export async function getActiveCategories(): Promise<CategorySlug[]> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
-  cacheTag('stories');
+  // Used by the header on every page: refreshing it daily (not every 10 min, and not on every publish)
+  // keeps guides, offices and calculators from being rebuilt whenever news changes.
+  cacheLife('days');
+  cacheTag('sections');
 
   const { data, error } = await publicDb()
     .from('stories')
@@ -119,7 +125,7 @@ export async function getActiveCategories(): Promise<CategorySlug[]> {
 
 export async function getStory(slug: string, locale: Locale): Promise<Story | null> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(NEWS_CACHE);
   cacheTag('stories', `story:${slug}`);
 
   const { data, error } = await publicDb()
@@ -142,7 +148,7 @@ export type SitemapStory = {
 // Published stories for the sitemaps: newest first, with last-change time and headlines.
 export async function getSitemapStories(limit = 500): Promise<SitemapStory[]> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(NEWS_CACHE);
   cacheTag('stories');
 
   const { data, error } = await publicDb()
@@ -163,7 +169,7 @@ export async function getSitemapStories(limit = 500): Promise<SitemapStory[]> {
 
 export async function getRecentSlugs(limit = 30): Promise<string[]> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(NEWS_CACHE);
   cacheTag('stories');
 
   const { data, error } = await publicDb()
@@ -180,7 +186,7 @@ export type Correction = { note: string; createdAt: string; slug: string | null;
 
 export async function getCorrections(): Promise<Correction[]> {
   'use cache';
-  cacheLife({ stale: 300, revalidate: 600, expire: 86400 });
+  cacheLife(NEWS_CACHE);
   cacheTag('stories');
 
   const { data, error } = await publicDb()

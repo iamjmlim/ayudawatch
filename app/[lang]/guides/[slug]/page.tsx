@@ -12,6 +12,7 @@ import { GUIDES, getGuide } from '@/lib/guides';
 import { Faqs, GuideSection } from '@/components/site/guide-section';
 import { breadcrumbs, graph } from '@/lib/structured-data';
 import { LIFE_EVENTS } from '@/lib/life-events';
+import { ogImagePath, shareMeta } from '@/lib/og-images';
 
 const RELATED = { en: 'Related guides and tools', fil: 'Kaugnay na gabay at tool' };
 
@@ -35,12 +36,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       canonical: `/${lang}/guides/${slug}`,
       languages: hreflang({ en: `/en/guides/${slug}`, fil: `/fil/guides/${slug}` }),
     },
-    // The share card comes from ./opengraph-image.tsx (the guide title).
-    openGraph: {
-      title: text.title,
-      description: text.description,
-      type: 'article',
-    },
+    ...shareMeta(lang, ogImagePath(lang, 'guides', slug), { title: text.title, description: text.description, type: 'article' }),
   };
 }
 
@@ -87,7 +83,7 @@ async function GuideBody({ params }: { params: Params }) {
     inLanguage: lang === 'fil' ? 'fil' : 'en',
     dateModified: guide.checkedOn,
     mainEntityOfPage: `${SITE_URL}/${lang}/guides/${slug}`,
-    image: `${SITE_URL}/${lang}/guides/${slug}/opengraph-image`,
+    image: `${SITE_URL}${ogImagePath(lang, 'guides', slug)}`,
     author: { '@type': 'Organization', name: 'AyudaWatch', url: SITE_URL },
     publisher: { '@type': 'Organization', name: 'AyudaWatch', url: SITE_URL },
     citation: guide.sources.map((s) => s.url),

@@ -8,6 +8,7 @@ import { breadcrumbs, graph } from '@/lib/structured-data';
 import { JsonLd } from '@/components/site/json-ld';
 import { getDictionary, isLocale, type Locale } from '@/lib/i18n';
 import { HOLIDAY_PAY_CHECKED_ON, HOLIDAY_PAY_SOURCES, HOLIDAYS_2027_SOURCES, HOLIDAYS_BY_YEAR, longWeekends, type DayType } from '@/lib/holiday-pay';
+import { ogImagePath, shareMeta } from '@/lib/og-images';
 
 type Params = Promise<{ lang: string; year: string }>;
 const YEARS = Object.keys(HOLIDAYS_BY_YEAR);
@@ -76,6 +77,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
     title: c.title(year),
     description: c.description(year),
     alternates: { canonical: `/${lang}/holidays/${year}`, languages: hreflang({ en: `/en/holidays/${year}`, fil: `/fil/holidays/${year}` }) },
+    ...shareMeta(lang, ogImagePath(lang, 'holidays', year), { title: c.title(year), description: c.description(year) }),
   };
 }
 

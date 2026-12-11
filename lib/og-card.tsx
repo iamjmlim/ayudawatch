@@ -2,6 +2,7 @@ import { ImageResponse } from 'next/og';
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import type { Highlight } from './share-highlights';
+import { getDictionary } from './i18n';
 
 // The share card Facebook, Messenger and X show for calculators, guides, tables and holiday pages.
 // With a highlight it becomes a "key facts" card: title and up to 3 facts on the left, the headline
@@ -133,5 +134,55 @@ export async function ogCard({
       </div>
     ),
     { ...OG_SIZE, fonts: await ogFonts() },
+  );
+}
+
+// The default card (home page and every page without its own): logo, tagline and topics.
+const geist = readFile(join(fontDir, 'geist-sans/files/geist-sans-latin-600-normal.woff'));
+
+export async function ogHome(fil: boolean) {
+  const t = getDictionary(fil ? 'fil' : 'en');
+  const topics = 'SSS · PhilHealth · Pag-IBIG · DSWD · DepEd · OFW · Holidays';
+  const size = OG_SIZE;
+  const serifData = await serif;
+  const sans = geist;
+  const { PAPER, INK, MUTED, GREEN } = COLORS;
+  return new ImageResponse(
+    (
+      <div
+        style={{
+          width: '100%',
+          height: '100%',
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          background: PAPER,
+          padding: '64px 88px',
+          fontFamily: 'Geist',
+          color: INK,
+          position: 'relative',
+        }}
+      >
+        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 12, background: GREEN, display: 'flex' }} />
+        <div style={{ display: 'flex', fontFamily: 'Newsreader', fontSize: 130, fontWeight: 600, letterSpacing: '-0.02em', lineHeight: 1 }}>
+          Ayuda<span style={{ color: GREEN }}>Watch</span>
+        </div>
+        <div style={{ display: 'flex', marginTop: 20, fontFamily: 'Newsreader', fontSize: 54, fontWeight: 600 }}>{t.tagline}</div>
+        <div style={{ display: 'flex', marginTop: 22, fontSize: 30, color: MUTED }}>{topics}</div>
+        <div style={{ display: 'flex', marginTop: 34, alignItems: 'center', gap: 22 }}>
+          <div style={{ display: 'flex', background: '#d9efe4', color: GREEN, borderRadius: 999, padding: '12px 28px', fontSize: 28 }}>
+            {fil ? 'May link sa opisyal na source' : 'Linked to official sources'}
+          </div>
+          <div style={{ display: 'flex', fontSize: 26, color: MUTED }}>{fil ? 'Hindi website ng gobyerno' : 'Not a government website'}</div>
+        </div>
+      </div>
+    ),
+    {
+      ...size,
+      fonts: [
+        { name: 'Newsreader', data: serifData, style: 'normal', weight: 600 },
+        { name: 'Geist', data: await sans, style: 'normal', weight: 600 },
+      ],
+    },
   );
 }

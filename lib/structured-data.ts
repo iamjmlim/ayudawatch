@@ -1,4 +1,5 @@
 import type { Locale } from './i18n';
+import { ogImagePath } from './og-images';
 import type { Story } from './news';
 
 // schema.org data that helps Google understand pages (NewsArticle for stories,
@@ -30,7 +31,7 @@ export function newsArticle(story: Story, lang: Locale) {
     dateModified: modified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     url,
-    image: [`${SITE_URL}/${lang}/story/${story.slug}/opengraph-image`],
+    image: [`${SITE_URL}${ogImagePath(lang)}`],
     author: organization(),
     publisher: organization(),
     // The original reports this summary is based on.

@@ -10,6 +10,7 @@ import { getDictionary, isLocale, type Locale } from '@/lib/i18n';
 import { TABLES, getTable } from '@/lib/tables';
 import { SssContributionTable } from '@/components/tables/sss-table';
 import { PagibigTable, PhilhealthTables } from '@/components/tables/simple-tables';
+import { ogImagePath, shareMeta } from '@/lib/og-images';
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       canonical: `/${lang}/tables/${slug}`,
       languages: hreflang({ en: `/en/tables/${slug}`, fil: `/fil/tables/${slug}` }),
     },
+    ...shareMeta(lang, ogImagePath(lang, 'tables', slug), { title: text.title, description: text.description }),
   };
 }
 

@@ -12,6 +12,7 @@ import { formatDateTime, getDictionary, isLocale } from '@/lib/i18n';
 import { getLatestStories, getRecentSlugs, getStory } from '@/lib/news';
 import { newsArticle } from '@/lib/structured-data';
 import { JsonLd } from '@/components/site/json-ld';
+import { ogImagePath, shareMeta } from '@/lib/og-images';
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -33,13 +34,13 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       canonical: `/${lang}/story/${slug}`,
       languages: hreflang({ en: `/en/story/${slug}`, fil: `/fil/story/${slug}` }),
     },
-    openGraph: {
+    ...shareMeta(lang, ogImagePath(lang), {
       type: 'article',
       title: story.headline,
       description: story.summary.slice(0, 200),
       publishedTime: story.publishedAt,
       modifiedTime: story.updatedAt,
-    },
+    }),
   };
 }
 

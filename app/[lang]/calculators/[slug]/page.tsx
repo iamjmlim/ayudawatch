@@ -14,6 +14,7 @@ import { breadcrumbs, calculatorApp, graph } from '@/lib/structured-data';
 import { JsonLd } from '@/components/site/json-ld';
 import { Faqs, GuideSection } from '@/components/site/guide-section';
 import { EmbedCode } from '@/components/calculators/embed-code';
+import { ogImagePath, shareMeta } from '@/lib/og-images';
 
 type Params = Promise<{ lang: string; slug: string }>;
 
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: { params: Params }): Promise<
       canonical: `/${lang}/calculators/${slug}`,
       languages: hreflang({ en: `/en/calculators/${slug}`, fil: `/fil/calculators/${slug}` }),
     },
+    ...shareMeta(lang, ogImagePath(lang, 'calculators', slug), { title: text.title, description: text.description }),
   };
 }
 
